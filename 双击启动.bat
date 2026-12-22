@@ -1,5 +1,5 @@
 @echo off
-title Fox Word Island
+title Danci Shubao
 if not exist "%~dp0web\index.html" (
   echo [ERROR] web\index.html is missing. Keep this file inside the project folder.
   echo Please take a screenshot of this window and send it to the AI.
