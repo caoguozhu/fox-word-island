@@ -105,7 +105,7 @@ function home(){
  const start=db.session?btn('resume','继续学习','go'):left?btn('begin','学新词','go'):next?btn('topic:'+next.topic,'学下一单元','go'):btn('nav:book','换教材','go');
  return `<div class="home">${pic('desk','desk')}${header()}
  <section class="hello">${btn('nav:book','人教版 '+b.name+icon('next',20),'bookname')}<h1 style="font-size:calc(${size}*var(--u))">${title}</h1>
- <p>${(u.title?u.num.replace('Unit ','第 ')+(/^Unit \d+$/.test(u.num)?' 单元':'')+'，':'')+u.words.length} 个单词${left===u.words.length?'':left?'，还有 '+left+' 个没学':'，都学过了'}</p>${start}</section>
+ <p>${(u.title?u.num.replace('Unit ','第 ')+(/^Unit \d+$/.test(u.num)?' 单元':'')+'，':'')+(!left?'都学过了':left===u.words.length?left+' 个单词':'还剩 '+left+' 个词')}</p>${start}</section>
  <section class="tiles">${btn('free:e2c','<b>英译汉</b><span>看英文，说中文</span>'+lines('ear',206,'tileEn'),'tile blue')}${btn('free:c2e','<b>汉译英</b><span>看中文，说英文</span><i class="cells">'+cell('耳')+cell('朵')+'</i>','tile yellow')}
  ${btn('nav:repeat','<b>复习</b><span>'+(n?'今天到期的旧词':'今天没有要复习的')+'</span><strong>'+n+'</strong>','tile red')}</section></div>`
 }
