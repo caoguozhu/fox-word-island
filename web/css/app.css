@@ -13,7 +13,7 @@ nav .active,.soft,.picked{color:var(--teal);background:#d9f6e9}i{font-style:norm
 .stars svg{color:#ffbd22;stroke:#f59213}.row{gap:16px}.round{background:white;color:#506a73;border:2px solid var(--edge);width:48px;height:48px;border-radius:50%;box-shadow:0 2px 0 var(--edge);flex:none}
 main{padding-top:clamp(20px,2.4vw,38px);padding-bottom:30px}
 .hero{position:relative;isolation:isolate;overflow:hidden;border-radius:clamp(22px,2.6vw,40px);box-shadow:0 6px #d3e7bb;aspect-ratio:1200 / 380;background:#bdeeed}
-.hero>svg{position:absolute;inset:0;width:100%;height:100%;z-index:-2}.hero:after{content:'';position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 40% 68% at 17% 49%,#e9fff2bd,transparent)}
+.hero>svg{position:absolute;top:0;right:0;bottom:0;left:0;width:100%;height:100%;z-index:-2}.hero:after{content:'';position:absolute;top:0;right:0;bottom:0;left:0;z-index:-1;background:radial-gradient(ellipse 40% 68% at 17% 49%,#e9fff2bd,transparent)}
 .copy{position:absolute;left:6.4%;top:0;height:100%;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:clamp(9px,1.22vw,20px)}
 .copy h1{color:#114c49;text-shadow:0 3px 0 #ffffff80}
 .badge,.swap{background:#ffffffe0;color:#147565;font-size:clamp(14px,1.25vw,19px);padding:6px 15px}.swap{position:absolute;right:2%;top:6%;height:45px;color:#276673;font-size:.86em;box-shadow:0 3px 0 #56898640}
@@ -52,7 +52,7 @@ em{display:grid;place-items:center;background:#ffffffbf;border-radius:100%;width
 .slots,.blocks{gap:clamp(5px,1vw,18px);margin:22px auto}.slots b,.block{width:min(7vw,70px);height:min(8vw,78px);font-size:clamp(24px,4vw,48px);line-height:1;display:grid;place-items:center;border-radius:13px}
 .slots b{background:#e6f6ef;border-bottom:4px solid #8bd9bf;color:var(--teal)}.block{color:#764112;background:#ffde88;box-shadow:0 5px #e8a243}.used{visibility:hidden}
 .mascot svg{width:144px;margin:0 auto 20px}.finish{margin:3vh auto 0;max-width:850px}.finish h1{font-size:clamp(29px,4vw,55px)}.finish .row{margin:18px 0;font-size:1.2em}
-.shade{position:fixed;inset:0;display:grid;place-items:center;background:#123d4490;padding:18px;z-index:10}
+.shade{position:fixed;top:0;right:0;bottom:0;left:0;display:grid;place-items:center;background:#123d4490;padding:18px;z-index:10}
 .modal{max-height:89vh;overflow:auto;width:min(650px,100%);box-shadow:none}.modal p{margin:20px 0}.modal .actions{justify-content:flex-start}
 #paper{padding:20px;margin-top:22px;border:2px dashed #d8e8de}#paper>div{padding:10px 0;border-bottom:1px solid #ddd}
 #toast{position:fixed;left:50%;bottom:6%;transform:translateX(-50%);opacity:0;pointer-events:none;background:#173e49;color:white;padding:14px 24px;border-radius:14px;z-index:11}#toast.show{opacity:1}
@@ -114,7 +114,7 @@ main:has(.dash){padding-top:clamp(14px,1.6vw,24px)}
 .todayCard:after{right:-37%;bottom:-26%;background:#83d4a2}
 .littleFox{position:absolute;right:0;bottom:0;width:25%;max-height:95%;z-index:-1}
 .littleFox svg{width:100%;max-height:clamp(153px,15vw,220px)}
-.goalRing{position:relative;flex:0 0 25%;max-width:168px}.goalRing circle{fill:none;stroke-width:10}.goalRing>svg{width:100%;height:auto}.goalRing>div{position:absolute;inset:0;display:grid;align-content:center;text-align:center}
+.goalRing{position:relative;flex:0 0 25%;max-width:168px}.goalRing circle{fill:none;stroke-width:10}.goalRing>svg{width:100%;height:auto}.goalRing>div{position:absolute;top:0;right:0;bottom:0;left:0;display:grid;align-content:center;text-align:center}
 .goalRing b{color:#006d5a;font-size:clamp(38px,4.25vw,68px);line-height:1.12}.goalRing small{color:#3e7369;font-size:.79em}
 .todayCopy{color:#154d43}.todayCopy h3{font-size:clamp(21px,2vw,30px)}
 .dayNumbers{gap:clamp(14px,2vw,30px);margin-top:18px}.dayNumbers>div{font-size:clamp(13px,1.14vw,17px);color:#3f7169}

@@ -5,6 +5,7 @@
 - `web/` 是网页本体，直接打开 `web/index.html` 就能用，不需要安装依赖；作者在 Windows 上双击 `双击启动.bat`。
 - `android/` 是安卓外壳，只认单个 index.html。`tools/build_html.py` 负责把 `web/` 拼成一个文件；`web/index.html` 里增减脚本时要同步改它。
 - 测试：`node tests/e2e.test.js`（需要 Playwright）。打包：`bash android/build.sh`。
+- 样式要照顾没更新过网页组件的旧手机：不要用 `inset`（Chrome 87 以下不认，弹窗会显示不出来）。
 - 发新版要把 `android/AndroidManifest.xml` 的 versionCode 加 1。
 - 不要改虚拟网址 `https://island.invalid/index.html` 和存档键 `fox.pep.v1`，否则旧学习记录读不到。
 - 改词库（`web/data/words.js`）：每个词最后一项是固定编号，学习记录靠它认词。可以插词、删词、换顺序、改中文；已有编号不能改，删掉的编号不能再给别的词用。新词用新编号（如 `6b_n1`），并在 `web/data/word-ids.txt` 末尾登记，测试会检查。

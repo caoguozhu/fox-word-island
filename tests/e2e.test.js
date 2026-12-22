@@ -35,6 +35,7 @@ async function play(page) {
   const browser = await chromium.launch({ env: { ...process.env, LC_ALL: 'C.UTF-8' }, args: ['--autoplay-policy=no-user-gesture-required'] });
   const tmp = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'fox-')), 'index.html');
   execFileSync('python3', [path.join(ROOT, 'tools/build_html.py'), tmp]);
+  ok(!/inset:/.test(fs.readFileSync(path.join(ROOT, 'web/css/app.css'), 'utf8')), '样式没用旧手机不认的 inset');
   for (const app of [false, true]) {
     console.log(app ? '安卓包用的单文件' : '电脑双击打开的网页');
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
