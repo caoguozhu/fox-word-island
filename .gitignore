@@ -1,0 +1,10 @@
+android/build/
+android/test.jks
+安装包/
+node_modules/
+*.jks
+*.keystore
+*.p12
+keystore.properties
+.env
+__pycache__/

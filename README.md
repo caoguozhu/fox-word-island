@@ -1,1 +1,5 @@
-# fox-word-island
+# 小狐单词岛
+人教版英语背单词：学习、测验、复习、小游戏、打印练习单、家长微信简报。
+
+- 电脑上用：双击 `双击启动.bat`。电脑和手机的学习记录各存各的。
+- 目录：`web/` 网页，`web/data/words.js` 词库，`web/voice/` 录音，`android/` 安卓外壳，`docs/HANDOFF.md` 进度。

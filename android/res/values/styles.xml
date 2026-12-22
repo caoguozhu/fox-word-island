@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Island" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#fcfaf0</item>
+        <item name="android:statusBarColor">#fffefa</item>
+        <item name="android:navigationBarColor">#203e49</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
