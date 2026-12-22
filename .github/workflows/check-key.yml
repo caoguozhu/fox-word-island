@@ -1,0 +1,40 @@
+name: 检查钥匙和打包
+# 用一把临时钥匙走一遍：Windows 上生成 → Linux 上签名打包。不碰正式钥匙。
+on:
+  pull_request:
+    paths: ['tools/**', 'android/**', '*.bat', '.github/workflows/**']
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: 生成临时钥匙，第二次运行不能覆盖
+        shell: powershell
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File tools\make_key.ps1 -OutDir k -Test
+          if ($LASTEXITCODE) { exit 1 }
+          $f = (Get-ChildItem k)[0].FullName; $a = (Get-FileHash $f).Hash
+          powershell -NoProfile -ExecutionPolicy Bypass -File tools\make_key.ps1 -OutDir k -Test
+          if ((Get-FileHash $f).Hash -ne $a) { throw 'key was overwritten' }
+          Copy-Item $f throwaway.txt
+      - uses: actions/upload-artifact@v4
+        with: {name: throwaway-key, path: throwaway.txt, retention-days: 1}
+  apk:
+    needs: windows
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: throwaway-key}
+      - name: 签名打包并核对
+        run: |
+          SIGNING_KEY="$(cat throwaway.txt)"
+          source tools/sign_env.sh
+          bash android/build.sh
+          BT="$ANDROID_HOME/build-tools/35.0.0"
+          "$BT/apksigner" verify --print-certs 安装包/*.apk | grep 'CN=Danci Shubao'
+          "$BT/aapt2" dump badging 安装包/*.apk | grep "name='cn.danci.shubao'"

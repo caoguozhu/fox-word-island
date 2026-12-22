@@ -1,0 +1,23 @@
+name: 打正式安装包
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  apk:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: 打包并签名
+        env:
+          SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
+        run: |
+          source tools/sign_env.sh
+          bash android/build.sh
+          rm -f "$FOX_KEYSTORE"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: danci-shubao-apk
+          path: 安装包/*.apk
+          if-no-files-found: error

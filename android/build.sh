@@ -27,7 +27,8 @@ rm -rf "$B"; mkdir -p "$B/assets" "$B/classes" "$B/dex" "$ROOT/安装包"
 python3 "$ROOT/tools/build_html.py" "$B/assets/index.html"
 cp -r "$ROOT/web/voice" "$B/assets/voice"
 "$BT/aapt2" compile --dir "$ROOT/android/res" -o "$B/res.zip"
-MANIFEST="$ROOT/android/AndroidManifest.xml"; RENAME=()
+# 旧应用（cn.foxtrail.words）的签名钥匙找不到了，正式版换成新的应用编号，和旧应用并排装
+MANIFEST="$ROOT/android/AndroidManifest.xml"; RENAME=(--rename-manifest-package cn.danci.shubao)
 if [ -n "${TRIAL:-}" ]; then
   sed 's/android:label="单词书包"/android:label="单词书包试用"/' "$MANIFEST" > "$B/AndroidManifest.xml"
   MANIFEST="$B/AndroidManifest.xml"; RENAME=(--rename-manifest-package cn.foxtrail.words.trial)

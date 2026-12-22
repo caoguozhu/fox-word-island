@@ -2,3 +2,5 @@
 *.bat text eol=crlf
 *.mp3 binary
 *.apk binary
+
+*.ps1 text eol=crlf
