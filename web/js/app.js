@@ -3,12 +3,11 @@ const $=id=>document.getElementById(id);
 const all=[...wordMap.values()],word=id=>wordMap.get(id),ids=i=>lessons[i].words.map(w=>w.id);
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const day=(n=0)=>{let d=new Date();d.setDate(d.getDate()+n);return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')};
-const key='fox.pep.v1', fresh=()=>({topic:0,voice:"male",stars:0,cards:{},history:[],games:0,repeat:1,auto:true,session:null});
-let db=fresh(),memory=false;
-try{db=JSON.parse(localStorage.getItem(key))||db}catch{memory=true}
-function save(){try{localStorage.setItem(key,JSON.stringify(db))}catch{memory=true}}
-const due=()=>Object.keys(db.cards).filter(id=>db.cards[id].due<=day()).sort((a,b)=>db.cards[a].due.localeCompare(db.cards[b].due));
-const errors=()=>Object.keys(db.cards).filter(id=>db.cards[id].wrong);
+let db=loadDB();
+// 只列词库里还有的词：已移出词库的记录留在存档里，但不显示
+const known=id=>wordMap.has(id),cardIds=(d=db)=>Object.keys(d.cards).filter(known);
+const due=()=>cardIds().filter(id=>db.cards[id].due<=day()).sort((a,b)=>db.cards[a].due.localeCompare(db.cards[b].due));
+const errors=()=>cardIds().filter(id=>db.cards[id].wrong);
 const score=i=>ids(i).filter(id=>db.cards[id]&&!db.cards[id].wrong).length;
 const gameInfo={match:['英汉配对','匹配英文和释义',cardArt],listen:['听音辨义','听读音，选释义',soundArt],spell:['单词拼写','拼出完整单词',spellArt]};
 const titles={screen:'认识它吗？',learn:'生词小卡片',quiz:'单元测验',match:gameInfo.match[0],listen:gameInfo.listen[0],spell:gameInfo.spell[0]};
@@ -133,20 +132,20 @@ function choices(id){
 
 function list(a){return a.map(id=>{const w=word(id),c=db.cards[id];return `<div class="entry">${round('say:'+id,'sound','朗读 '+w.en)}<b>${w.en}</b><span>${w.cn}</span><small>${c?c.wrong?'待巩固':c.due<=day()?'今天复习':c.due.slice(5)+' 复习':''}</small></div>`}).join('')}
 function review(){
- const a=due(),b=Object.keys(db.cards).sort((i,j)=>db.cards[i].due.localeCompare(db.cards[j].due));
+ const a=due(),b=cardIds().sort((i,j)=>db.cards[i].due.localeCompare(db.cards[j].due));
  return pageTitle('单词复习',b.length?btn('print:all',icon('print')+'练习单','soft'):'')+
  `<section class="panel strip"><div><h2>今天有 ${a.length} 个单词待复习</h2><p>${a.length?'每轮最多 8 个，答错的词会再见面。':b.length?'今天的任务都完成啦！下一次复习：'+db.cards[b[0]].due:'完成一次单元测验，这里就有复习计划啦。'}</p></div>${a.length?primary('review','开始复习'):primary('nav:home','去学习')}</section>`+
  (b.length?pageTitle('我的单词 · '+b.length,errors().length?btn('wrong','再练错词 · '+errors().length,'soft'):'')+'<div class="panel">'+list(b)+'</div>':'')
 }
 function records(){
- let a=Object.keys(db.cards);
+ let a=cardIds();
  return pageTitle('成长记录',a.length?btn('print:all',icon('print')+'打印练习单','soft'):'')+
  '<div class="metrics">'+[[a.length,'测过的词'],[a.length-errors().length,'最近答对'],[db.games,'完成游戏'],[db.stars,'收集星星']].map(([v,l])=>'<div><strong>'+v+'</strong>'+l+'</div>').join('')+'</div>'+
  pageTitle('测验记录',errors().length?btn('print:wrong','打印错词','soft'):'')+
  '<div class="panel">'+(db.history.length?db.history.map((h,i)=>btn('detail:'+i,`<div><b>${h.name}</b><small>${h.day}</small></div><span>答对 ${h.right} / ${h.ids.length}</span>${icon('next')}`,'record')).join(''):'<p>还没有测验记录。去学习，收集第一颗星星吧！</p>')+'</div>'
 }
 function render(){
- $('root').innerHTML=(session?stage():result?summary():header()+'<main>'+({home:intro,book:library,repeat:review,stats:records}[tab])()+'</main>')+(memory?'<small>当前环境无法保存，关闭后记录会消失。</small>':'');
+ $('root').innerHTML=(session?stage():result?summary():header()+'<main>'+({home:intro,book:library,repeat:review,stats:records}[tab])()+'</main>')+(memory?'<small>现在存不上记录，关闭后新的学习会丢失。请到“学习设置 → 备份”里导出一份。</small>':'');
 }
 function checkpoint(){if(session?.type!=='game'){db.session=session;save()}}
 function start(type,arr,phase,name){
@@ -240,7 +239,7 @@ function summary(){
  ${!r.isGame?btn('print:last',icon('print')+'打印本轮练习单','plain'):''}</div></main>`
 }
 function modal(title,body){$('popup').innerHTML='<div class="shade"><section class="panel modal"><div class="sectionTitle"><h2>'+title+'</h2>'+round('close','close','关闭')+'</div>'+body+'</section></div>'}
-function settings(){modal('学习设置','<div class="actions">'+btn('voice:female','标准女声',db.voice!=='male'?'primary':'soft')+btn('voice:male','标准男声',db.voice==='male'?'primary':'soft')+btn('sample',icon('sound')+'试听 name','plain')+'</div>'+'<p id="soundState" role="status">美式英语 · 切换后自动试听并保存</p><p>每次朗读几遍？</p><div class="actions">'+[1,2,3].map(i=>btn('times:'+i,i+' 遍',i===db.repeat?'primary':'soft')).join('')+'</div><p>初筛和生词卡自动发音</p>'+btn('auto',db.auto?'自动朗读 · 已开启':'自动朗读 · 已关闭','soft')+'<p>完整记录保存在本机。绑定家长微信后会自动提交简报。测验每答对一词得 1 颗星，完成小游戏得 3 颗星，答错不扣分。</p>')}
+function settings(){modal('学习设置','<div class="actions">'+btn('voice:female','标准女声',db.voice!=='male'?'primary':'soft')+btn('voice:male','标准男声',db.voice==='male'?'primary':'soft')+btn('sample',icon('sound')+'试听 name','plain')+'</div>'+'<p id="soundState" role="status">美式英语 · 切换后自动试听并保存</p><p>每次朗读几遍？</p><div class="actions">'+[1,2,3].map(i=>btn('times:'+i,i+' 遍',i===db.repeat?'primary':'soft')).join('')+'</div><p>初筛和生词卡自动发音</p>'+btn('auto',db.auto?'自动朗读 · 已开启':'自动朗读 · 已关闭','soft')+'<p>记录只存在这台设备上，卸载会丢失。</p>'+btn('backup','备份 / 恢复记录','soft')+'<p>完整记录保存在本机。绑定家长微信后会自动提交简报。测验每答对一词得 1 颗星，完成小游戏得 3 颗星，答错不扣分。</p>')}
 function preview(){
  modal('小狐练习单','<div class="actions">'+['英译汉','汉译英','中英对照'].map((t,i)=>btn('format:'+i,t,i===printKind?'primary':'soft')).join('')+'</div><div id="paper"><h2>小狐单词岛 · '+['英译汉','汉译英','中英对照'][printKind]+'</h2><p>'+printTitle+'</p><p>姓名：____________　日期：'+day()+'</p>'+sheet.map((id,i)=>'<div>'+(i+1)+'.　'+(printKind===1?word(id).cn:textOf(id))+'　'+(printKind===2?word(id).cn:'________________')+'</div>').join('')+'</div><div class="actions">'+primary('send','打印 / 保存 PDF','print')+'</div>')
 }
@@ -252,6 +251,7 @@ function handle(a,v,k,el){
  if(a==='close')return closePopup();
  if(a==='scanwx'||a.startsWith('qr'))return qrAction(a,el);
  if(['parents','bind','testwx','confirmwx','target','pausewx','retrywx','unbind','removeff','dropwx','retryone'].includes(a))return guardianAction(a,el);
+ if(['backup','export','import','exportBad','importGo','undoImport'].includes(a))return backupAction(a);
  if(a==='goal'){db.goal=+v;save();closePopup();render();return}
  if(a==='nextLesson'){db.topic=+v;currentBook=lessons[db.topic].bi;save();return handle('begin')}
 
@@ -290,8 +290,8 @@ function handle(a,v,k,el){
  }
  if(a==='undo'&&!lock){letters.pop();render()}
  if(a==='hint'&&!lock){help=true;say(id);render()}
- if(a==='detail'){let h=db.history[v];modal(h.name,'<p>'+h.day+' · 本轮答对 '+h.right+' 个</p>'+(h.unknown?'<p>初筛不熟：'+(h.unknown.map(textOf).join('、')||'无')+'</p>':'')+h.ids.map(t=>'<div class="entry">'+round('say:'+t,'sound','播放')+'<b>'+textOf(t)+'</b><span>'+word(t).cn+'</span><small>'+(h.bad.includes(t)?'待巩固':'答对')+'</small></div>').join('')+btn('print:'+v,icon('print')+'打印这组词','soft'))}
- if(a==='print'){printTitle=v==='unit'?openUnit.label:v==='all'?'已学词汇':v==='wrong'?'待巩固':v==='last'?result.name:db.history[v].name;sheet=v==='unit'?openUnit.words.map(w=>w.id):v==='all'?Object.keys(db.cards):v==='wrong'?errors():v==='last'?result.all:db.history[v].ids;printKind=0;preview()}
+ if(a==='detail'){let h=db.history[v];modal(h.name,'<p>'+h.day+' · 本轮答对 '+h.right+' 个</p>'+(h.unknown?'<p>初筛不熟：'+(h.unknown.filter(known).map(textOf).join('、')||'无')+'</p>':'')+(h.ids.every(known)?'':'<p>有 '+h.ids.filter(t=>!known(t)).length+' 个词已移出词库，不再显示。</p>')+h.ids.filter(known).map(t=>'<div class="entry">'+round('say:'+t,'sound','播放')+'<b>'+textOf(t)+'</b><span>'+word(t).cn+'</span><small>'+(h.bad.includes(t)?'待巩固':'答对')+'</small></div>').join('')+btn('print:'+v,icon('print')+'打印这组词','soft'))}
+ if(a==='print'){printTitle=v==='unit'?openUnit.label:v==='all'?'已学词汇':v==='wrong'?'待巩固':v==='last'?result.name:db.history[v].name;sheet=v==='unit'?openUnit.words.map(w=>w.id):v==='all'?cardIds():v==='wrong'?errors():v==='last'?result.all:db.history[v].ids.filter(known);printKind=0;preview()}
  if(a==='format'){printKind=+v;preview()}
  if(a==='send'){if(window.Fox)Fox.printSheet();else window.print()}
 }

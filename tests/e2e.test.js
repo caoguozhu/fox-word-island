@@ -32,7 +32,7 @@ async function play(page) {
 }
 
 (async () => {
-  const browser = await chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required'] });
+  const browser = await chromium.launch({ env: { ...process.env, LC_ALL: 'C.UTF-8' }, args: ['--autoplay-policy=no-user-gesture-required'] });
   const tmp = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'fox-')), 'index.html');
   execFileSync('python3', [path.join(ROOT, 'tools/build_html.py'), tmp]);
   for (const app of [false, true]) {
@@ -77,6 +77,7 @@ async function play(page) {
     ok(errs.length === 0, '全程没有报错 ' + errs.join());
     await ctx.close();
   }
+  await require('./storage.test.js')(browser, ok, ROOT, tmp);
   await browser.close();
   console.log('全部通过：' + passed + ' 项');
 })().catch(e => { console.error(e.message || e); process.exit(1); });

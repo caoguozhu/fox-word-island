@@ -7,5 +7,7 @@
 - 测试：`node tests/e2e.test.js`（需要 Playwright）。打包：`bash android/build.sh`。
 - 发新版要把 `android/AndroidManifest.xml` 的 versionCode 加 1。
 - 不要改虚拟网址 `https://island.invalid/index.html` 和存档键 `fox.pep.v1`，否则旧学习记录读不到。
-- `web/data/words.js` 里不要插词、删词、换顺序：学习记录是按位置认词的，先做完固定编号再改词库。
-- 签名钥匙和密码不进仓库。`安装包/` 不进仓库。
+- 改词库（`web/data/words.js`）：每个词最后一项是固定编号，学习记录靠它认词。可以插词、删词、换顺序、改中文；已有编号不能改，删掉的编号不能再给别的词用。新词用新编号（如 `6b_n1`），并在 `web/data/word-ids.txt` 末尾登记，测试会检查。
+- 存档的读、写、备份都在 `web/js/storage.js`。改存档结构时要让 `tidy()` 继续认得旧存档，并在 `tests/storage.test.js` 加一条。
+- 导入的备份是外来文件，内容会显示在页面上，新增字段必须在 `tidy()` 里校验。
+- 仓库是公开的：签名钥匙、密码、令牌、学生信息不进仓库。`安装包/` 不进仓库。

@@ -1,4 +1,4 @@
 'use strict';
 
-session=null;save();render();
+keepGoodCopy();session=null;save();render();showLoadNote();
 

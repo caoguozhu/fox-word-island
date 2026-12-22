@@ -1,0 +1,5896 @@
+3a_0_0	name
+3a_0_1	nice
+3a_0_2	ear
+3a_0_3	hand
+3a_0_4	eye
+3a_0_5	mouth
+3a_0_6	arm
+3a_0_7	can
+3a_0_8	share
+3a_0_9	smile
+3a_0_10	listen
+3a_0_11	help
+3a_0_12	say
+3a_0_13	friend
+3a_0_14	good
+3a_1_0	mum
+3a_1_1	dad
+3a_1_2	grandma
+3a_1_3	grandpa
+3a_1_4	grandfather
+3a_1_5	grandmother
+3a_1_6	mother
+3a_1_7	father
+3a_1_8	me
+3a_1_9	sister
+3a_1_10	family
+3a_1_11	have
+3a_1_12	big
+3a_1_13	cousin
+3a_1_14	brother
+3a_1_15	baby
+3a_1_16	uncle
+3a_1_17	aunt
+3a_1_18	small
+3a_2_0	like
+3a_2_1	dog
+3a_2_2	pet
+3a_2_3	cat
+3a_2_4	fish
+3a_2_5	bird
+3a_2_6	rabbit
+3a_2_7	go
+3a_2_8	zoo
+3a_2_9	fox
+3a_2_10	Miss
+3a_2_11	panda
+3a_2_12	red panda
+3a_2_13	cute
+3a_2_14	monkey
+3a_2_15	tiger
+3a_2_16	elephant
+3a_2_17	lion
+3a_2_18	animal
+3a_2_19	giraffe
+3a_2_20	tall
+3a_2_21	fast
+3a_3_0	apple
+3a_3_1	banana
+3a_3_2	farm
+3a_3_3	air
+3a_3_4	orange
+3a_3_5	grape
+3a_3_6	school
+3a_3_7	garden
+3a_3_8	need
+3a_3_9	water
+3a_3_10	flower
+3a_3_11	grass
+3a_3_12	plant
+3a_3_13	new
+3a_3_14	tree
+3a_3_15	sun
+3a_3_16	give
+3a_3_17	us
+3a_3_18	them
+3a_4_0	colour
+3a_4_1	orange
+3a_4_2	green
+3a_4_3	red
+3a_4_4	blue
+3a_4_5	make
+3a_4_6	purple
+3a_4_7	brown
+3a_4_8	bear
+3a_4_9	yellow
+3a_4_10	duck
+3a_4_11	sea
+3a_4_12	some
+3a_4_13	pink
+3a_4_14	draw
+3a_4_15	white
+3a_4_16	black
+3a_5_0	old
+3a_5_1	five
+3a_5_2	year
+3a_5_3	one
+3a_5_4	two
+3a_5_5	three
+3a_5_6	four
+3a_5_7	ten
+3a_5_8	six
+3a_5_9	seven
+3a_5_10	eight
+3a_5_11	nine
+3a_5_12	o'clock
+3a_5_13	cut
+3a_5_14	eat
+3a_5_15	cake
+3b_0_0	where
+3b_0_1	from
+3b_0_2	about
+3b_0_3	today
+3b_0_4	teacher
+3b_0_5	student
+3b_0_6	after
+3b_0_7	who
+3b_0_8	girl
+3b_0_9	neighbour
+3b_0_10	boy
+3b_0_11	woman
+3b_0_12	man
+3b_0_13	Mr
+3b_0_14	classmate
+3b_0_15	he
+3b_0_16	also
+3b_0_17	English
+3b_0_18	she
+3b_0_19	very
+3b_0_20	UK
+3b_0_21	China
+3b_0_22	Canada
+3b_0_23	USA
+3b_1_0	has
+3b_1_1	long
+3b_1_2	body
+3b_1_3	short
+3b_1_4	leg
+3b_1_5	right
+3b_1_6	fat
+3b_1_7	thin
+3b_1_8	slow
+3b_1_9	love
+3b_1_10	tail
+3b_1_11	her
+3b_1_12	gift
+3b_1_13	picture
+3b_1_14	card
+3b_1_15	sing
+3b_1_16	dance
+3b_1_17	talk
+3b_1_18	face
+3b_1_19	all
+3b_1_20	song
+3b_1_21	or
+3b_1_22	so
+3b_1_23	much
+3b_2_0	eraser
+3b_2_1	find
+3b_2_2	ruler
+3b_2_3	pen
+3b_2_4	pencil
+3b_2_5	book
+3b_2_6	bag
+3b_2_7	paper
+3b_2_8	these
+3b_2_9	see
+3b_2_10	smell
+3b_2_11	taste
+3b_2_12	hear
+3b_2_13	touch
+3b_2_14	nose
+3b_2_15	tongue
+3b_2_16	class
+3b_2_17	in class
+3b_2_18	computer
+3b_2_19	learn
+3b_3_0	breakfast
+3b_3_1	time
+3b_3_2	bread
+3b_3_3	egg
+3b_3_4	milk
+3b_3_5	noodle
+3b_3_6	juice
+3b_3_7	rice
+3b_3_8	meat
+3b_3_9	vegetable
+3b_3_10	healthy
+3b_3_11	plate
+3b_3_12	soup
+3b_3_13	fruit
+3b_3_14	colourful
+3b_3_15	candy
+3b_3_16	yummy
+3b_4_0	boat
+3b_4_1	cool
+3b_4_2	keep
+3b_4_3	at
+3b_4_4	home
+3b_4_5	ball
+3b_4_6	doll
+3b_4_7	car
+3b_4_8	on
+3b_4_9	shelf
+3b_4_10	in
+3b_4_11	box
+3b_4_12	cap
+3b_4_13	map
+3b_4_14	under
+3b_4_15	still
+3b_4_16	put
+3b_5_0	fifteen
+3b_5_1	twelve
+3b_5_2	fourteen
+3b_5_3	thirteen
+3b_5_4	eleven
+3b_5_5	twenty
+3b_5_6	seventeen
+3b_5_7	sixteen
+3b_5_8	eighteen
+3b_5_9	nineteen
+3b_5_10	piggy bank
+3b_5_11	pay
+3b_5_12	back
+4a_0_0	PE
+4a_0_1	job
+4a_0_2	doctor
+4a_0_3	farmer
+4a_0_4	nurse
+4a_0_5	office worker
+4a_0_6	factory worker
+4a_0_7	busy
+4a_0_8	tired
+4a_0_9	chore
+4a_0_10	cook
+4a_0_11	clean
+4a_0_12	room
+4a_0_13	look after
+4a_0_14	sweep
+4a_0_15	floor
+4a_0_16	together
+4a_0_17	people
+4a_0_18	child
+4a_1_0	his
+4a_1_1	strong
+4a_1_2	hair
+4a_1_3	kind
+4a_1_4	quiet
+4a_1_5	best
+4a_1_6	read
+4a_1_7	Chinese
+4a_1_8	play
+4a_1_9	game
+4a_1_10	football
+4a_1_11	basketball
+4a_1_12	always
+4a_2_0	afternoon
+4a_2_1	there
+4a_2_2	playground
+4a_2_3	park
+4a_2_4	over
+4a_2_5	hospital
+4a_2_6	shop
+4a_2_7	toilet
+4a_2_8	bus stop
+4a_2_9	library
+4a_2_10	sport
+4a_2_11	walk
+4a_2_12	community
+4a_2_13	favourite
+4a_2_14	place
+4a_2_15	photo
+4a_2_16	story
+4a_2_17	buy
+4a_3_0	firefighter
+4a_3_1	why
+4a_3_2	driver
+4a_3_3	important
+4a_3_4	cleaner
+4a_3_5	cook
+4a_3_6	delivery worker
+4a_3_7	police officer
+4a_3_8	a lot of
+4a_3_9	now
+4a_3_10	make the bed
+4a_3_11	old
+4a_3_12	tell
+4a_3_13	everyone
+4a_3_14	Ms
+4a_4_0	speak
+4a_4_1	weather
+4a_4_2	sunny
+4a_4_3	hot
+4a_4_4	bad
+4a_4_5	cold
+4a_4_6	windy
+4a_4_7	cloudy
+4a_4_8	rainy
+4a_4_9	snowy
+4a_4_10	cool
+4a_4_11	warm
+4a_4_12	tomorrow
+4a_4_13	rain
+4a_4_14	closed
+4a_4_15	film
+4a_4_16	idea
+4a_4_17	fly
+4a_4_18	kite
+4a_4_19	snowman
+4a_4_20	fun
+4a_4_21	their
+4a_4_22	swim
+4a_4_23	Sydney
+4a_5_0	whose
+4a_5_1	sweater
+4a_5_2	sock
+4a_5_3	mine
+4a_5_4	wear
+4a_5_5	shirt
+4a_5_6	coat
+4a_5_7	dress
+4a_5_8	which
+4a_5_9	season
+4a_5_10	winter
+4a_5_11	snow
+4a_5_12	get together
+4a_5_13	spring
+4a_5_14	summer
+4a_5_15	autumn
+4a_5_16	T-shirt
+4a_5_17	fall
+4a_5_18	leaf
+4a_5_19	glove
+4a_5_20	then
+4b_0_0	sorry
+4b_0_1	hurry up
+4b_0_2	late
+4b_0_3	class
+4b_0_4	ready
+4b_0_5	rule
+4b_0_6	classroom
+4b_0_7	turn off
+4b_0_8	light
+4b_0_9	blackboard
+4b_0_10	desk
+4b_0_11	chair
+4b_0_12	tidy
+4b_0_13	music
+4b_0_14	door
+4b_0_15	window
+4b_0_16	fan
+4b_0_17	when
+4b_0_18	understand
+4b_0_19	wall
+4b_0_20	newspaper
+4b_0_21	hand out
+4b_0_22	workbook
+4b_1_0	watch
+4b_1_1	TV
+4b_1_2	homework
+4b_1_3	first
+4b_1_4	wet
+4b_1_5	run
+4b_1_6	living room
+4b_1_7	safe
+4b_1_8	word
+4b_1_9	wash
+4b_1_10	helpful
+4b_1_11	loud
+4b_1_12	sleep
+4b_1_13	bedroom
+4b_1_14	kitchen
+4b_1_15	study
+4b_1_16	bathroom
+4b_1_17	think
+4b_1_18	work
+4b_1_19	hard
+4b_1_20	follow
+4b_1_21	feel
+4b_2_0	over
+4b_2_1	kid
+4b_2_2	dinner
+4b_2_3	art
+4b_2_4	lunch
+4b_2_5	maths
+4b_2_6	get up
+4b_2_7	go to school
+4b_2_8	go home
+4b_2_9	go to bed
+4b_2_10	want
+4b_2_11	clock
+4b_2_12	just
+4b_2_13	minute
+4b_3_0	trousers
+4b_3_1	pair
+4b_3_2	clothes
+4b_3_3	those
+4b_3_4	shorts
+4b_3_5	jacket
+4b_3_6	skirt
+4b_3_7	dear
+4b_3_8	expensive
+4b_3_9	take
+4b_3_10	cheap
+4b_3_11	shoe
+4b_3_12	beautiful
+4b_3_13	hat
+4b_3_14	sunglasses
+4b_3_15	free
+4b_3_16	large
+4b_3_17	size
+4b_3_18	list
+4b_3_19	try on
+4b_3_20	any
+4b_4_0	cow
+4b_4_1	horse
+4b_4_2	sheep
+4b_4_3	pig
+4b_4_4	chicken
+4b_4_5	tomato
+4b_4_6	bee
+4b_4_7	mouse
+4b_4_8	carrot
+4b_4_9	potato
+4b_4_10	green bean
+4b_4_11	can
+4b_4_12	a box of
+4b_5_0	feed
+4b_5_1	pass
+4b_5_2	pick
+4b_5_3	milk
+4b_5_4	knife
+4b_5_5	fork
+4b_5_6	chopstick
+4b_5_7	waste
+4b_5_8	food
+4b_5_9	delicious
+4b_5_10	clear the table
+4b_5_11	set the table
+4b_5_12	bowl
+4b_5_13	spoon
+4b_5_14	supermarket
+4b_5_15	herself
+4b_5_16	week
+4b_5_17	salad
+5a_0_0	team
+5a_0_1	player
+5a_0_2	him
+5a_0_3	lovely
+5a_0_4	clever
+5a_0_5	young
+5a_0_6	hard-working
+5a_0_7	science
+5a_0_8	robot
+5a_0_9	jump
+5a_0_10	rope
+5a_0_11	piano
+5a_0_12	chess
+5a_0_13	front
+5a_0_14	easy
+5a_0_15	star
+5a_0_16	wonderful
+5a_0_17	Australia
+5a_1_0	sad
+5a_1_1	matter
+5a_1_2	project
+5a_1_3	centre
+5a_1_4	agree
+5a_1_5	finish
+5a_1_6	worried
+5a_1_7	both
+5a_1_8	excited
+5a_1_9	wrong
+5a_1_10	angry
+5a_1_11	afraid
+5a_1_12	parent
+5a_1_13	ask
+5a_1_14	laugh
+5a_1_15	move
+5a_1_16	yours
+5a_2_0	Wednesday
+5a_2_1	subject
+5a_2_2	Tuesday
+5a_2_3	Friday
+5a_2_4	because
+5a_2_5	Monday
+5a_2_6	Thursday
+5a_2_7	start
+5a_2_8	usually
+5a_2_9	weekend
+5a_2_10	sometimes
+5a_2_11	Saturday
+5a_2_12	Sunday
+5a_2_13	lesson
+5a_2_14	evening
+5a_2_15	answer
+5a_2_16	ping-pong
+5a_2_17	night
+5a_2_18	visit
+5a_2_19	grandparent
+5a_3_0	stay
+5a_3_1	should
+5a_3_2	flu
+5a_3_3	else
+5a_3_4	exercise
+5a_3_5	enough
+5a_3_6	if
+5a_3_7	habit
+5a_3_8	house
+5a_3_9	show
+5a_3_10	phone
+5a_3_11	then
+5a_3_12	rest
+5a_3_13	take care of
+5a_3_14	check
+5a_3_15	less
+5a_3_16	brush
+5a_3_17	tooth
+5a_3_18	twice
+5a_3_19	hour
+5a_3_20	free
+5a_4_0	hungry
+5a_4_1	beef
+5a_4_2	ice cream
+5a_4_3	little
+5a_4_4	dumpling
+5a_4_5	tea
+5a_4_6	hamburger
+5a_4_7	Mrs
+5a_4_8	coconut
+5a_4_9	interesting
+5a_4_10	seed
+5a_4_11	pull
+5a_4_12	stem
+5a_4_13	root
+5a_4_14	lotus
+5a_4_15	lake
+5a_4_16	world
+5a_4_17	round
+5a_4_18	different
+5a_4_19	way
+5a_5_0	river
+5a_5_1	nature
+5a_5_2	waterfall
+5a_5_3	forest
+5a_5_4	famous
+5a_5_5	mountain
+5a_5_6	wind
+5a_5_7	trip
+5a_5_8	dangerous
+5a_5_9	heavy
+5a_5_10	hotel
+5a_5_11	close
+5a_5_12	umbrella
+5a_5_13	raincoat
+5a_5_14	worry
+5a_5_15	fine
+5a_5_16	fog
+5a_5_17	flood
+5a_5_18	fire
+5a_5_19	know
+5a_5_20	before
+5a_5_21	go hiking
+5a_5_22	bring
+5b_0_0	must
+5b_0_1	sir
+5b_0_2	inside
+5b_0_3	scare
+5b_0_4	password
+5b_0_5	line
+5b_0_6	wait
+5b_0_7	guard
+5b_0_8	stand
+5b_0_9	shout
+5b_0_10	smoke
+5b_0_11	flash
+5b_0_12	open
+5b_0_13	return
+5b_0_14	borrow
+5b_0_15	write
+5b_1_0	along
+5b_1_1	street
+5b_1_2	station
+5b_1_3	next
+5b_1_4	far
+5b_1_5	cinema
+5b_1_6	between
+5b_1_7	city
+5b_1_8	behind
+5b_1_9	left
+5b_1_10	teach
+5b_1_11	litter
+5b_1_12	recycle
+5b_1_13	taxi
+5b_1_14	traffic
+5b_1_15	direct
+5b_1_16	artist
+5b_1_17	Ms
+5b_1_18	scientist
+5b_1_19	volunteer
+5b_1_20	live
+5b_1_21	train
+5b_1_22	lost
+5b_1_23	sign
+5b_1_24	note
+5b_1_25	foreign
+5b_1_26	visitor
+5b_2_0	January
+5b_2_1	February
+5b_2_2	skate
+5b_2_3	holiday
+5b_2_4	March
+5b_2_5	April
+5b_2_6	May
+5b_2_7	June
+5b_2_8	party
+5b_2_9	celebrate
+5b_2_10	December
+5b_2_11	Christmas
+5b_2_12	turkey
+5b_2_13	July
+5b_2_14	August
+5b_2_15	September
+5b_2_16	October
+5b_2_17	November
+5b_2_18	country
+5b_2_19	sit
+5b_2_20	beside
+5b_2_21	west
+5b_2_22	cup
+5b_2_23	sunshine
+5b_2_24	catch
+5b_2_25	ago
+5b_2_26	ice
+5b_2_27	Labour Day
+5b_2_28	Dragon Boat Festival
+5b_2_29	CPC Founding Day
+5b_2_30	PLA Day
+5b_2_31	National Day
+5b_3_0	hometown
+5b_3_1	its
+5b_3_2	common
+5b_3_3	beach
+5b_3_4	desert
+5b_3_5	grassland
+5b_3_6	special
+5b_3_7	wild
+5b_3_8	kangaroo
+5b_3_9	koala
+5b_3_10	wish
+5b_3_11	could
+5b_3_12	high
+5b_3_13	island
+5b_3_14	travel
+5b_3_15	feel like
+5b_3_16	middle
+5b_3_17	painting
+5b_3_18	pyramid
+5b_3_19	ride
+5b_3_20	camel
+5b_3_21	even
+5b_3_22	Confucius
+5b_3_23	Beijing opera
+5b_3_24	Mount Taishan
+5b_3_25	India
+5b_3_26	Italy
+5b_3_27	Britain
+5b_3_28	Cairo
+5b_3_29	Hawaii
+5b_4_0	early
+5b_4_1	underground
+5b_4_2	bike
+5b_4_3	foot
+5b_4_4	on foot
+5b_4_5	plane
+5b_4_6	ship
+5b_4_7	hurt
+5b_4_8	environment
+5b_4_9	tip
+5b_4_10	health
+5b_4_11	carry
+5b_4_12	finally
+5b_4_13	suggest
+5b_4_14	everyday
+5b_5_0	internet
+5b_5_1	seafood
+5b_5_2	maybe
+5b_5_3	join
+5b_5_4	hill
+5b_5_5	explore
+5b_5_6	culture
+5b_5_7	hot pot
+5b_5_8	tour
+5b_5_9	local
+5b_5_10	history
+5b_5_11	plan
+5b_5_12	app
+5b_5_13	information
+5b_5_14	blog
+5b_5_15	magazine
+5b_5_16	northeast
+5b_5_17	building
+5b_5_18	palace
+5b_5_19	stone
+5b_5_20	last
+6a_0_0	was
+6a_0_1	climb
+6a_0_2	kilometre
+6a_0_3	gingerbread house
+6a_0_4	send
+6a_0_5	go
+6a_0_6	thousand
+6a_0_7	clay
+6a_0_8	see
+6a_0_9	village
+6a_0_10	eat
+6a_0_11	dry
+6a_0_12	take
+6a_0_13	view
+6a_0_14	inspiring
+6a_0_15	bamboo
+6a_0_16	pumpkin
+6a_0_17	restaurant
+6a_0_18	airport
+6a_0_19	New Zealand
+6a_0_20	Hong Kong-Zhuhai-Macao Bridge
+6a_0_21	Paris
+6a_0_22	Eiffel Tower
+6a_0_23	Terracotta Warriors
+6a_0_24	Jinggangshan Revolution Museum
+6a_0_25	the Red Army
+6a_1_0	paste
+6a_1_1	dress
+6a_1_2	gala
+6a_1_3	count down
+6a_1_4	marathon
+6a_1_5	as
+6a_1_6	race
+6a_1_7	run
+6a_1_8	cheer
+6a_1_9	book fair
+6a_1_10	writer
+6a_1_11	read
+6a_1_12	make
+6a_1_13	sing
+6a_1_14	wear
+6a_1_15	yesterday
+6a_1_16	notice
+6a_1_17	wake
+6a_1_18	later
+6a_1_19	judge
+6a_1_20	begin
+6a_1_21	win
+6a_1_22	winner
+6a_1_23	ever
+6a_1_24	exciting
+6a_2_0	cold
+6a_2_1	ill
+6a_2_2	head
+6a_2_3	runny nose
+6a_2_4	soon
+6a_2_5	fever
+6a_2_6	cough
+6a_2_7	discuss
+6a_2_8	diet
+6a_2_9	stay up
+6a_2_10	cry
+6a_2_11	another
+6a_2_12	call
+6a_2_13	email
+6a_2_14	unhappy
+6a_2_15	glass
+6a_2_16	may
+6a_2_17	add
+6a_2_18	video
+6a_2_19	better
+6a_3_0	money
+6a_3_1	pocket money
+6a_3_2	schoolbag
+6a_3_3	goods
+6a_3_4	drink
+6a_3_5	service
+6a_3_6	haircut
+6a_3_7	microscope
+6a_3_8	lucky
+6a_3_9	half
+6a_3_10	save up
+6a_3_11	sale
+6a_3_12	ticket
+6a_3_13	manage
+6a_3_14	sell
+6a_3_15	jar
+6a_3_16	for example
+6a_4_0	planet
+6a_4_1	earth
+6a_4_2	sky
+6a_4_3	daytime
+6a_4_4	cloud
+6a_4_5	moon
+6a_4_6	star
+6a_4_7	space
+6a_4_8	outer space
+6a_4_9	space station
+6a_4_10	ocean
+6a_4_11	marble
+6a_4_12	satellite
+6a_4_13	soil
+6a_4_14	alien
+6a_4_15	sunrise
+6a_4_16	rover
+6a_4_17	into
+6a_4_18	telescope
+6a_4_19	astronaut
+6a_4_20	spaceship
+6a_4_21	month
+6a_4_22	taikonaut
+6a_4_23	cloth
+6a_4_24	toothpaste
+6a_4_25	question
+6a_4_26	sunset
+6a_4_27	time
+6a_4_28	Mars
+6a_5_0	power
+6a_5_1	electricity
+6a_5_2	solar
+6a_5_3	type
+6a_5_4	energy
+6a_5_5	light
+6a_5_6	heat
+6a_5_7	cool
+6a_5_8	run
+6a_5_9	resource
+6a_5_10	run out
+6a_5_11	change
+6a_5_12	quick
+6a_5_13	shower
+6a_5_14	unplug
+6a_5_15	difference
+6a_5_16	reduce
+6a_5_17	air conditioner
+6a_5_18	drive
+6a_5_19	reuse
+6a_5_20	own
+6a_5_21	market
+6a_5_22	bottle
+6a_5_23	top
+6a_5_24	useful
+6a_5_25	dirty
+6a_5_26	side
+6b_0_0	younger
+6b_0_1	older
+6b_0_2	taller
+6b_0_3	shorter
+6b_0_4	longer
+6b_0_5	thinner
+6b_0_6	heavier
+6b_0_7	bigger
+6b_0_8	smaller
+6b_0_9	stronger
+6b_0_10	dinosaur
+6b_0_11	hall
+6b_0_12	metre
+6b_0_13	than
+6b_0_14	both
+6b_0_15	kilogram
+6b_0_16	countryside
+6b_0_17	lower
+6b_0_18	shadow
+6b_0_19	smarter
+6b_0_20	become
+6b_0_21	how tall
+6b_0_22	how heavy
+6b_1_0	cleaned
+6b_1_1	stayed
+6b_1_2	washed
+6b_1_3	watched
+6b_1_4	had
+6b_1_5	slept
+6b_1_6	read
+6b_1_7	saw
+6b_1_8	last
+6b_1_9	yesterday
+6b_1_10	before
+6b_1_11	drank
+6b_1_12	show
+6b_1_13	magazine
+6b_1_14	better
+6b_1_15	faster
+6b_1_16	hotel
+6b_1_17	fixed
+6b_1_18	broken
+6b_1_19	lamp
+6b_1_20	loud
+6b_1_21	enjoy
+6b_1_22	stay
+6b_1_23	had a cold
+6b_1_24	last weekend
+6b_2_0	went
+6b_2_1	camp
+6b_2_2	fishing
+6b_2_3	rode
+6b_2_4	hurt
+6b_2_5	ate
+6b_2_6	took
+6b_2_7	bought
+6b_2_8	fell
+6b_2_9	off
+6b_2_10	mule
+6b_2_11	beach
+6b_2_12	basket
+6b_2_13	part
+6b_2_14	licked
+6b_2_15	laughed
+6b_2_16	till
+6b_2_17	went camping
+6b_2_18	went fishing
+6b_2_19	took pictures
+6b_2_20	bought gifts
+6b_3_0	grass
+6b_3_1	gym
+6b_3_2	ago
+6b_3_3	cycling
+6b_3_4	badminton
+6b_3_5	star
+6b_3_6	easy
+6b_3_7	Internet
+6b_3_8	different
+6b_3_9	active
+6b_3_10	race
+6b_3_11	nothing
+6b_3_12	thought
+6b_3_13	felt
+6b_3_14	cheetah
+6b_3_15	trip
+6b_3_16	woke
+6b_3_17	dream
+6b_3_18	dining hall
+6b_3_19	go cycling
+6b_3_20	ice-skate
+6b_3_21	look up
+7a_0_0	unit
+7a_0_1	starter unit
+7a_0_2	section
+7a_0_3	greet
+7a_0_4	oh
+7a_0_5	everyone
+7a_0_6	start
+7a_0_7	conversation
+7a_0_8	spell
+7a_0_9	bell
+7a_0_10	Helen
+7a_0_11	Ella
+7a_0_12	Emma
+7a_0_13	Peter
+7a_0_14	Brown
+7a_0_15	PRC
+7a_0_16	PLA
+7a_0_17	VR
+7a_0_18	WHO
+7a_0_19	UN
+7a_0_20	Miller
+7a_1_0	bottle
+7a_1_1	eraser
+7a_1_2	key
+7a_1_3	thing
+7a_1_4	You're welcome
+7a_2_0	fun
+7a_2_1	yard
+7a_2_2	carrot
+7a_2_3	goose
+7a_2_4	count
+7a_2_5	another
+7a_2_6	else
+7a_2_7	circle
+7a_2_8	look at
+7a_3_0	make friends
+7a_3_1	get to know
+7a_3_2	each
+7a_3_3	other
+7a_3_4	each other
+7a_3_5	full
+7a_3_6	full name
+7a_3_7	grade
+7a_3_8	last name
+7a_3_9	classmate
+7a_3_10	class teacher
+7a_3_11	first name
+7a_3_12	mistake
+7a_3_13	country
+7a_3_14	same
+7a_3_15	twin
+7a_3_16	pot
+7a_3_17	tofu
+7a_3_18	need
+7a_3_19	parrot
+7a_3_20	guitar
+7a_3_21	tennis
+7a_3_22	play the guitar
+7a_3_23	would
+7a_3_24	would like to
+7a_3_25	information
+7a_3_26	hobby
+7a_3_27	re
+7a_3_28	Green
+7a_3_29	UK
+7a_3_30	US
+7a_3_31	Smith
+7a_3_32	Lisa
+7a_3_33	Tom
+7a_3_34	hot pot
+7a_3_35	Sally
+7a_3_36	Wood
+7a_3_37	Sydney
+7a_3_38	Australia
+7a_3_39	Mapo tofu
+7a_3_40	Beijing roast duck
+7a_3_41	Singapore
+7a_3_42	the Great Wall
+7a_3_43	Pauline
+7a_3_44	Lee
+7a_3_45	Coco
+7a_3_46	London
+7a_4_0	mean
+7a_4_1	husband
+7a_4_2	bat
+7a_4_3	ping-pong bat
+7a_4_4	play ping-pong
+7a_4_5	together
+7a_4_6	every day
+7a_4_7	spend
+7a_4_8	a lot of
+7a_4_9	hey
+7a_4_10	really
+7a_4_11	member
+7a_4_12	activity
+7a_4_13	chess
+7a_4_14	Chinese chess
+7a_4_15	a lot
+7a_4_16	grandparent
+7a_4_17	funny
+7a_4_18	laugh
+7a_4_19	different
+7a_4_20	have fun
+7a_4_21	hat
+7a_4_22	handsome
+7a_4_23	knee
+7a_4_24	at night
+7a_4_25	grandchild
+7a_4_26	son
+7a_4_27	listen to
+7a_4_28	next to
+7a_4_29	David
+7a_4_30	Jim
+7a_4_31	Kate
+7a_4_32	Lily
+7a_4_33	Ireland
+7a_4_34	Fred
+7a_4_35	Sam
+7a_4_36	Jane
+7a_4_37	Jack
+7a_4_38	Sarah
+7a_4_39	Oscar
+7a_4_40	Lucy
+7a_5_0	hall
+7a_5_1	dining hall
+7a_5_2	in front of
+7a_5_3	building
+7a_5_4	in the middle of
+7a_5_5	across
+7a_5_6	across from
+7a_5_7	centre
+7a_5_8	gym
+7a_5_9	field
+7a_5_10	sports field
+7a_5_11	office
+7a_5_12	large
+7a_5_13	special
+7a_5_14	smart
+7a_5_15	whiteboard
+7a_5_16	put up
+7a_5_17	important
+7a_5_18	notice
+7a_5_19	locker
+7a_5_20	drawer
+7a_5_21	at the back
+7a_5_22	corner
+7a_5_23	bookcase
+7a_5_24	screen
+7a_5_25	at school
+7a_5_26	different from
+7a_5_27	modern
+7a_5_28	do exercises
+7a_5_29	amazing
+7a_5_30	raise
+7a_5_31	flag
+7a_5_32	most
+7a_5_33	change
+7a_5_34	seat
+7a_5_35	delicious
+7a_5_36	How about
+7a_5_37	yours
+7a_5_38	send
+7a_5_39	similar
+7a_5_40	similar to
+7a_5_41	sound
+7a_5_42	bye for now
+7a_5_43	Flora
+7a_6_0	biology
+7a_6_1	IT
+7a_6_2	geography
+7a_6_3	history
+7a_6_4	boring
+7a_6_5	useful
+7a_6_6	exciting
+7a_6_7	past
+7a_6_8	good with
+7a_6_9	number
+7a_6_10	reason
+7a_6_11	good at
+7a_6_12	remember
+7a_6_13	as
+7a_6_14	AM
+7a_6_15	PM
+7a_6_16	French
+7a_6_17	excellent
+7a_6_18	instrument
+7a_6_19	singer
+7a_6_20	future
+7a_6_21	in the future
+7a_6_22	term
+7a_6_23	work out
+7a_6_24	problem
+7a_6_25	in class
+7a_6_26	magic
+7a_6_27	life
+7a_6_28	scientist
+7a_6_29	both
+7a_6_30	Baker
+7a_6_31	Mike
+7a_6_32	Davis
+7a_6_33	Canada
+7a_7_0	club
+7a_7_1	join
+7a_7_2	choose
+7a_7_3	drama
+7a_7_4	play Chinese chess
+7a_7_5	feeling
+7a_7_6	news
+7a_7_7	musical
+7a_7_8	musical instrument
+7a_7_9	exactly
+7a_7_10	violin
+7a_7_11	drum
+7a_7_12	ability
+7a_7_13	paint
+7a_7_14	climb
+7a_7_15	even
+7a_7_16	more
+7a_7_17	act
+7a_7_18	act out
+7a_7_19	at home
+7a_7_20	interested
+7a_7_21	interested in
+7a_7_22	nature
+7a_7_23	hike
+7a_7_24	beef
+7a_7_25	soon
+7a_7_26	than
+7a_7_27	more than
+7a_7_28	mind
+7a_7_29	fall
+7a_7_30	fall in love with
+7a_7_31	take photos
+7a_7_32	collect
+7a_7_33	insect
+7a_7_34	discover
+7a_7_35	wildlife
+7a_7_36	Linda
+7a_7_37	Alice
+7a_7_38	Bill
+7a_7_39	Jenny
+7a_8_0	make use of
+7a_8_1	quarter
+7a_8_2	shower
+7a_8_3	take a shower
+7a_8_4	get dressed
+7a_8_5	brush
+7a_8_6	tooth
+7a_8_7	duty
+7a_8_8	on duty
+7a_8_9	usually
+7a_8_10	get up
+7a_8_11	reporter
+7a_8_12	around
+7a_8_13	homework
+7a_8_14	go to bed
+7a_8_15	saying
+7a_8_16	rise
+7a_8_17	stay
+7a_8_18	routine
+7a_8_19	restaurant
+7a_8_20	housework
+7a_8_21	while
+7a_8_22	weekend
+7a_8_23	at weekends
+7a_8_24	daily
+7a_8_25	daily routine
+7a_8_26	only
+7a_8_27	break
+7a_8_28	Finnish
+7a_8_29	finish
+7a_8_30	hockey
+7a_8_31	ice hockey
+7a_8_32	already
+7a_8_33	dark
+7a_8_34	outside
+7a_8_35	part
+7a_8_36	everyday
+7a_8_37	prepare
+7a_8_38	Timo
+7a_8_39	Halla
+7a_8_40	Helsinki
+7a_8_41	Finland
+7a_8_42	home economics
+7a_9_0	celebrate
+7a_9_1	surprise
+7a_9_2	something
+7a_9_3	sale
+7a_9_4	kilo
+7a_9_5	yogurt
+7a_9_6	total
+7a_9_7	price
+7a_9_8	balloon
+7a_9_9	chocolate
+7a_9_10	pizza
+7a_9_11	list
+7a_9_12	own
+7a_9_13	example
+7a_9_14	for example
+7a_9_15	language
+7a_9_16	international
+7a_9_17	mark
+7a_9_18	national
+7a_9_19	found
+7a_9_20	meaningful
+7a_9_21	make a wish
+7a_9_22	celebration
+7a_9_23	post
+7a_9_24	contact
+7a_9_25	symbol
+7a_9_26	take a photo
+7a_9_27	village
+7a_9_28	grow
+7a_9_29	blow
+7a_9_30	blow out
+7a_9_31	enjoy
+7a_9_32	height
+7a_9_33	later
+7a_9_34	next time
+7a_9_35	whom
+7a_9_36	William Shakespeare
+7a_9_37	Florence Nightingale
+7a_9_38	National Day
+7a_9_39	CPC Founding Day
+7a_9_40	PLA Day
+7a_9_41	Judy
+7a_9_42	Clark
+7b_0_0	fox
+7b_0_1	giraffe
+7b_0_2	eagle
+7b_0_3	wolf
+7b_0_4	penguin
+7b_0_5	care
+7b_0_6	take care of
+7b_0_7	sandwich
+7b_0_8	snake
+7b_0_9	scary
+7b_0_10	neck
+7b_0_11	guess
+7b_0_12	shark
+7b_0_13	whale
+7b_0_14	huge
+7b_0_15	dangerous
+7b_0_16	save
+7b_0_17	luck
+7b_0_18	Thai
+7b_0_19	trunk
+7b_0_20	pick
+7b_0_21	pick up
+7b_0_22	carry
+7b_0_23	playful
+7b_0_24	swimmer
+7b_0_25	one another
+7b_0_26	look after
+7b_0_27	culture
+7b_0_28	however
+7b_0_29	danger
+7b_0_30	in danger
+7b_0_31	forest
+7b_0_32	cut down
+7b_0_33	too many
+7b_0_34	kill
+7b_0_35	ivory
+7b_0_36	made of
+7b_0_37	friendly
+7b_0_38	quite
+7b_0_39	quite a
+7b_0_40	fur
+7b_0_41	blind
+7b_0_42	hearing
+7b_0_43	Antarctica
+7b_0_44	Africa
+7b_0_45	Malee
+7b_0_46	Thailand
+7b_1_0	rule
+7b_1_1	order
+7b_1_2	follow
+7b_1_3	late for
+7b_1_4	arrive
+7b_1_5	on time
+7b_1_6	hallway
+7b_1_7	uniform
+7b_1_8	litter
+7b_1_9	polite
+7b_1_10	treat
+7b_1_11	respect
+7b_1_12	if
+7b_1_13	jacket
+7b_1_14	have to
+7b_1_15	everything
+7b_1_16	lend
+7b_1_17	sweet
+7b_1_18	snack
+7b_1_19	of course
+7b_1_20	mobile
+7b_1_21	mobile phone
+7b_1_22	turn off
+7b_1_23	queue
+7b_1_24	jump the queue
+7b_1_25	feed
+7b_1_26	leave
+7b_1_27	absent
+7b_1_28	absent from
+7b_1_29	shh
+7b_1_30	quietly
+7b_1_31	put on
+7b_1_32	belt
+7b_1_33	noise
+7b_1_34	unhappy
+7b_1_35	Dr
+7b_1_36	make the bed
+7b_1_37	either
+7b_1_38	practise
+7b_1_39	hang
+7b_1_40	hang out
+7b_1_41	weekday
+7b_1_42	awful
+7b_1_43	become
+7b_1_44	better
+7b_1_45	person
+7b_1_46	focus
+7b_1_47	focus on
+7b_1_48	build
+7b_1_49	spirit
+7b_1_50	think about
+7b_1_51	relax
+7b_1_52	advice
+7b_1_53	understand
+7b_1_54	untidy
+7b_1_55	Mary
+7b_1_56	Tony
+7b_1_57	Anne
+7b_1_58	Eric
+7b_2_0	fit
+7b_2_1	baseball
+7b_2_2	glove
+7b_2_3	mat
+7b_2_4	rope
+7b_2_5	jump rope
+7b_2_6	racket
+7b_2_7	hardly
+7b_2_8	ever
+7b_2_9	hardly ever
+7b_2_10	once
+7b_2_11	twice
+7b_2_12	mine
+7b_2_13	hers
+7b_2_14	maybe
+7b_2_15	well-used
+7b_2_16	practice
+7b_2_17	perfect
+7b_2_18	seldom
+7b_2_19	badminton
+7b_2_20	double
+7b_2_21	sometime
+7b_2_22	volleyball
+7b_2_23	theirs
+7b_2_24	ours
+7b_2_25	jog
+7b_2_26	few
+7b_2_27	a few
+7b_2_28	excuse
+7b_2_29	excuse me
+7b_2_30	over there
+7b_2_31	just
+7b_2_32	T-shirt
+7b_2_33	belong
+7b_2_34	belong to
+7b_2_35	working
+7b_2_36	working day
+7b_2_37	full of
+7b_2_38	energy
+7b_2_39	group
+7b_2_40	skateboard
+7b_2_41	encourage
+7b_2_42	trick
+7b_2_43	succeed
+7b_2_44	skateboarding
+7b_2_45	goal
+7b_2_46	sit-up
+7b_2_47	work out
+7b_2_48	app
+7b_2_49	progress
+7b_2_50	match
+7b_2_51	team
+7b_2_52	lose
+7b_2_53	teenager
+7b_2_54	Steve
+7b_3_0	watermelon
+7b_3_1	cabbage
+7b_3_2	mutton
+7b_3_3	cookie
+7b_3_4	onion
+7b_3_5	dumpling
+7b_3_6	coffee
+7b_3_7	bean
+7b_3_8	chip
+7b_3_9	fish and chips
+7b_3_10	salad
+7b_3_11	porridge
+7b_3_12	waiter
+7b_3_13	What about
+7b_3_14	taste
+7b_3_15	anything
+7b_3_16	dish
+7b_3_17	choice
+7b_3_18	meal
+7b_3_19	pork
+7b_3_20	strawberry
+7b_3_21	menu
+7b_3_22	customer
+7b_3_23	serve
+7b_3_24	waitress
+7b_3_25	sir
+7b_3_26	bill
+7b_3_27	go with
+7b_3_28	instead
+7b_3_29	pear
+7b_3_30	too much
+7b_3_31	sugar
+7b_3_32	newsletter
+7b_3_33	improve
+7b_3_34	habit
+7b_3_35	fast food
+7b_3_36	salt
+7b_3_37	fat
+7b_3_38	weight
+7b_3_39	hamburger
+7b_3_40	cause
+7b_3_41	heart
+7b_3_42	balanced
+7b_3_43	sleepy
+7b_3_44	after all
+7b_3_45	away
+7b_3_46	poor
+7b_3_47	result
+7b_3_48	article
+7b_3_49	common
+7b_3_50	among
+7b_3_51	soft
+7b_3_52	soft drink
+7b_3_53	enough
+7b_3_54	thirsty
+7b_3_55	Gongbao chicken
+7b_3_56	America
+7b_3_57	Dongpo pork
+7b_3_58	Joy Clinic
+7b_4_0	right now
+7b_4_1	ride
+7b_4_2	moment
+7b_4_3	at the moment
+7b_4_4	work on
+7b_4_5	dragon
+7b_4_6	festival
+7b_4_7	hold
+7b_4_8	hold on
+7b_4_9	voice
+7b_4_10	race
+7b_4_11	darling
+7b_4_12	somebody
+7b_4_13	could
+7b_4_14	message
+7b_4_15	take a message
+7b_4_16	leave a message
+7b_4_17	call back
+7b_4_18	kick
+7b_4_19	wow
+7b_4_20	online
+7b_4_21	shuttlecock
+7b_4_22	sight
+7b_4_23	exam
+7b_4_24	hope
+7b_4_25	forward
+7b_4_26	look forward to
+7b_4_27	skate
+7b_4_28	happen
+7b_4_29	zone
+7b_4_30	time zone
+7b_4_31	around the world
+7b_4_32	rush
+7b_4_33	in a hurry
+7b_4_34	shine
+7b_4_35	brightly
+7b_4_36	colourful
+7b_4_37	slowly
+7b_4_38	such
+7b_4_39	such as
+7b_4_40	painting
+7b_4_41	market
+7b_4_42	side
+7b_4_43	side by side
+7b_4_44	rush hour
+7b_4_45	subway
+7b_4_46	bright
+7b_4_47	drop
+7b_4_48	drop off
+7b_4_49	passenger
+7b_4_50	central
+7b_4_51	explain
+7b_4_52	take part in
+7b_4_53	tour
+7b_4_54	sunshine
+7b_4_55	drive
+7b_4_56	Adam
+7b_4_57	Dragon Boat Festival
+7b_4_58	Beth
+7b_4_59	Nairobi
+7b_4_60	New York
+7b_4_61	Kenya
+7b_4_62	USA
+7b_4_63	Central Park
+7b_5_0	rain or shine
+7b_5_1	affect
+7b_5_2	dry
+7b_5_3	lightning
+7b_5_4	stormy
+7b_5_5	north
+7b_5_6	west
+7b_5_7	south
+7b_5_8	east
+7b_5_9	stay in
+7b_5_10	lucky
+7b_5_11	lucky you
+7b_5_12	sunbathe
+7b_5_13	some day
+7b_5_14	temperature
+7b_5_15	snowman
+7b_5_16	heavily
+7b_5_17	snowy
+7b_5_18	beach volleyball
+7b_5_19	high
+7b_5_20	freezing
+7b_5_21	tourist
+7b_5_22	mount
+7b_5_23	cloud
+7b_5_24	feel like
+7b_5_25	magical
+7b_5_26	rock
+7b_5_27	rest
+7b_5_28	area
+7b_5_29	rest area
+7b_5_30	make progress
+7b_5_31	although
+7b_5_32	still
+7b_5_33	in high spirits
+7b_5_34	experience
+7b_5_35	through
+7b_5_36	glad
+7b_5_37	peak
+7b_5_38	grey
+7b_5_39	because of
+7b_5_40	fog
+7b_5_41	ground
+7b_5_42	wet
+7b_5_43	tiring
+7b_5_44	seem
+7b_5_45	sunlight
+7b_5_46	at the top
+7b_5_47	description
+7b_5_48	mountain
+7b_5_49	at the start
+7b_5_50	end
+7b_5_51	at the end
+7b_5_52	storm
+7b_5_53	pour
+7b_5_54	wind
+7b_5_55	shout
+7b_5_56	run after
+7b_5_57	Anna
+7b_5_58	John
+7b_5_59	Stockholm
+7b_5_60	Mount Huangshan
+7b_5_61	Bright Peak
+7b_6_0	meet up
+7b_6_1	museum
+7b_6_2	exhibition
+7b_6_3	direction
+7b_6_4	trip
+7b_6_5	wastewater
+7b_6_6	plant
+7b_6_7	into
+7b_6_8	screen
+7b_6_9	remove
+7b_6_10	piece
+7b_6_11	waste
+7b_6_12	machine
+7b_6_13	germ
+7b_6_14	step
+7b_6_15	used to
+7b_6_16	realize
+7b_6_17	inside
+7b_6_18	go on a trip
+7b_6_19	process
+7b_6_20	theatre
+7b_6_21	factory
+7b_6_22	terrible
+7b_6_23	actor
+7b_6_24	gun
+7b_6_25	try on
+7b_6_26	along
+7b_6_27	road
+7b_6_28	create
+7b_6_29	record
+7b_6_30	thought
+7b_6_31	skill
+7b_6_32	write down
+7b_6_33	explore
+7b_6_34	tent
+7b_6_35	cucumber
+7b_6_36	straight
+7b_6_37	fill
+7b_6_38	basket
+7b_6_39	teach
+7b_6_40	branch
+7b_6_41	leaf
+7b_6_42	finally
+7b_6_43	think of
+7b_6_44	grain
+7b_6_45	fresh
+7b_6_46	certainly
+7b_6_47	diary
+7b_6_48	entry
+7b_6_49	agree
+7b_6_50	agree with
+7b_7_0	upon
+7b_7_1	once upon a time
+7b_7_2	bite
+7b_7_3	bite through
+7b_7_4	net
+7b_7_5	hunter
+7b_7_6	promise
+7b_7_7	long ago
+7b_7_8	war
+7b_7_9	neighbour
+7b_7_10	wise
+7b_7_11	emperor
+7b_7_12	lie
+7b_7_13	pretend
+7b_7_14	official
+7b_7_15	silly
+7b_7_16	decide
+7b_7_17	praise
+7b_7_18	afraid
+7b_7_19	suddenly
+7b_7_20	at first
+7b_7_21	truth
+7b_7_22	tell the truth
+7b_7_23	make money
+7b_7_24	true
+7b_7_25	hate
+7b_7_26	get out
+7b_7_27	king
+7b_7_28	artist
+7b_7_29	quickly
+7b_7_30	smile
+7b_7_31	all over
+7b_7_32	ugly
+7b_7_33	duckling
+7b_7_34	real
+7b_7_35	laugh at
+7b_7_36	go away
+7b_7_37	search
+7b_7_38	search for
+7b_7_39	hen
+7b_7_40	hopefully
+7b_7_41	purr
+7b_7_42	lay
+7b_7_43	swan
+7b_7_44	feather
+7b_7_45	size
+7b_7_46	only if
+7b_7_47	fisherman
+7b_7_48	fishing
+7b_7_49	come out
+7b_7_50	genie
+7b_7_51	die
+7b_7_52	make a promise
+7b_7_53	someone
+7b_7_54	set
+7b_7_55	rich
+7b_7_56	powerful
+7b_7_57	anyone
+7b_7_58	instead of
+7b_7_59	himself
+7b_7_60	in the end
+7b_7_61	Hans Christian Andersen
+8a_0_0	ancient
+8a_0_1	camp
+8a_0_2	landscape
+8a_0_3	strange
+8a_0_4	vacation
+8a_0_5	fantastic
+8a_0_6	town
+8a_0_7	breath
+8a_0_8	especially
+8a_0_9	steamed chicken soup
+8a_0_10	anywhere
+8a_0_11	nothing
+8a_0_12	relaxing
+8a_0_13	guide
+8a_0_14	scenery
+8a_0_15	silk
+8a_0_16	scarf
+8a_0_17	ready
+8a_0_18	somewhere
+8a_0_19	myself
+8a_0_20	nothing but
+8a_0_21	hotel
+8a_0_22	comfortable
+8a_0_23	bored
+8a_0_24	sky
+8a_0_25	towards
+8a_0_26	rainbow
+8a_0_27	square
+8a_0_28	during
+8a_0_29	victory
+8a_0_30	Russian
+8a_0_31	fight
+8a_0_32	against
+8a_0_33	artwork
+8a_0_34	thousands of
+8a_0_35	tear
+8a_0_36	remind
+8a_0_37	peace
+8a_0_38	easily
+8a_0_39	forget
+8a_0_40	noon
+8a_0_41	sick
+8a_0_42	metro
+8a_0_43	station
+8a_0_44	palace
+8a_0_45	accordion
+8a_0_46	get together
+8a_0_47	in the sun
+8a_0_48	tower
+8a_0_49	might
+8a_0_50	budget
+8a_0_51	passport
+8a_0_52	forgetful
+8a_0_53	faraway
+8a_0_54	regular
+8a_0_55	countryside
+8a_0_56	turn around
+8a_0_57	surprised
+8a_0_58	deer
+8a_0_59	probably
+8a_0_60	look for
+8a_0_61	Guest-Greeting Pine
+8a_0_62	Sea of Clouds
+8a_0_63	Seattle
+8a_0_64	Red Square
+8a_0_65	Alexander Garden
+8a_0_66	Vincent
+8a_0_67	Moscow
+8a_0_68	Russia
+8a_0_69	the Victory Museum
+8a_0_70	Nazi
+8a_0_71	World War II
+8a_0_72	Moscow Metro
+8a_0_73	Scotland
+8a_1_0	pack
+8a_1_1	pack up
+8a_1_2	bathroom
+8a_1_3	sort
+8a_1_4	bedroom
+8a_1_5	balcony
+8a_1_6	hang up
+8a_1_7	invite
+8a_1_8	living room
+8a_1_9	arrival
+8a_1_10	yet
+8a_1_11	add
+8a_1_12	go shopping
+8a_1_13	biscuit
+8a_1_14	borrow
+8a_1_15	plan
+8a_1_16	treasure
+8a_1_17	hunt
+8a_1_18	treasure hunt
+8a_1_19	lift
+8a_1_20	until
+8a_1_21	be careful with
+8a_1_22	movie
+8a_1_23	the movies
+8a_1_24	dead
+8a_1_25	note
+8a_1_26	take notes
+8a_1_27	clean up
+8a_1_28	community
+8a_1_29	rubbish
+8a_1_30	almost
+8a_1_31	journey
+8a_1_32	pull
+8a_1_33	luggage
+8a_1_34	ah
+8a_1_35	mm
+8a_1_36	familiar
+8a_1_37	joke
+8a_1_38	several
+8a_1_39	nod
+8a_1_40	writer
+8a_1_41	text
+8a_1_42	describe
+8a_1_43	wherever
+8a_1_44	matter
+8a_1_45	no matter
+8a_1_46	perhaps
+8a_1_47	plate
+8a_1_48	freshly
+8a_1_49	smell
+8a_1_50	joy
+8a_1_51	apartment
+8a_1_52	block
+8a_1_53	decorate
+8a_1_54	cover
+8a_1_55	poster
+8a_1_56	scissors
+8a_1_57	glue
+8a_1_58	paper-cut
+8a_2_0	compare
+8a_2_1	shy
+8a_2_2	lazy
+8a_2_3	loud
+8a_2_4	outgoing
+8a_2_5	hard-working
+8a_2_6	perform
+8a_2_7	alone
+8a_2_8	solve
+8a_2_9	flute
+8a_2_10	congratulation
+8a_2_11	Congratulations
+8a_2_12	prize
+8a_2_13	attend
+8a_2_14	besides
+8a_2_15	spare
+8a_2_16	spare time
+8a_2_17	pleasure
+8a_2_18	appearance
+8a_2_19	personality
+8a_2_20	serious
+8a_2_21	strength
+8a_2_22	slim
+8a_2_23	fact
+8a_2_24	population
+8a_2_25	km
+8a_2_26	average
+8a_2_27	rainfall
+8a_2_28	per
+8a_2_29	mm
+8a_2_30	pleasant
+8a_2_31	forum
+8a_2_32	difference
+8a_2_33	alike
+8a_2_34	mirror
+8a_2_35	interest
+8a_2_36	novel
+8a_2_37	sense
+8a_2_38	humour
+8a_2_39	thanks to
+8a_2_40	opinion
+8a_2_41	make a mistake
+8a_2_42	less
+8a_2_43	straightforward
+8a_2_44	honest
+8a_2_45	direct
+8a_2_46	similarity
+8a_2_47	friendship
+8a_2_48	metre
+8a_2_49	prince
+8a_2_50	character
+8a_2_51	pauper
+8a_2_52	exchange
+8a_2_53	accident
+8a_2_54	by accident
+8a_2_55	expect
+8a_2_56	silver
+8a_2_57	lining
+8a_2_58	silver lining
+8a_2_59	situation
+8a_2_60	care about
+8a_2_61	reach
+8a_2_62	reach for
+8a_2_63	touch
+8a_2_64	lend a hand
+8a_2_65	Julie
+8a_2_66	Vancouver
+8a_2_67	Matt
+8a_2_68	Stephen
+8a_2_69	Diana
+8a_2_70	Edward
+8a_2_71	Mark Twain
+8a_2_72	Rose
+8a_3_0	moss
+8a_3_1	redwood
+8a_3_2	cheetah
+8a_3_3	folding
+8a_3_4	folding fan
+8a_3_5	bamboo
+8a_3_6	yeah
+8a_3_7	popular
+8a_3_8	goodness
+8a_3_9	tool
+8a_3_10	actually
+8a_3_11	shoot
+8a_3_12	appear
+8a_3_13	feel free
+8a_3_14	land
+8a_3_15	African
+8a_3_16	rose
+8a_3_17	peony
+8a_3_18	lotus
+8a_3_19	butterfly
+8a_3_20	wing
+8a_3_21	frog
+8a_3_22	up to
+8a_3_23	weigh
+8a_3_24	kg
+8a_3_25	ginkgo
+8a_3_26	believe
+8a_3_27	province
+8a_3_28	take a walk
+8a_3_29	connect
+8a_3_30	connected
+8a_3_31	be connected with
+8a_3_32	without
+8a_3_33	imagine
+8a_3_34	honey
+8a_3_35	disappointed
+8a_3_36	connection
+8a_3_37	pollination
+8a_3_38	pollen
+8a_3_39	action
+8a_3_40	in fact
+8a_3_41	per cent
+8a_3_42	for this reason
+8a_3_43	planet
+8a_3_44	in order to
+8a_3_45	store
+8a_3_46	honeycomb
+8a_3_47	communicate
+8a_3_48	play a part
+8a_3_49	ecosystem
+8a_3_50	protect
+8a_3_51	importance
+8a_3_52	title
+8a_3_53	human
+8a_3_54	ant
+8a_3_55	happiness
+8a_3_56	disappoint
+8a_3_57	mushroom
+8a_3_58	ton
+8a_3_59	role
+8a_3_60	play a role
+8a_3_61	pea
+8a_3_62	climate
+8a_3_63	ocean
+8a_3_64	except
+8a_3_65	tiny
+8a_3_66	lively
+8a_3_67	the Arctic Ocean
+8a_3_68	Billy
+8a_4_0	pepper
+8a_4_1	cut up
+8a_4_2	mix
+8a_4_3	bake
+8a_4_4	oven
+8a_4_5	flour
+8a_4_6	boil
+8a_4_7	butter
+8a_4_8	cheese
+8a_4_9	tablespoon
+8a_4_10	mash
+8a_4_11	mashed potatoes
+8a_4_12	stir-fry
+8a_4_13	do with
+8a_4_14	bowl
+8a_4_15	heat
+8a_4_16	oil
+8a_4_17	pan
+8a_4_18	simple
+8a_4_19	ingredient
+8a_4_20	instruction
+8a_4_21	steamed fish
+8a_4_22	sour
+8a_4_23	hot and sour soup
+8a_4_24	mess
+8a_4_25	pretty
+8a_4_26	Christmas
+8a_4_27	pancake
+8a_4_28	dream
+8a_4_29	university
+8a_4_30	go boating
+8a_4_31	memory
+8a_4_32	visible
+8a_4_33	pumpkin
+8a_4_34	pie
+8a_4_35	warm up
+8a_4_36	cinnamon
+8a_4_37	sweetness
+8a_4_38	college
+8a_4_39	host
+8a_4_40	hostess
+8a_4_41	recipe
+8a_4_42	cream
+8a_4_43	crust
+8a_4_44	mixture
+8a_4_45	least
+8a_4_46	at least
+8a_4_47	secret
+8a_4_48	according to
+8a_4_49	whenever
+8a_4_50	item
+8a_4_51	spaghetti
+8a_4_52	spoon
+8a_4_53	slice
+8a_4_54	couple
+8a_4_55	island
+8a_4_56	wife
+8a_4_57	separate
+8a_4_58	born
+8a_4_59	one by one
+8a_4_60	Thanksgiving
+8a_4_61	Guoqiao Rice Noodles
+8a_5_0	yourself
+8a_5_1	engineer
+8a_5_2	fashion
+8a_5_3	designer
+8a_5_4	director
+8a_5_5	musician
+8a_5_6	fireman
+8a_5_7	AI
+8a_5_8	essay
+8a_5_9	classic
+8a_5_10	make sure
+8a_5_11	literature
+8a_5_12	athlete
+8a_5_13	photographer
+8a_5_14	painter
+8a_5_15	businessman
+8a_5_16	actress
+8a_5_17	lawyer
+8a_5_18	law
+8a_5_19	bath
+8a_5_20	miss
+8a_5_21	be tired of
+8a_5_22	able
+8a_5_23	stick
+8a_5_24	resolution
+8a_5_25	mini-goal
+8a_5_26	achieve
+8a_5_27	physical
+8a_5_28	health
+8a_5_29	healthily
+8a_5_30	take up
+8a_5_31	photography
+8a_5_32	self-improvement
+8a_5_33	confident
+8a_5_34	organized
+8a_5_35	wisely
+8a_5_36	possible
+8a_5_37	paragraph
+8a_5_38	introduce
+8a_5_39	meaning
+8a_5_40	fail
+8a_5_41	ahead
+8a_5_42	put out
+8a_5_43	design
+8a_5_44	bridge
+8a_5_45	final
+8a_5_46	confidence
+8a_5_47	find out
+8a_5_48	draw to a close
+8a_5_49	form
+8a_5_50	relationship
+8a_5_51	push-up
+8a_5_52	energetic
+8a_5_53	last but not least
+8a_5_54	Jason
+8a_5_55	Tina
+8a_6_0	prediction
+8a_6_1	outer
+8a_6_2	outer space
+8a_6_3	worse
+8a_6_4	take over
+8a_6_5	sci-fi
+8a_6_6	ticket
+8a_6_7	positive
+8a_6_8	traffic
+8a_6_9	technology
+8a_6_10	video
+8a_6_11	transport
+8a_6_12	system
+8a_6_13	efficient
+8a_6_14	education
+8a_6_15	length
+8a_6_16	topic
+8a_6_17	partner
+8a_6_18	shall
+8a_6_19	Shall I
+8a_6_20	pass
+8a_6_21	winner
+8a_6_22	cure
+8a_6_23	cancer
+8a_6_24	concert
+8a_6_25	cash
+8a_6_26	wallet
+8a_6_27	guest
+8a_6_28	chief
+8a_6_29	researcher
+8a_6_30	research
+8a_6_31	futurist
+8a_6_32	everywhere
+8a_6_33	robotics
+8a_6_34	industry
+8a_6_35	service
+8a_6_36	disaster
+8a_6_37	emergency
+8a_6_38	disappear
+8a_6_39	challenging
+8a_6_40	pilot
+8a_6_41	expert
+8a_6_42	replace
+8a_6_43	creativity
+8a_6_44	emotional
+8a_6_45	intelligence
+8a_6_46	emotional intelligence
+8a_6_47	mention
+8a_6_48	refrigerator
+8a_6_49	low
+8a_6_50	run low
+8a_6_51	accept
+8a_6_52	influence
+8a_6_53	creative
+8a_6_54	impossible
+8a_6_55	quality
+8a_6_56	develop
+8a_6_57	German
+8a_6_58	valuable
+8a_6_59	public
+8a_6_60	medical
+8a_6_61	challenge
+8a_6_62	task
+8a_6_63	depend
+8a_6_64	depend on
+8a_6_65	come over
+8a_6_66	come true
+8a_6_67	as long as
+8a_6_68	Jennifer
+8a_6_69	Harry
+8a_6_70	Asimov
+8a_6_71	France
+8a_6_72	Mandy
+8a_7_0	communication
+8a_7_1	face to face
+8a_7_2	text message
+8a_7_3	sign
+8a_7_4	speaker
+8a_7_5	rehearsal
+8a_7_6	local
+8a_7_7	face-to-face
+8a_7_8	professor
+8a_7_9	speech
+8a_7_10	argue
+8a_7_11	make up
+8a_7_12	in person
+8a_7_13	prefer
+8a_7_14	calm
+8a_7_15	worry about
+8a_7_16	expression
+8a_7_17	chance
+8a_7_18	meeting
+8a_7_19	difficulty
+8a_7_20	right away
+8a_7_21	line
+8a_7_22	detail
+8a_7_23	reunion
+8a_7_24	seriously
+8a_7_25	training
+8a_7_26	nervous
+8a_7_27	stranger
+8a_7_28	tip
+8a_7_29	carefully
+8a_7_30	listener
+8a_7_31	point
+8a_7_32	surely
+8a_7_33	continue
+8a_7_34	impolite
+8a_7_35	personal
+8a_7_36	move on
+8a_7_37	sincere
+8a_7_38	pay
+8a_7_39	attention
+8a_7_40	pay attention
+8a_7_41	be yourself
+8a_7_42	offer
+8a_7_43	reasonable
+8a_7_44	social
+8a_7_45	medium
+8a_7_46	social media
+8a_7_47	trust
+8a_7_48	misunderstanding
+8a_7_49	event
+8a_7_50	take place
+8a_7_51	cost
+8a_7_52	opportunity
+8a_7_53	benefit
+8a_7_54	reply
+8a_7_55	honour
+8a_7_56	sincerely
+8a_7_57	opening
+8a_7_58	closing
+8a_7_59	sentence
+8a_7_60	date
+8a_7_61	clause
+8a_7_62	Susan
+8a_7_63	Jones
+8b_0_0	calligraphy
+8b_0_1	ski
+8b_0_2	program
+8b_0_3	express
+8b_0_4	ice skating
+8b_0_5	instructor
+8b_0_6	give up
+8b_0_7	scared
+8b_0_8	scared of
+8b_0_9	fear
+8b_0_10	get over
+8b_0_11	up to
+8b_0_12	poem
+8b_0_13	single
+8b_0_14	stroke
+8b_0_15	ink
+8b_0_16	return
+8b_0_17	in return
+8b_0_18	deal
+8b_0_19	manage
+8b_0_20	ice-skate
+8b_0_21	get into
+8b_0_22	give it a go
+8b_0_23	kung fu
+8b_0_24	push
+8b_0_25	once in a while
+8b_0_26	chat
+8b_0_27	outing
+8b_0_28	go on an outing
+8b_0_29	reduce
+8b_0_30	stress
+8b_0_31	yoga
+8b_0_32	object
+8b_0_33	Italian
+8b_0_34	programmer
+8b_0_35	allow
+8b_0_36	achievement
+8b_0_37	coin
+8b_0_38	stamp
+8b_0_39	teenage
+8b_0_40	postcard
+8b_0_41	rather
+8b_0_42	old-fashioned
+8b_0_43	foreign
+8b_0_44	dream of
+8b_0_45	suggestion
+8b_0_46	failure
+8b_0_47	inspiration
+8b_0_48	strict
+8b_0_49	surprisingly
+8b_0_50	so far
+8b_0_51	stage
+8b_0_52	importantly
+8b_0_53	Luca
+8b_0_54	Bruno
+8b_0_55	India
+8b_0_56	Maya
+8b_0_57	Badal
+8b_0_58	Mogao Caves
+8b_1_0	ourselves
+8b_1_1	sore
+8b_1_2	throat
+8b_1_3	stomachache
+8b_1_4	headache
+8b_1_5	toothache
+8b_1_6	backache
+8b_1_7	suffer
+8b_1_8	suffer from
+8b_1_9	press
+8b_1_10	nosebleed
+8b_1_11	dentist
+8b_1_12	fever
+8b_1_13	stomach
+8b_1_14	avoid
+8b_1_15	gas
+8b_1_16	ache
+8b_1_17	X-ray
+8b_1_18	careless
+8b_1_19	runny
+8b_1_20	cough
+8b_1_21	bruised
+8b_1_22	take a seat
+8b_1_23	test
+8b_1_24	flu
+8b_1_25	medicine
+8b_1_26	mask
+8b_1_27	virus
+8b_1_28	description
+8b_1_29	patient
+8b_1_30	injury
+8b_1_31	illness
+8b_1_32	knife
+8b_1_33	safety
+8b_1_34	clear
+8b_1_35	pain
+8b_1_36	what's more
+8b_1_37	brightness
+8b_1_38	environment
+8b_1_39	cross
+8b_1_40	catch fire
+8b_1_41	themselves
+8b_1_42	fry
+8b_1_43	turn on
+8b_1_44	stove
+8b_1_45	happily
+8b_1_46	no way
+8b_1_47	burn
+8b_1_48	on fire
+8b_1_49	flame
+8b_1_50	panic
+8b_1_51	onto
+8b_1_52	throw
+8b_1_53	roll
+8b_1_54	quick
+8b_1_55	be about to
+8b_1_56	stop short
+8b_1_57	aid
+8b_1_58	first aid
+8b_1_59	extinguisher
+8b_1_60	eat out
+8b_1_61	tonight
+8b_1_62	sadly
+8b_1_63	smoke
+8b_1_64	luckily
+8b_1_65	badly
+8b_1_66	harm
+8b_1_67	pill
+8b_1_68	harmful
+8b_1_69	hit
+8b_1_70	shock
+8b_1_71	bleed
+8b_1_72	check
+8b_1_73	tight
+8b_1_74	peanut
+8b_1_75	nervously
+8b_1_76	allergic
+8b_1_77	from now on
+8b_1_78	Ben
+8b_1_79	Nancy
+8b_1_80	Jeff
+8b_1_81	James
+8b_1_82	Allen
+8b_1_83	Kelly
+8b_1_84	Cooper
+8b_2_0	deal with
+8b_2_1	emotion
+8b_2_2	upset
+8b_2_3	lonely
+8b_2_4	shocked
+8b_2_5	advise
+8b_2_6	hurtful
+8b_2_7	control
+8b_2_8	anger
+8b_2_9	in future
+8b_2_10	forgive
+8b_2_11	fault
+8b_2_12	so that
+8b_2_13	clear the air
+8b_2_14	present
+8b_2_15	standard
+8b_2_16	award
+8b_2_17	look on the bright side
+8b_2_18	get across
+8b_2_19	clearly
+8b_2_20	pressure
+8b_2_21	purpose
+8b_2_22	on purpose
+8b_2_23	shut
+8b_2_24	lastly
+8b_2_25	plenty
+8b_2_26	plenty of
+8b_2_27	feel blue
+8b_2_28	on top of the world
+8b_2_29	all smiles
+8b_2_30	in low spirits
+8b_2_31	ring
+8b_2_32	enter
+8b_2_33	dare
+8b_2_34	let down
+8b_2_35	everybody
+8b_2_36	be hard on
+8b_2_37	player
+8b_2_38	referee
+8b_2_39	take back
+8b_2_40	decision
+8b_2_41	score
+8b_2_42	proud
+8b_2_43	proud of
+8b_2_44	coach
+8b_2_45	as well
+8b_2_46	bit
+8b_2_47	a bit
+8b_2_48	repeat
+8b_2_49	pull together
+8b_2_50	solution
+8b_2_51	though
+8b_2_52	even though
+8b_2_53	apologize
+8b_2_54	go wrong
+8b_2_55	joyful
+8b_2_56	thankful
+8b_2_57	negative
+8b_2_58	bully
+8b_2_59	shout at
+8b_2_60	behave
+8b_2_61	differently
+8b_2_62	physics
+8b_2_63	lie
+8b_2_64	awake
+8b_2_65	wake up
+8b_2_66	relaxed
+8b_2_67	normal
+8b_2_68	from time to time
+8b_2_69	mad
+8b_2_70	mean
+8b_2_71	deep
+8b_2_72	take a deep breath
+8b_2_73	pass away
+8b_2_74	anybody
+8b_2_75	remain
+8b_2_76	Thompson
+8b_3_0	wonder
+8b_3_1	desert
+8b_3_2	measurement
+8b_3_3	square kilometre
+8b_3_4	below
+8b_3_5	level
+8b_3_6	sea level
+8b_3_7	surface
+8b_3_8	depth
+8b_3_9	dive
+8b_3_10	submersible
+8b_3_11	unusual
+8b_3_12	bottom
+8b_3_13	waterfall
+8b_3_14	civilization
+8b_3_15	at all costs
+8b_3_16	development
+8b_3_17	cubic
+8b_3_18	cubic metre
+8b_3_19	mile
+8b_3_20	pool
+8b_3_21	climber
+8b_3_22	northern
+8b_3_23	distance
+8b_3_24	survive
+8b_3_25	condition
+8b_3_26	degree
+8b_3_27	cliff
+8b_3_28	changeable
+8b_3_29	death
+8b_3_30	determined
+8b_3_31	above
+8b_3_32	teammate
+8b_3_33	shoulder
+8b_3_34	bit by bit
+8b_3_35	ladder
+8b_3_36	measure
+8b_3_37	successfully
+8b_3_38	risk
+8b_3_39	curiosity
+8b_3_40	ambition
+8b_3_41	explorer
+8b_3_42	simply
+8b_3_43	risky
+8b_3_44	southern
+8b_3_45	located
+8b_3_46	freshwater
+8b_3_47	type
+8b_3_48	attract
+8b_3_49	curious
+8b_3_50	traveller
+8b_3_51	natural
+8b_3_52	reef
+8b_3_53	underwater
+8b_3_54	northeastern
+8b_3_55	coast
+8b_3_56	coral
+8b_3_57	include
+8b_3_58	sand
+8b_3_59	alive
+8b_3_60	structure
+8b_3_61	turtle
+8b_3_62	lifetime
+8b_3_63	Nile River
+8b_3_64	Angel Falls
+8b_3_65	Mount Qomolangma
+8b_3_66	Dead Sea
+8b_3_67	Sahara Desert
+8b_3_68	Mariana Trench
+8b_3_69	Titanic
+8b_3_70	Yangtze River
+8b_3_71	Egypt
+8b_3_72	Taklimakan Desert
+8b_3_73	Mount Kilimanjaro
+8b_3_74	Inga Falls
+8b_3_75	East African Rift Valley
+8b_3_76	Victoria Falls
+8b_3_77	George Mallory
+8b_3_78	Siberia
+8b_3_79	Lake Baikal
+8b_3_80	Belgium
+8b_3_81	Great Barrier Reef
+8b_4_0	temper
+8b_4_1	earthquake
+8b_4_2	typhoon
+8b_4_3	wildfire
+8b_4_4	snowstorm
+8b_4_5	flood
+8b_4_6	drought
+8b_4_7	warn
+8b_4_8	do chores
+8b_4_9	wave
+8b_4_10	tsunami
+8b_4_11	interview
+8b_4_12	slow down
+8b_4_13	neighbourhood
+8b_4_14	roof
+8b_4_15	nearly
+8b_4_16	come off
+8b_4_17	report
+8b_4_18	trouble
+8b_4_19	relative
+8b_4_20	truck
+8b_4_21	supply
+8b_4_22	preparation
+8b_4_23	make preparations
+8b_4_24	power
+8b_4_25	soundly
+8b_4_26	thick
+8b_4_27	beat
+8b_4_28	hide
+8b_4_29	tornado
+8b_4_30	worst
+8b_4_31	schoolgirl
+8b_4_32	froth
+8b_4_33	unfortunately
+8b_4_34	refuse
+8b_4_35	security
+8b_4_36	guard
+8b_4_37	security guard
+8b_4_38	nearby
+8b_4_39	scream
+8b_4_40	thankfully
+8b_4_41	knowledge
+8b_4_42	thinking
+8b_4_43	as soon as
+8b_4_44	hero
+8b_4_45	landslide
+8b_4_46	safeguard
+8b_4_47	floodwater
+8b_4_48	manpower
+8b_4_49	heartbeat
+8b_4_50	rescue
+8b_4_51	heatwave
+8b_4_52	southwestern
+8b_4_53	firefighter
+8b_4_54	volunteer
+8b_4_55	terribly
+8b_4_56	alarm
+8b_4_57	alarm clock
+8b_4_58	go off
+8b_4_59	review
+8b_4_60	sudden
+8b_4_61	all of a sudden
+8b_4_62	thunder
+8b_4_63	by the time
+8b_4_64	usual
+8b_4_65	out of breath
+8b_4_66	rainstorm
+8b_4_67	as a result
+8b_4_68	unlucky
+8b_4_69	Tilly
+8b_4_70	Phuket
+8b_4_71	Indonesia
+8b_4_72	Japan
+8b_5_0	shake
+8b_5_1	bow
+8b_5_2	bump
+8b_5_3	fist
+8b_5_4	rub
+8b_5_5	kiss
+8b_5_6	cheek
+8b_5_7	hug
+8b_5_8	embarrassed
+8b_5_9	confused
+8b_5_10	formal
+8b_5_11	curry
+8b_5_12	rude
+8b_5_13	uncommon
+8b_5_14	palm
+8b_5_15	namaste
+8b_5_16	fork
+8b_5_17	Indian
+8b_5_18	manner
+8b_5_19	table manners
+8b_5_20	confusing
+8b_5_21	unless
+8b_5_22	proper
+8b_5_23	sit up
+8b_5_24	elbow
+8b_5_25	serving
+8b_5_26	chopstick
+8b_5_27	serving chopsticks
+8b_5_28	surprising
+8b_5_29	embarrassing
+8b_5_30	be used to
+8b_5_31	cultural
+8b_5_32	hear from
+8b_5_33	custom
+8b_5_34	occasion
+8b_5_35	nicely
+8b_5_36	blouse
+8b_5_37	private
+8b_5_38	whether
+8b_5_39	married
+8b_5_40	merci
+8b_5_41	go a long way
+8b_5_42	au revoir
+8b_5_43	get along
+8b_5_44	correct
+8b_5_45	unsafe
+8b_5_46	informal
+8b_5_47	improper
+8b_5_48	jeans
+8b_5_49	marry
+8b_5_50	congratulate
+8b_5_51	Asian
+8b_5_52	tradition
+8b_5_53	firstly
+8b_5_54	secondly
+8b_5_55	thirdly
+8b_5_56	correctly
+8b_5_57	receive
+8b_5_58	sign-off
+8b_5_59	main
+8b_5_60	false
+8b_5_61	impression
+8b_5_62	cheers
+8b_5_63	Ji-Hoon
+8b_5_64	Kaito
+8b_5_65	Marie
+8b_5_66	Mexico
+8b_5_67	Peru
+8b_5_68	Germany
+8b_5_69	Paris
+8b_6_0	a good read
+8b_6_1	adventure
+8b_6_2	fantasy
+8b_6_3	mystery
+8b_6_4	fiction
+8b_6_5	detective
+8b_6_6	alien
+8b_6_7	attack
+8b_6_8	hear of
+8b_6_9	kingdom
+8b_6_10	historical
+8b_6_11	force
+8b_6_12	steal
+8b_6_13	punish
+8b_6_14	idiom
+8b_6_15	recently
+8b_6_16	lost
+8b_6_17	get lost
+8b_6_18	recommend
+8b_6_19	society
+8b_6_20	literary
+8b_6_21	base
+8b_6_22	summary
+8b_6_23	spoiled
+8b_6_24	selfish
+8b_6_25	painful
+8b_6_26	lock
+8b_6_27	lock up
+8b_6_28	unlock
+8b_6_29	hidden
+8b_6_30	nobody
+8b_6_31	therefore
+8b_6_32	state
+8b_6_33	weak
+8b_6_34	since
+8b_6_35	secretly
+8b_6_36	prove
+8b_6_37	day by day
+8b_6_38	build-up
+8b_6_39	climax
+8b_6_40	effect
+8b_6_41	in time
+8b_6_42	reader
+8b_6_43	librarian
+8b_6_44	consider
+8b_6_45	enemy
+8b_6_46	naughty
+8b_6_47	gentle
+8b_6_48	defeat
+8b_6_49	basic
+8b_6_50	recommendation
+8b_6_51	American
+8b_6_52	bone
+8b_6_53	doubt
+8b_6_54	inspire
+8b_6_55	destroy
+8b_6_56	introduction
+8b_6_57	Journey to the West
+8b_6_58	Harry Potter and the Philosopher's Stone
+8b_6_59	The Time Machine
+8b_6_60	The Final Problem
+8b_6_61	The Three-Body Problem
+8b_6_62	Around the World in Eighty Days
+8b_6_63	Sherlock Holmes
+8b_6_64	The Romance of the Three Kingdoms
+8b_6_65	Oliver Twist
+8b_6_66	Charles Dickens
+8b_6_67	Alice's Adventures in Wonderland
+8b_6_68	Lewis Carroll
+8b_6_69	The Little Prince
+8b_6_70	The Little Match Girl
+8b_6_71	Outlaws of the Marsh
+8b_6_72	The Adventures of Tom Sawyer
+8b_6_73	My Childhood
+8b_6_74	The Wonderful Wizard of Oz
+8b_6_75	A Dream of Red Mansions
+8b_6_76	Treasure Island
+8b_6_77	Red Star over China
+8b_6_78	The Secret Garden
+8b_6_79	Frances Hodgson Burnett
+8b_6_80	Lennox
+8b_6_81	Craven
+8b_6_82	Dickon
+8b_6_83	Colin
+8b_6_84	The Old Man and the Sea
+8b_6_85	Ernest Hemingway
+8b_6_86	Pulitzer Prize
+8b_7_0	make a difference
+8b_7_1	visitor
+8b_7_2	elderly
+8b_7_3	the elderly
+8b_7_4	organization
+8b_7_5	stadium
+8b_7_6	provide
+8b_7_7	can
+8b_7_8	owner
+8b_7_9	cage
+8b_7_10	donation
+8b_7_11	shelter
+8b_7_12	interviewer
+8b_7_13	youth
+8b_7_14	nursing home
+8b_7_15	active
+8b_7_16	come along
+8b_7_17	army
+8b_7_18	soldier
+8b_7_19	primary
+8b_7_20	help out
+8b_7_21	charity
+8b_7_22	warmly
+8b_7_23	lady
+8b_7_24	gentleman
+8b_7_25	bark
+8b_7_26	sign up
+8b_7_27	ever since
+8b_7_28	adult
+8b_7_29	missing
+8b_7_30	practical
+8b_7_31	life-saving
+8b_7_32	teamwork
+8b_7_33	successful
+8b_7_34	most of all
+8b_7_35	value
+8b_7_36	voluntary
+8b_7_37	ordinary
+8b_7_38	worth
+8b_7_39	audience
+8b_7_40	willing
+8b_7_41	on the go
+8b_7_42	in need
+8b_7_43	completely
+8b_7_44	success
+8b_7_45	elder
+8b_7_46	donate
+8b_7_47	pocket
+8b_7_48	pocket money
+8b_7_49	effort
+8b_7_50	hand out
+8b_7_51	familiar with
+8b_7_52	etc
+8b_7_53	talent
+8b_7_54	madam
+8b_7_55	advertisement
+8b_7_56	Robert
+8b_7_57	Argentina
+8b_7_58	Blue Sky Rescue
+8b_7_59	Philippines
+9a_0_0	bring about
+9a_0_1	rough
+9a_0_2	be covered with
+9a_0_3	sandstorm
+9a_0_4	shortage
+9a_0_5	farmland
+9a_0_6	lack
+9a_0_7	bush
+9a_0_8	root
+9a_0_9	soil
+9a_0_10	sandy
+9a_0_11	government
+9a_0_12	support
+9a_0_13	corn
+9a_0_14	high-tech
+9a_0_15	greenhouse
+9a_0_16	highway
+9a_0_17	railway
+9a_0_18	attraction
+9a_0_19	product
+9a_0_20	greatly
+9a_0_21	socialist
+9a_0_22	e-payment
+9a_0_23	housing
+9a_0_24	digital
+9a_0_25	audio
+9a_0_26	dirt
+9a_0_27	track
+9a_0_28	wide
+9a_0_29	tunnel
+9a_0_30	link
+9a_0_31	port
+9a_0_32	capital
+9a_0_33	complete
+9a_0_34	Kenyan
+9a_0_35	convenient
+9a_0_36	business
+9a_0_37	ease
+9a_0_38	with ease
+9a_0_39	lorry
+9a_0_40	manager
+9a_0_41	comment
+9a_0_42	conclusion
+9a_0_43	rail
+9a_0_44	narrow
+9a_0_45	villager
+9a_0_46	the Olympics
+9a_0_47	lead
+9a_0_48	man-made
+9a_0_49	miracle
+9a_0_50	junior
+9a_0_51	flat
+9a_0_52	discussion
+9a_0_53	aspect
+9a_0_54	Mombasa
+9a_1_0	inspiring
+9a_1_1	admire
+9a_1_2	historian
+9a_1_3	chemist
+9a_1_4	physicist
+9a_1_5	hunger
+9a_1_6	chemistry
+9a_1_7	drop out
+9a_1_8	calendar
+9a_1_9	discovery
+9a_1_10	century
+9a_1_11	wounded
+9a_1_12	British
+9a_1_13	airport
+9a_1_14	nation
+9a_1_15	spread
+9a_1_16	disease
+9a_1_17	pioneer
+9a_1_18	admirable
+9a_1_19	pyramid
+9a_1_20	balance
+9a_1_21	courage
+9a_1_22	wisdom
+9a_1_23	live
+9a_1_24	brave
+9a_1_25	necessary
+9a_1_26	seed
+9a_1_27	childhood
+9a_1_28	dynasty
+9a_1_29	western
+9a_1_30	region
+9a_1_31	scientific
+9a_1_32	biologist
+9a_1_33	whole
+9a_1_34	bank
+9a_1_35	forever
+9a_1_36	radio
+9a_1_37	leave behind
+9a_1_38	collection
+9a_1_39	live on
+9a_1_40	exploration
+9a_1_41	universe
+9a_1_42	socialism
+9a_1_43	hole
+9a_1_44	daughter
+9a_1_45	herself
+9a_1_46	flight
+9a_1_47	woodwork
+9a_1_48	inventor
+9a_1_49	above all
+9a_1_50	thinker
+9a_1_51	period
+9a_1_52	kindness
+9a_1_53	mankind
+9a_1_54	belief
+9a_1_55	Michael Faraday
+9a_1_56	Marie Curie
+9a_1_57	Nobel Prize
+9a_1_58	Isaac Newton
+9a_1_59	Isambard Brunel
+9a_1_60	Alan Turing
+9a_1_61	Louvre Museum
+9a_1_62	Confucius
+9a_1_63	Victor Hugo
+9a_1_64	the Silk Road
+9a_1_65	the Western Regions
+9a_1_66	Amelia Earhart
+9a_1_67	Atlantic Ocean
+9a_1_68	BCE
+9a_1_69	the Warring States Period
+9a_2_0	learner
+9a_2_1	flashcard
+9a_2_2	project
+9a_2_3	website
+9a_2_4	hands-on
+9a_2_5	experiment
+9a_2_6	look up
+9a_2_7	dictionary
+9a_2_8	aloud
+9a_2_9	dialogue
+9a_2_10	general
+9a_2_11	in general
+9a_2_12	suit
+9a_2_13	speed
+9a_2_14	grammar
+9a_2_15	podcast
+9a_2_16	zero
+9a_2_17	come across
+9a_2_18	step by step
+9a_2_19	build up
+9a_2_20	actively
+9a_2_21	enjoyable
+9a_2_22	strategy
+9a_2_23	suggest
+9a_2_24	method
+9a_2_25	summarize
+9a_2_26	growth
+9a_2_27	mindset
+9a_2_28	material
+9a_2_29	in part
+9a_2_30	guidance
+9a_2_31	feedback
+9a_2_32	addition
+9a_2_33	in addition
+9a_2_34	resource
+9a_2_35	textbook
+9a_2_36	advantage
+9a_2_37	take advantage of
+9a_2_38	efficiently
+9a_2_39	valley
+9a_2_40	pronunciation
+9a_2_41	click
+9a_2_42	newspaper
+9a_2_43	magazine
+9a_2_44	shelf
+9a_2_45	open up
+9a_2_46	print
+9a_2_47	e-book
+9a_2_48	schoolwork
+9a_2_49	recent
+9a_2_50	Frank
+9a_2_51	HSK
+9a_2_52	Cathy
+9a_2_53	Terry
+9a_3_0	position
+9a_3_1	sadness
+9a_3_2	run out
+9a_3_3	lecture
+9a_3_4	react
+9a_3_5	mix up
+9a_3_6	brain
+9a_3_7	chain
+9a_3_8	stable
+9a_3_9	retell
+9a_3_10	memorize
+9a_3_11	tick
+9a_3_12	grandson
+9a_3_13	go through
+9a_3_14	happen to
+9a_3_15	keep in mind
+9a_3_16	case
+9a_3_17	opera
+9a_3_18	picnic
+9a_3_19	pardon
+9a_3_20	gunshot
+9a_3_21	grown-up
+9a_3_22	recall
+9a_3_23	grapevine
+9a_3_24	boost
+9a_3_25	to start with
+9a_3_26	short-term
+9a_3_27	long-term
+9a_3_28	technique
+9a_3_29	passage
+9a_3_30	likely
+9a_3_31	wear out
+9a_3_32	discuss
+9a_3_33	image
+9a_3_34	graph
+9a_3_35	organize
+9a_3_36	view
+9a_3_37	effective
+9a_3_38	engine
+9a_3_39	fuel
+9a_3_40	anxiety
+9a_3_41	address
+9a_3_42	password
+9a_3_43	account
+9a_3_44	increase
+9a_3_45	blood
+9a_3_46	wound
+9a_3_47	mall
+9a_3_48	notebook
+9a_3_49	squirrel
+9a_3_50	nut
+9a_3_51	wild
+9a_3_52	dolphin
+9a_3_53	recognize
+9a_3_54	outline
+9a_3_55	divide
+9a_3_56	fully
+9a_3_57	one-size-fits-all
+9a_3_58	Rick
+9a_3_59	Johnny
+9a_3_60	Bob
+9a_4_0	invention
+9a_4_1	camera
+9a_4_2	laptop
+9a_4_3	high-speed train
+9a_4_4	super
+9a_4_5	sunglasses
+9a_4_6	button
+9a_4_7	itself
+9a_4_8	hundreds
+9a_4_9	printer
+9a_4_10	produce
+9a_4_11	file
+9a_4_12	plastic
+9a_4_13	invent
+9a_4_14	telephone
+9a_4_15	suppose
+9a_4_16	be supposed to do
+9a_4_17	wheel
+9a_4_18	eastern
+9a_4_19	layer
+9a_4_20	frozen
+9a_4_21	melt
+9a_4_22	pipe
+9a_4_23	tourism
+9a_4_24	economic
+9a_4_25	gain
+9a_4_26	reality
+9a_4_27	papermaking
+9a_4_28	responsible
+9a_4_29	rapid
+9a_4_30	shape
+9a_4_31	bronze
+9a_4_32	ware
+9a_4_33	stone
+9a_4_34	jute
+9a_4_35	fibre
+9a_4_36	expensive
+9a_4_37	officer
+9a_4_38	workshop
+9a_4_39	none
+9a_4_40	ideal
+9a_4_41	bark
+9a_4_42	certain
+9a_4_43	suitable
+9a_4_44	liquid
+9a_4_45	cheap
+9a_4_46	creation
+9a_4_47	later on
+9a_4_48	speed up
+9a_4_49	Arab
+9a_4_50	result in
+9a_4_51	lead to
+9a_4_52	birth
+9a_4_53	rapidly
+9a_4_54	afford
+9a_4_55	company
+9a_4_56	sticky
+9a_4_57	songbook
+9a_4_58	production
+9a_4_59	gradually
+9a_4_60	widely
+9a_4_61	glider
+9a_4_62	Guglielmo Marconi
+9a_4_63	Alexander Bell
+9a_4_64	Europe
+9a_4_65	Lhasa
+9a_4_66	Tanggula Pass
+9a_4_67	CE
+9a_4_68	Oakland
+9a_4_69	Spencer Silver
+9a_4_70	Arthur Fry
+9a_4_71	Orville Wright
+9a_4_72	Wilbur Wright
+9a_5_0	beyond
+9a_5_1	mission
+9a_5_2	telescope
+9a_5_3	rover
+9a_5_4	manned
+9a_5_5	launch
+9a_5_6	weightless
+9a_5_7	movement
+9a_5_8	asleep
+9a_5_9	fall asleep
+9a_5_10	tie
+9a_5_11	geology
+9a_5_12	satellite
+9a_5_13	crazy
+9a_5_14	human being
+9a_5_15	require
+9a_5_16	cancel
+9a_5_17	publish
+9a_5_18	rocket
+9a_5_19	exoplanet
+9a_5_20	solar
+9a_5_21	god
+9a_5_22	mysterious
+9a_5_23	spacecraft
+9a_5_24	in case
+9a_5_25	board
+9a_5_26	on board
+9a_5_27	billion
+9a_5_28	trillion
+9a_5_29	cooperate
+9a_5_30	cooperate with
+9a_5_31	galaxy
+9a_5_32	set foot on
+9a_5_33	imagination
+9a_5_34	expectation
+9a_5_35	craft
+9a_5_36	spaceship
+9a_5_37	survey
+9a_5_38	crowded
+9a_5_39	operate
+9a_5_40	Mars
+9a_5_41	Proxima Centauri
+9a_5_42	Ann
+9a_6_0	rhythm
+9a_6_1	folk
+9a_6_2	classical
+9a_6_3	pop
+9a_6_4	jazz
+9a_6_5	rap
+9a_6_6	traditional
+9a_6_7	dance to
+9a_6_8	sing along to
+9a_6_9	lyric
+9a_6_10	electric
+9a_6_11	electric guitar
+9a_6_12	keyboard
+9a_6_13	trumpet
+9a_6_14	style
+9a_6_15	piece
+9a_6_16	performance
+9a_6_17	golden
+9a_6_18	lover
+9a_6_19	romantic
+9a_6_20	performer
+9a_6_21	purple
+9a_6_22	gifted
+9a_6_23	poet
+9a_6_24	policewoman
+9a_6_25	deaf
+9a_6_26	composer
+9a_6_27	electronic
+9a_6_28	download
+9a_6_29	rating
+9a_6_30	hats off
+9a_6_31	genius
+9a_6_32	pianist
+9a_6_33	outdo
+9a_6_34	widen
+9a_6_35	soul
+9a_6_36	look down on
+9a_6_37	Polish
+9a_6_38	characteristic
+9a_6_39	proudly
+9a_6_40	funeral
+9a_6_41	young and old
+9a_6_42	profession
+9a_6_43	contribution
+9a_6_44	cartoon
+9a_6_45	fair
+9a_6_46	fair and square
+9a_6_47	tape
+9a_6_48	tap
+9a_6_49	champion
+9a_6_50	flowing
+9a_6_51	finger
+9a_6_52	schoolmate
+9a_6_53	nowadays
+9a_6_54	Clarice
+9a_6_55	Debbie
+9a_6_56	Robert Schumann
+9a_6_57	Poland
+9a_6_58	Vienna
+9a_7_0	pull-up
+9a_7_1	relay
+9a_7_2	shot-put
+9a_7_3	boxing
+9a_7_4	competition
+9a_7_5	tryout
+9a_7_6	handoff
+9a_7_7	baton
+9a_7_8	judge
+9a_7_9	runner
+9a_7_10	take the lead
+9a_7_11	smooth
+9a_7_12	catch up with
+9a_7_13	figure
+9a_7_14	figure skating
+9a_7_15	amaze
+9a_7_16	truly
+9a_7_17	swimming
+9a_7_18	anyway
+9a_7_19	ceremony
+9a_7_20	neither
+9a_7_21	nor
+9a_7_22	try out
+9a_7_23	unique
+9a_7_24	bouldering
+9a_7_25	compete
+9a_7_26	compete against
+9a_7_27	mascot
+9a_7_28	motto
+9a_7_29	dramatic
+9a_7_30	freestyle
+9a_7_31	talented
+9a_7_32	in wonder
+9a_7_33	set a record
+9a_7_34	gold
+9a_7_35	medal
+9a_7_36	reform
+9a_7_37	reform and opening-up
+9a_7_38	worldwide
+9a_7_39	citizen
+9a_7_40	pride
+9a_7_41	harmony
+9a_7_42	deeply
+9a_7_43	master
+9a_7_44	satisfy
+9a_7_45	Greek
+9a_7_46	Roman
+9a_7_47	drown
+9a_7_48	cheer
+9a_7_49	crowd
+9a_7_50	Bing Dwen Dwen
+9a_7_51	Usain Bolt
+9a_7_52	Greece
+9a_7_53	Eric Moussambani
+9a_7_54	Equatorial Guinea
+9b_0_0	lantern
+9b_0_1	eve
+9b_0_2	tomb
+9b_0_3	parade
+9b_0_4	ancestor
+9b_0_5	costume
+9b_0_6	row
+9b_0_7	wash away
+9b_0_8	princess
+9b_0_9	pale
+9b_0_10	policeman
+9b_0_11	shame
+9b_0_12	president
+9b_0_13	go all out
+9b_0_14	regret
+9b_0_15	sofa
+9b_0_16	compound
+9b_0_17	complex
+9b_0_18	lunar
+9b_0_19	reunite
+9b_0_20	mooncake
+9b_0_21	steal
+9b_0_22	bring together
+9b_0_23	couplet
+9b_0_24	firework
+9b_0_25	gather
+9b_0_26	count down
+9b_0_27	midnight
+9b_0_28	Scottish
+9b_0_29	set off
+9b_0_30	Chinese lunar calendar
+9b_0_31	sweep out
+9b_0_32	dust
+9b_0_33	breeze
+9b_0_34	throughout
+9b_0_35	fool
+9b_0_36	powder
+9b_0_37	background
+9b_0_38	carnival
+9b_0_39	samba
+9b_0_40	Tomb-sweeping Day
+9b_0_41	Victor
+9b_0_42	Malaysia
+9b_0_43	Italy
+9b_0_44	Mid-Autumn Festival
+9b_0_45	Big Ben
+9b_0_46	Auld Lang Syne
+9b_0_47	Times Square
+9b_0_48	Sham El-Nessim
+9b_0_49	April Fool's Day
+9b_0_50	Holi
+9b_0_51	Rio de Janeiro
+9b_0_52	Brazil
+9b_0_53	Jason
+9b_1_0	site
+9b_1_1	artefact
+9b_1_2	horn
+9b_1_3	Egyptian
+9b_1_4	empress
+9b_1_5	queen
+9b_1_6	mummy
+9b_1_7	archaeologist
+9b_1_8	wealthy
+9b_1_9	clothing
+9b_1_10	cotton
+9b_1_11	gram
+9b_1_12	pound
+9b_1_13	matchbox
+9b_1_14	ash
+9b_1_15	unlikely
+9b_1_16	jade
+9b_1_17	wealth
+9b_1_18	trade
+9b_1_19	repair
+9b_1_20	bring ... to life
+9b_1_21	archaeological
+9b_1_22	millions (of ...)
+9b_1_23	gate
+9b_1_24	aware
+9b_1_25	aware of
+9b_1_26	underground
+9b_1_27	pit
+9b_1_28	world-famous
+9b_1_29	dig
+9b_1_30	remains
+9b_1_31	era
+9b_1_32	highly
+9b_1_33	skilled
+9b_1_34	skilled in
+9b_1_35	metal
+9b_1_36	carve
+9b_1_37	style
+9b_1_38	unique
+9b_1_39	evidence
+9b_1_40	aim
+9b_1_41	dollar
+9b_1_42	cent
+9b_1_43	statue
+9b_1_44	Mayan
+9b_1_45	shadow
+9b_1_46	crawl
+9b_1_47	interestingly
+9b_1_48	Asia
+9b_1_49	Sphinx
+9b_1_50	King Tut
+9b_1_51	Great Pyramid
+9b_1_52	CT scan
+9b_1_53	DNA test
+9b_1_54	Cairo
+9b_1_55	Terracotta Army
+9b_1_56	Stonehenge
+9b_1_57	Central America
+9b_1_58	Kukulkan
+9b_2_0	shrimp
+9b_2_1	burst
+9b_2_2	brushstroke
+9b_2_3	lifelike
+9b_2_4	combine
+9b_2_5	combine ... with ...
+9b_2_6	opposite
+9b_2_7	scene
+9b_2_8	empty
+9b_2_9	cover ... in
+9b_2_10	perfectly
+9b_2_11	beauty
+9b_2_12	sculptor
+9b_2_13	skin
+9b_2_14	lab
+9b_2_15	diet
+9b_2_16	on a diet
+9b_2_17	knock
+9b_2_18	model
+9b_2_19	porcelain
+9b_2_20	rare
+9b_2_21	commonly
+9b_2_22	china
+9b_2_23	artistic
+9b_2_24	on show
+9b_2_25	calligrapher
+9b_2_26	recreate
+9b_2_27	pity
+9b_2_28	original
+9b_2_29	version
+9b_2_30	copy
+9b_2_31	apart
+9b_2_32	apart from
+9b_2_33	postman
+9b_2_34	packet
+9b_2_35	chalk
+9b_2_36	boss
+9b_2_37	within
+9b_2_38	noisy
+9b_2_39	pond
+9b_2_40	sunflower
+9b_2_41	starry
+9b_2_42	passion
+9b_2_43	Joe
+9b_2_44	Betty
+9b_2_45	Dave
+9b_2_46	Venus de Milo
+9b_2_47	Mona Lisa
+9b_2_48	Da Vinci
+9b_2_49	Hong Kong SAR, China
+9b_2_50	Orchid Pavilion
+9b_2_51	Astor Garden Court
+9b_2_52	Metropolitan Museum of Art
+9b_2_53	Vincent van Gogh
+9b_2_54	Netherlands
+9b_3_0	reuse
+9b_3_1	recycle
+9b_3_2	pollution
+9b_3_3	chemical
+9b_3_4	smog
+9b_3_5	global
+9b_3_6	global warming
+9b_3_7	pollute
+9b_3_8	disposal
+9b_3_9	package
+9b_3_10	environmental
+9b_3_11	well-known
+9b_3_12	disturb
+9b_3_13	trap
+9b_3_14	lamp
+9b_3_15	bother
+9b_3_16	loss
+9b_3_17	guardian
+9b_3_18	smelly
+9b_3_19	ban
+9b_3_20	riverbank
+9b_3_21	steady
+9b_3_22	income
+9b_3_23	clean-up
+9b_3_24	generation
+9b_3_25	protection
+9b_3_26	tyre
+9b_3_27	bury
+9b_3_28	landfill
+9b_3_29	leave behind
+9b_3_30	come up with
+9b_3_31	outdoor
+9b_3_32	wash up
+9b_3_33	bin
+9b_4_0	graduation
+9b_4_1	vote
+9b_4_2	leader
+9b_4_3	presentation
+9b_4_4	lifelong
+9b_4_5	projector
+9b_4_6	vocational
+9b_4_7	whatever
+9b_4_8	path
+9b_4_9	mainly
+9b_4_10	silent
+9b_4_11	pronounce
+9b_4_12	abroad
+9b_4_13	graduate
+9b_4_14	continuous
+9b_4_15	madam
+9b_4_16	translate
+9b_4_17	part-time
+9b_4_18	full-time
+9b_4_19	senior
+9b_4_20	technical
+9b_4_21	grateful
+9b_4_22	encouragement
+9b_4_23	line of work
+9b_4_24	bear ... in mind
+9b_4_25	diligence
+9b_4_26	equally
+9b_4_27	cherish
+9b_4_28	lemon
+9b_4_29	lemonade
+9b_4_30	cheat
+9b_4_31	till
+9b_4_32	inform
+9b_4_33	vocation
+9b_4_34	patience
+9b_4_35	honestly
+9b_4_36	fall behind
+9b_4_37	achievable
+9b_4_38	fellow
+9b_4_39	unforgettable
+9b_4_40	from the (bottom of one's) heart
+9b_4_41	worth doing sth
+9b_4_42	Hauptschule
+9b_4_43	Gymnasium
+9b_4_44	Realschule
+h1_0_0	exchange
+h1_0_1	lecture
+h1_0_2	registration
+h1_0_3	register
+h1_0_4	sex
+h1_0_5	female
+h1_0_6	male
+h1_0_7	nationality
+h1_0_8	nation
+h1_0_9	designer
+h1_0_10	design
+h1_0_11	campus
+h1_0_12	formal
+h1_0_13	anxious
+h1_0_14	annoyed
+h1_0_15	annoy
+h1_0_16	frightened
+h1_0_17	pm
+h1_0_18	am
+h1_0_19	senior
+h1_0_20	senior high school
+h1_0_21	at last
+h1_0_22	outgoing
+h1_0_23	impression
+h1_0_24	impress
+h1_0_25	make an impression
+h1_0_26	guy
+h1_0_27	concentrate
+h1_0_28	concentrate on
+h1_0_29	experiment
+h1_0_30	awkward
+h1_0_31	junior
+h1_0_32	junior high school
+h1_0_33	explore
+h1_0_34	confident
+h1_0_35	confidence
+h1_0_36	forward
+h1_0_37	look forward to
+h1_0_38	take notes
+h1_0_39	flash
+h1_0_40	flash card
+h1_0_41	organise
+h1_0_42	organisation
+h1_0_43	goal
+h1_0_44	strategy
+h1_0_45	partner
+h1_0_46	improve
+h1_0_47	curious
+h1_0_48	company
+h1_0_49	personality
+h1_0_50	style
+h1_0_51	revise
+h1_1_0	teenage
+h1_1_1	teenager
+h1_1_2	ballet
+h1_1_3	volunteer
+h1_1_4	debate
+h1_1_5	prefer
+h1_1_6	content
+h1_1_7	movement
+h1_1_8	greenhouse
+h1_1_9	clean up
+h1_1_10	suitable
+h1_1_11	suitable for
+h1_1_12	actually
+h1_1_13	challenge
+h1_1_14	title
+h1_1_15	topic
+h1_1_16	freshman
+h1_1_17	confusing
+h1_1_18	confuse
+h1_1_19	confused
+h1_1_20	fluent
+h1_1_21	graduate
+h1_1_22	recommend
+h1_1_23	sign up
+h1_1_24	advanced
+h1_1_25	advance
+h1_1_26	literature
+h1_1_27	extra-curricular
+h1_1_28	extra
+h1_1_29	obviously
+h1_1_30	quit
+h1_1_31	responsible
+h1_1_32	responsibility
+h1_1_33	be responsible for
+h1_1_34	solution
+h1_1_35	schedule
+h1_1_36	editor
+h1_1_37	plate
+h1_1_38	adventure
+h1_1_39	youth
+h1_1_40	survival
+h1_1_41	expert
+h1_1_42	behaviour
+h1_1_43	generation
+h1_1_44	attract
+h1_1_45	be attracted to
+h1_1_46	focus
+h1_1_47	focus on
+h1_1_48	addicted
+h1_1_49	addict
+h1_1_50	addicted to
+h1_1_51	adult
+h1_2_0	castle
+h1_2_1	apply
+h1_2_2	apply for
+h1_2_3	visa
+h1_2_4	rent
+h1_2_5	pack
+h1_2_6	amazing
+h1_2_7	amazed
+h1_2_8	arrangement
+h1_2_9	extremely
+h1_2_10	source
+h1_2_11	narrow
+h1_2_12	flat
+h1_2_13	powerful
+h1_2_14	empire
+h1_2_15	emperor
+h1_2_16	site
+h1_2_17	take control of
+h1_2_18	official
+h1_2_19	recognise
+h1_2_20	type
+h1_2_21	flight
+h1_2_22	accommodation
+h1_2_23	unique
+h1_2_24	path
+h1_2_25	destination
+h1_2_26	other than
+h1_2_27	admire
+h1_2_28	architecture
+h1_2_29	architect
+h1_2_30	brochure
+h1_2_31	package
+h1_2_32	package tour
+h1_2_33	contact
+h1_2_34	civilisation
+h1_2_35	make up
+h1_2_36	soldier
+h1_2_37	transport
+h1_2_38	hike
+h1_2_39	economy
+h1_2_40	economic
+h1_2_41	credit
+h1_2_42	credit card
+h1_2_43	detail
+h1_2_44	check in
+h1_2_45	check out
+h1_2_46	request
+h1_2_47	view
+h1_2_48	sight
+h1_2_49	statue
+h1_2_50	BCE
+h1_2_51	tomb
+h1_2_52	unearth
+h1_2_53	comment
+h1_3_0	fitness
+h1_3_1	soccer
+h1_3_2	stadium
+h1_3_3	boxing
+h1_3_4	badminton
+h1_3_5	marathon
+h1_3_6	event
+h1_3_7	come along
+h1_3_8	ski
+h1_3_9	host
+h1_3_10	track
+h1_3_11	track and field
+h1_3_12	gym
+h1_3_13	gymnastics
+h1_3_14	work out
+h1_3_15	sweat
+h1_3_16	make it
+h1_3_17	legend
+h1_3_18	athlete
+h1_3_19	master
+h1_3_20	set an example
+h1_3_21	honour
+h1_3_22	glory
+h1_3_23	medal
+h1_3_24	championship
+h1_3_25	champion
+h1_3_26	determination
+h1_3_27	apart
+h1_3_28	fall apart
+h1_3_29	injure
+h1_3_30	injured
+h1_3_31	injury
+h1_3_32	captain
+h1_3_33	lose heart
+h1_3_34	graceful
+h1_3_35	strength
+h1_3_36	failure
+h1_3_37	give up
+h1_3_38	compete
+h1_3_39	make sense
+h1_3_40	pretend
+h1_3_41	even if
+h1_3_42	million
+h1_3_43	cheat
+h1_3_44	audience
+h1_3_45	positive
+h1_3_46	slim
+h1_3_47	diet
+h1_3_48	make a difference
+h1_3_49	rather
+h1_3_50	rather than
+h1_3_51	push-up
+h1_3_52	now and then
+h1_3_53	jog
+h1_3_54	stress
+h1_3_55	error
+h1_4_0	disaster
+h1_4_1	tornado
+h1_4_2	drought
+h1_4_3	landslide
+h1_4_4	slide
+h1_4_5	tsunami
+h1_4_6	flood
+h1_4_7	volcanic eruption
+h1_4_8	magnitude
+h1_4_9	rescue
+h1_4_10	damage
+h1_4_11	destroy
+h1_4_12	evacuate
+h1_4_13	helicopter
+h1_4_14	death
+h1_4_15	affect
+h1_4_16	shelter
+h1_4_17	crack
+h1_4_18	gas
+h1_4_19	as if
+h1_4_20	ruin
+h1_4_21	in ruins
+h1_4_22	percent
+h1_4_23	brick
+h1_4_24	metal
+h1_4_25	shock
+h1_4_26	in shock
+h1_4_27	electricity
+h1_4_28	trap
+h1_4_29	bury
+h1_4_30	breathe
+h1_4_31	revive
+h1_4_32	revival
+h1_4_33	effort
+h1_4_34	unify
+h1_4_35	wisdom
+h1_4_36	context
+h1_4_37	suffer
+h1_4_38	volcano
+h1_4_39	erupt
+h1_4_40	supply
+h1_4_41	typhoon
+h1_4_42	in the open air
+h1_4_43	hurricane
+h1_4_44	survive
+h1_4_45	power
+h1_4_46	tap
+h1_4_47	pipe
+h1_4_48	whistle
+h1_4_49	emergency
+h1_4_50	calm
+h1_4_51	aid
+h1_4_52	kit
+h1_4_53	first aid kit
+h1_4_54	on hand
+h1_4_55	crash
+h1_4_56	sweep
+h1_4_57	sweep away
+h1_4_58	wave
+h1_4_59	strike
+h1_4_60	deliver
+h1_4_61	summary
+h1_4_62	effect
+h1_4_63	length
+h1_5_0	billion
+h1_5_1	native
+h1_5_2	attitude
+h1_5_3	reference
+h1_5_4	refer
+h1_5_5	refer to
+h1_5_6	system
+h1_5_7	despite
+h1_5_8	ups and downs
+h1_5_9	factor
+h1_5_10	based
+h1_5_11	base
+h1_5_12	date back
+h1_5_13	bone
+h1_5_14	shell
+h1_5_15	symbol
+h1_5_16	carve
+h1_5_17	dynasty
+h1_5_18	variety
+h1_5_19	major
+h1_5_20	dialect
+h1_5_21	means
+h1_5_22	classic
+h1_5_23	regard
+h1_5_24	character
+h1_5_25	calligraphy
+h1_5_26	global
+h1_5_27	affair
+h1_5_28	appreciate
+h1_5_29	specific
+h1_5_30	CE
+h1_5_31	struggle
+h1_5_32	tongue
+h1_5_33	point of view
+h1_5_34	semester
+h1_5_35	petrol
+h1_5_36	subway
+h1_5_37	apartment
+h1_5_38	pants
+h1_5_39	beg
+h1_5_40	equal
+h1_5_41	gap
+h1_5_42	demand
+h1_5_43	vocabulary
+h1_5_44	description
+h1_5_45	relate
+h1_5_46	relate to
+h2_0_0	heritage
+h2_0_1	creatively
+h2_0_2	creative
+h2_0_3	temple
+h2_0_4	relic
+h2_0_5	mount
+h2_0_6	former
+h2_0_7	clue
+h2_0_8	preserve
+h2_0_9	promote
+h2_0_10	cypress
+h2_0_11	app
+h2_0_12	application
+h2_0_13	take part in
+h2_0_14	give way to
+h2_0_15	balance
+h2_0_16	keep a balance
+h2_0_17	lead to
+h2_0_18	dam
+h2_0_19	proposal
+h2_0_20	make a proposal
+h2_0_21	protest
+h2_0_22	likely
+h2_0_23	turn to
+h2_0_24	committee
+h2_0_25	establish
+h2_0_26	limit
+h2_0_27	prevent
+h2_0_28	loss
+h2_0_29	contribution
+h2_0_30	contribute
+h2_0_31	department
+h2_0_32	fund
+h2_0_33	within
+h2_0_34	investigate
+h2_0_35	issue
+h2_0_36	conduct
+h2_0_37	document
+h2_0_38	donate
+h2_0_39	disappear
+h2_0_40	attempt
+h2_0_41	make sure
+h2_0_42	worthwhile
+h2_0_43	download
+h2_0_44	republic
+h2_0_45	professional
+h2_0_46	archaeologist
+h2_0_47	entrance
+h2_0_48	pyramid
+h2_0_49	process
+h2_0_50	overseas
+h2_0_51	day and night
+h2_0_52	exit
+h2_0_53	sheet
+h2_0_54	parade
+h2_0_55	mirror
+h2_0_56	roof
+h2_0_57	dragon
+h2_0_58	forgive
+h2_0_59	digital
+h2_0_60	image
+h2_0_61	cave
+h2_0_62	throughout
+h2_0_63	quality
+h2_0_64	all over the world
+h2_0_65	tradition
+h2_0_66	further
+h2_0_67	historic
+h2_0_68	opinion
+h2_0_69	quote
+h2_0_70	paraphrase
+h2_0_71	comparison
+h2_0_72	contrast
+h2_0_73	identify
+h2_0_74	forever
+h2_1_0	poster
+h2_1_1	illegal
+h2_1_2	illegally
+h2_1_3	hunt
+h2_1_4	hunter
+h2_1_5	immediately
+h2_1_6	species
+h2_1_7	shark
+h2_1_8	fin
+h2_1_9	on earth
+h2_1_10	die out
+h2_1_11	alarming
+h2_1_12	alarm
+h2_1_13	rate
+h2_1_14	rating
+h2_1_15	extinct
+h2_1_16	extinction
+h2_1_17	mass
+h2_1_18	habitat
+h2_1_19	aware
+h2_1_20	aware of
+h2_1_21	endanger
+h2_1_22	average
+h2_1_23	on average
+h2_1_24	prince
+h2_1_25	make progress
+h2_1_26	concern
+h2_1_27	concerned
+h2_1_28	concerned about
+h2_1_29	living
+h2_1_30	adapt
+h2_1_31	adapt to
+h2_1_32	measure
+h2_1_33	authority
+h2_1_34	pressure
+h2_1_35	under pressure
+h2_1_36	whale
+h2_1_37	antelope
+h2_1_38	Tibetan antelope
+h2_1_39	reserve
+h2_1_40	plain
+h2_1_41	make out
+h2_1_42	herd
+h2_1_43	observe
+h2_1_44	beauty
+h2_1_45	remind
+h2_1_46	fur
+h2_1_47	sacred
+h2_1_48	shoot
+h2_1_49	profit
+h2_1_50	watch over
+h2_1_51	attack
+h2_1_52	effective
+h2_1_53	recover
+h2_1_54	remove
+h2_1_55	intend
+h2_1_56	threat
+h2_1_57	threaten
+h2_1_58	exist
+h2_1_59	harmony
+h2_1_60	goods
+h2_1_61	creature
+h2_1_62	deer
+h2_1_63	kangaroo
+h2_1_64	reduce
+h2_1_65	due
+h2_1_66	due to
+h2_1_67	insect
+h2_1_68	net
+h2_1_69	neighbourhood
+h2_1_70	binoculars
+h2_1_71	bird field guide
+h2_1_72	search for
+h2_1_73	dolphin
+h2_1_74	Yangtze River Dolphin
+h2_1_75	koala
+h2_1_76	stir
+h2_1_77	stir up
+h2_1_78	emotion
+h2_1_79	skin
+h2_1_80	unusual
+h2_2_0	blog
+h2_2_1	blog post
+h2_2_2	blogger
+h2_2_3	engine
+h2_2_4	search engine
+h2_2_5	chat
+h2_2_6	stream
+h2_2_7	identity
+h2_2_8	identity card
+h2_2_9	convenient
+h2_2_10	cash
+h2_2_11	update
+h2_2_12	database
+h2_2_13	software
+h2_2_14	network
+h2_2_15	stuck
+h2_2_16	surf
+h2_2_17	benefit
+h2_2_18	distance
+h2_2_19	inspire
+h2_2_20	now that
+h2_2_21	access
+h2_2_22	charity
+h2_2_23	go through
+h2_2_24	tough
+h2_2_25	province
+h2_2_26	conference
+h2_2_27	resident
+h2_2_28	plus
+h2_2_29	function
+h2_2_30	battery
+h2_2_31	confirm
+h2_2_32	Wi-Fi
+h2_2_33	press
+h2_2_34	button
+h2_2_35	file
+h2_2_36	in shape
+h2_2_37	keep track of
+h2_2_38	discount
+h2_2_39	account
+h2_2_40	click
+h2_2_41	privacy
+h2_2_42	theft
+h2_2_43	rude
+h2_2_44	target
+h2_2_45	troll
+h2_2_46	cyberbully
+h2_2_47	false
+h2_2_48	particular
+h2_2_49	embarrassing
+h2_2_50	make fun of
+h2_2_51	upset
+h2_2_52	guideline
+h2_2_53	author
+h2_2_54	tip
+h2_2_55	familiar
+h2_2_56	define
+h2_2_57	case
+h2_3_0	Confucius
+h2_3_1	mansion
+h2_3_2	cemetery
+h2_3_3	philosophy
+h2_3_4	descendant
+h2_3_5	individual
+h2_3_6	heel
+h2_3_7	Achilles' heel
+h2_3_8	kingdom
+h2_3_9	chief
+h2_3_10	puzzle
+h2_3_11	nearby
+h2_3_12	break away
+h2_3_13	belong
+h2_3_14	belong to
+h2_3_15	as well as
+h2_3_16	currency
+h2_3_17	military
+h2_3_18	defence
+h2_3_19	legal
+h2_3_20	surround
+h2_3_21	evidence
+h2_3_22	location
+h2_3_23	conquer
+h2_3_24	battle
+h2_3_25	port
+h2_3_26	fascinating
+h2_3_27	keep your eyes open
+h2_3_28	charge
+h2_3_29	announce
+h2_3_30	amount
+h2_3_31	gallery
+h2_3_32	approach
+h2_3_33	ensure
+h2_3_34	landscape
+h2_3_35	generous
+h2_3_36	butter
+h2_3_37	honey
+h2_3_38	ancestor
+h2_3_39	position
+h2_3_40	courtyard
+h2_3_41	snack
+h2_3_42	eager
+h2_3_43	poet
+h2_3_44	county
+h2_3_45	feast
+h2_3_46	roll
+h2_3_47	dot
+h2_3_48	cattle
+h2_3_49	roar
+h2_3_50	ocean
+h2_3_51	scent
+h2_3_52	greet
+h2_3_53	pub
+h2_3_54	wine
+h2_3_55	beer
+h2_3_56	stew
+h2_3_57	custom
+h2_3_58	sensory
+h2_3_59	striking
+h2_3_60	transition
+h2_3_61	achievement
+h2_3_62	crowd
+h2_4_0	classical
+h2_4_1	hip-hop
+h2_4_2	techno
+h2_4_3	energy
+h2_4_4	soul
+h2_4_5	bagpipes
+h2_4_6	stringed
+h2_4_7	stringed instrument
+h2_4_8	virtual
+h2_4_9	virtual choir
+h2_4_10	composition
+h2_4_11	opportunity
+h2_4_12	perform
+h2_4_13	performance
+h2_4_14	performer
+h2_4_15	onto
+h2_4_16	studio
+h2_4_17	ordinary
+h2_4_18	enable
+h2_4_19	prove
+h2_4_20	award
+h2_4_21	composer
+h2_4_22	conductor
+h2_4_23	fall in love with
+h2_4_24	original
+h2_4_25	phenomenon
+h2_4_26	stage
+h2_4_27	altogether
+h2_4_28	thus
+h2_4_29	band
+h2_4_30	rap
+h2_4_31	nowadays
+h2_4_32	gradual
+h2_4_33	capable
+h2_4_34	relief
+h2_4_35	cure
+h2_4_36	previous
+h2_4_37	unemployed
+h2_4_38	romantic
+h2_4_39	album
+h2_4_40	impact
+h2_4_41	aim
+h2_4_42	equipment
+h2_4_43	try out
+h2_4_44	talent
+h2_4_45	piano
+h2_4_46	assume
+h2_4_47	addition
+h2_4_48	in addition
+h2_4_49	disease
+h2_4_50	ache
+h2_4_51	treatment
+h2_4_52	from then on
+h2_4_53	lean
+h2_4_54	get through
+h2_4_55	moreover
+h2_4_56	satisfaction
+h2_4_57	being
+h2_4_58	various
+h2_4_59	somehow
+h2_4_60	rhetorical
+h2_4_61	metaphor
+h2_4_62	personification
+h2_4_63	repetition
+h2_4_64	simile
+h2_4_65	outline
+h2_4_66	reaction
+h3_0_0	lantern
+h3_0_1	carnival
+h3_0_2	costume
+h3_0_3	dress up
+h3_0_4	march
+h3_0_5	congratulation
+h3_0_6	congratulate
+h3_0_7	riddle
+h3_0_8	ceremony
+h3_0_9	samba
+h3_0_10	make-up
+h3_0_11	after all
+h3_0_12	range
+h3_0_13	origin
+h3_0_14	religion
+h3_0_15	religious
+h3_0_16	figure
+h3_0_17	charm
+h3_0_18	joy
+h3_0_19	joyful
+h3_0_20	gratitude
+h3_0_21	harvest
+h3_0_22	agricultural
+h3_0_23	agriculture
+h3_0_24	crop
+h3_0_25	gather
+h3_0_26	grateful
+h3_0_27	feature
+h3_0_28	decorate
+h3_0_29	church
+h3_0_30	significant
+h3_0_31	fade
+h3_0_32	fade away
+h3_0_33	typical
+h3_0_34	firecracker
+h3_0_35	evil
+h3_0_36	in spite of
+h3_0_37	commercial
+h3_0_38	commercialise
+h3_0_39	commercialisation
+h3_0_40	take advantage of
+h3_0_41	medium
+h3_0_42	the media
+h3_0_43	reflect
+h3_0_44	belief
+h3_0_45	faith
+h3_0_46	occasion
+h3_0_47	atmosphere
+h3_0_48	eve
+h3_0_49	envelope
+h3_0_50	Christmas carol
+h3_0_51	merry
+h3_0_52	Merry Christmas
+h3_0_53	pumpkin
+h3_0_54	pudding
+h3_0_55	mashed potatoes
+h3_0_56	roast
+h3_0_57	turkey
+h3_0_58	roast turkey
+h3_0_59	pleased
+h3_0_60	firework
+h3_0_61	frank
+h3_0_62	to be frank
+h3_0_63	go off
+h3_0_64	except for
+h3_0_65	inner
+h3_0_66	autonomous
+h3_0_67	region
+h3_0_68	lunar
+h3_0_69	represent
+h3_0_70	wrestling
+h3_0_71	wrestle
+h3_0_72	wrestler
+h3_0_73	archery
+h3_0_74	set off
+h3_0_75	fancy
+h3_0_76	robe
+h3_0_77	eagle
+h3_0_78	grace
+h3_0_79	absolutely
+h3_0_80	moment
+h3_0_81	tent
+h3_0_82	pot
+h3_0_83	brief
+h3_0_84	branch
+h3_0_85	wedding
+h3_0_86	clap
+h3_0_87	respect
+h3_0_88	horrible
+h3_1_0	moral
+h3_1_1	virtue
+h3_1_2	dilemma
+h3_1_3	moral dilemma
+h3_1_4	faint
+h3_1_5	illustrate
+h3_1_6	precious
+h3_1_7	entrust
+h3_1_8	marriage
+h3_1_9	majority
+h3_1_10	complain
+h3_1_11	tuition
+h3_1_12	fee
+h3_1_13	tuition fees
+h3_1_14	respond
+h3_1_15	response
+h3_1_16	union
+h3_1_17	scholarship
+h3_1_18	hire
+h3_1_19	physician
+h3_1_20	resident physician
+h3_1_21	colleague
+h3_1_22	reject
+h3_1_23	rejection
+h3_1_24	appoint
+h3_1_25	clinic
+h3_1_26	faraway
+h3_1_27	elect
+h3_1_28	election
+h3_1_29	decade
+h3_1_30	elsewhere
+h3_1_31	tend
+h3_1_32	publish
+h3_1_33	staff
+h3_1_34	retire
+h3_1_35	saving
+h3_1_36	kindergarten
+h3_1_37	principle
+h3_1_38	passive
+h3_1_39	scared
+h3_1_40	scare
+h3_1_41	sharp
+h3_1_42	insurance
+h3_1_43	energetic
+h3_1_44	replace
+h3_1_45	accident
+h3_1_46	operation
+h3_1_47	whisper
+h3_1_48	midnight
+h3_1_49	import
+h3_1_50	export
+h3_1_51	pole
+h3_1_52	lap
+h3_1_53	bite
+h3_1_54	lip
+h3_1_55	assist
+h3_1_56	first aid
+h3_1_57	pass away
+h3_1_58	chairman
+h3_1_59	memory
+h3_1_60	in memory of
+h3_1_61	chain
+h3_1_62	waitress
+h3_1_63	pregnant
+h3_1_64	disguise
+h3_1_65	maple
+h3_1_66	cart
+h3_1_67	spill
+h3_1_68	trip over
+h3_1_69	limp
+h3_1_70	tear
+h3_1_71	in tears
+h3_1_72	despair
+h3_1_73	in despair
+h3_1_74	harm
+h3_1_75	might
+h3_1_76	a great deal
+h3_1_77	fable
+h3_1_78	court
+h3_1_79	flexible
+h3_1_80	income
+h3_1_81	per
+h3_1_82	therefore
+h3_1_83	tension
+h3_2_0	diverse
+h3_2_1	diversity
+h3_2_2	fortune
+h3_2_3	fortune cookie
+h3_2_4	gumbo
+h3_2_5	nachos
+h3_2_6	chip
+h3_2_7	cheese
+h3_2_8	spicy
+h3_2_9	ethnic
+h3_2_10	admit
+h3_2_11	definitely
+h3_2_12	occur
+h3_2_13	downtown
+h3_2_14	mission
+h3_2_15	district
+h3_2_16	graffiti
+h3_2_17	comic
+h3_2_18	afterwards
+h3_2_19	head to
+h3_2_20	historical
+h3_2_21	seek
+h3_2_22	earn
+h3_2_23	earn a living
+h3_2_24	immigrant
+h3_2_25	select
+h3_2_26	china
+h3_2_27	jazz
+h3_2_28	bar
+h3_2_29	diagram
+h3_2_30	journal
+h3_2_31	bring about
+h3_2_32	claim
+h3_2_33	series
+h3_2_34	series of
+h3_2_35	apart from
+h3_2_36	minority
+h3_2_37	escape
+h3_2_38	Atlantic
+h3_2_39	financial
+h3_2_40	poetry
+h3_2_41	jeans
+h3_2_42	boot
+h3_2_43	mushroom
+h3_2_44	poisonous
+h3_2_45	poison
+h3_2_46	fold
+h3_2_47	super
+h3_2_48	collection
+h3_2_49	accessory
+h3_2_50	souvenir
+h3_2_51	percentage
+h3_2_52	climate
+h3_2_53	mild
+h3_2_54	settle
+h3_2_55	construction
+h3_2_56	material
+h3_2_57	to name but a few
+h3_2_58	tai chi
+h3_2_59	clothing
+h3_2_60	herbal
+h3_2_61	suit
+h3_2_62	first hand
+h3_2_63	item
+h3_2_64	contain
+h3_2_65	neat
+h3_3_0	astronaut
+h3_3_1	procedure
+h3_3_2	mental
+h3_3_3	cm
+h3_3_4	intelligent
+h3_3_5	rocket
+h3_3_6	gravity
+h3_3_7	frontier
+h3_3_8	vehicle
+h3_3_9	determined
+h3_3_10	determine
+h3_3_11	satellite
+h3_3_12	launch
+h3_3_13	orbit
+h3_3_14	giant
+h3_3_15	leap
+h3_3_16	mankind
+h3_3_17	agency
+h3_3_18	transmit
+h3_3_19	data
+h3_3_20	on board
+h3_3_21	spacecraft
+h3_3_22	disappointment
+h3_3_23	disappointed
+h3_3_24	desire
+h3_3_25	universe
+h3_3_26	carry on
+h3_3_27	independently
+h3_3_28	independent
+h3_3_29	spacewalk
+h3_3_30	jade
+h3_3_31	module
+h3_3_32	signal
+h3_3_33	so as to
+h3_3_34	recycle
+h3_3_35	muscle
+h3_3_36	lack
+h3_3_37	float
+h3_3_38	otherwise
+h3_3_39	beyond
+h3_3_40	solar
+h3_3_41	solar system
+h3_3_42	current
+h3_3_43	figure out
+h3_3_44	sufficient
+h3_3_45	soap
+h3_3_46	towel
+h3_3_47	telescope
+h3_3_48	microwave
+h3_3_49	tissue
+h3_3_50	facility
+h3_3_51	keen
+h3_3_52	globe
+h3_3_53	argue
+h3_3_54	argument
+h3_3_55	fatal
+h3_3_56	shallow
+h3_3_57	result in
+h3_3_58	pattern
+h3_3_59	analysis
+h3_3_60	as a result
+h3_3_61	high-end
+h3_3_62	monitor
+h3_3_63	regularly
+h3_3_64	regular
+h3_3_65	foam
+h3_3_66	pillow
+h3_3_67	smartphone
+h3_3_68	resource
+h3_3_69	limited
+h3_3_70	closing
+h3_3_71	in closing
+h3_3_72	mystery
+h3_3_73	run out
+h3_3_74	attach
+h3_3_75	oxygen
+h3_4_0	basis
+h3_4_1	on the basis of
+h3_4_2	loan
+h3_4_3	take out a loan
+h3_4_4	plastic
+h3_4_5	apologise
+h3_4_6	ignore
+h3_4_7	in return
+h3_4_8	judge
+h3_4_9	scene
+h3_4_10	narrator
+h3_4_11	narration
+h3_4_12	bet
+h3_4_13	make a bet
+h3_4_14	servant
+h3_4_15	as a matter of fact
+h3_4_16	by accident
+h3_4_17	sail
+h3_4_18	spot
+h3_4_19	consulate
+h3_4_20	dare
+h3_4_21	sort
+h3_4_22	mining
+h3_4_23	patience
+h3_4_24	to be honest
+h3_4_25	ought to
+h3_4_26	indicate
+h3_4_27	beneath
+h3_4_28	postpone
+h3_4_29	odd
+h3_4_30	obligation
+h3_4_31	intention
+h3_4_32	nowhere
+h3_4_33	in case
+h3_4_34	extent
+h3_4_35	opera
+h3_4_36	musical
+h3_4_37	dinosaur
+h3_4_38	hug
+h3_4_39	pursue
+h3_4_40	duty
+h3_4_41	on duty
+h3_4_42	hesitate
+h3_4_43	sequence
+h3_4_44	eventually
+h3_4_45	tailor
+h3_4_46	clerk
+h3_4_47	manner
+h3_4_48	downstairs
+h3_4_49	stair
+h3_4_50	aside
+h3_4_51	frown
+h3_4_52	in that case
+h3_4_53	option
+h3_4_54	broad
+h3_4_55	indeed
+h3_4_56	normal
+h3_4_57	willing
+h3_4_58	element
+h3_4_59	plot
+h3_4_60	ambassador
+h3_4_61	upper-class
+h3_4_62	upper
+h3_4_63	the upper class
+h3_4_64	maintain
+h3_4_65	permission
+h3_4_66	permit
+h3_4_67	saying
+h3_4_68	external
+hx1_0_0	physiology
+hx1_0_1	artemisinin
+hx1_0_2	crucial
+hx1_0_3	malaria
+hx1_0_4	vital
+hx1_0_5	committed
+hx1_0_6	commit
+hx1_0_7	commit oneself to
+hx1_0_8	academy
+hx1_0_9	academic
+hx1_0_10	objective
+hx1_0_11	botanical
+hx1_0_12	evaluate
+hx1_0_13	property
+hx1_0_14	distinct
+hx1_0_15	extract
+hx1_0_16	wormwood
+hx1_0_17	boil
+hx1_0_18	liquid
+hx1_0_19	obtain
+hx1_0_20	acknowledge
+hx1_0_21	defeat
+hx1_0_22	analyse
+hx1_0_23	apparently
+hx1_0_24	substance
+hx1_0_25	insist
+hx1_0_26	insist on
+hx1_0_27	scientific
+hx1_0_28	mostly
+hx1_0_29	wear and tear
+hx1_0_30	conclusion
+hx1_0_31	penicillin
+hx1_0_32	flee
+hx1_0_33	circumstance
+hx1_0_34	novelist
+hx1_0_35	novel
+hx1_0_36	flow
+hx1_0_37	chart
+hx1_0_38	flow chart
+hx1_0_39	found
+hx1_0_40	infer
+hx1_0_41	politician
+hx1_0_42	numerous
+hx1_0_43	theory
+hx1_0_44	relativity
+hx1_0_45	formula
+hx1_0_46	genius
+hx1_0_47	gentle
+hx1_0_48	patent
+hx1_0_49	passion
+hx1_0_50	doctorate
+hx1_0_51	extraordinary
+hx1_0_52	gradually
+hx1_0_53	photoelectric
+hx1_0_54	come to power
+hx1_0_55	institution
+hx1_0_56	institute
+hx1_0_57	consequence
+hx1_0_58	take up a position
+hx1_0_59	moustache
+hx1_0_60	peculiarity
+hx1_0_61	encounter
+hx1_0_62	professor
+hx1_0_63	mourn
+hx1_0_64	brilliant
+hx1_0_65	remarkable
+hx1_0_66	device
+hx1_0_67	sum
+hx1_0_68	sum up
+hx1_0_69	draft
+hx1_1_0	phrase
+hx1_1_1	persuade
+hx1_1_2	switch
+hx1_1_3	switch off
+hx1_1_4	distant
+hx1_1_5	secure
+hx1_1_6	knob
+hx1_1_7	appliance
+hx1_1_8	remote
+hx1_1_9	remote control
+hx1_1_10	air conditioner
+hx1_1_11	automatic
+hx1_1_12	integrated
+hx1_1_13	integrate
+hx1_1_14	sensor
+hx1_1_15	efficient
+hx1_1_16	mode
+hx1_1_17	routine
+hx1_1_18	daily routine
+hx1_1_19	preference
+hx1_1_20	instant
+hx1_1_21	command
+hx1_1_22	obey
+hx1_1_23	warning
+hx1_1_24	constant
+hx1_1_25	early on
+hx1_1_26	abnormal
+hx1_1_27	critical
+hx1_1_28	cancer
+hx1_1_29	potentially
+hx1_1_30	potential
+hx1_1_31	leak
+hx1_1_32	electrical
+hx1_1_33	wiring
+hx1_1_34	wire
+hx1_1_35	detect
+hx1_1_36	relevant
+hx1_1_37	catch fire
+hx1_1_38	fantasy
+hx1_1_39	innovation
+hx1_1_40	available
+hx1_1_41	in this sense
+hx1_1_42	nevertheless
+hx1_1_43	structure
+hx1_1_44	security
+hx1_1_45	crime
+hx1_1_46	combine
+hx1_1_47	nanobot
+hx1_1_48	artificial
+hx1_1_49	artificial intelligence
+hx1_1_50	clone
+hx1_1_51	predict
+hx1_1_52	prediction
+hx1_1_53	forecast
+hx1_1_54	occupation
+hx1_1_55	oppose
+hx1_1_56	hence
+hx1_1_57	cease
+hx1_1_58	deceased
+hx1_1_59	absence
+hx1_1_60	rural
+hx1_1_61	advocate
+hx1_1_62	emphasis
+hx1_1_63	luxury
+hx1_1_64	keep in touch
+hx1_1_65	career
+hx1_1_66	prospect
+hx1_1_67	resist
+hx1_1_68	resistance
+hx1_1_69	paragraph
+hx1_1_70	signpost
+hx1_1_71	essay
+hx1_1_72	accurate
+hx1_1_73	librarian
+hx1_2_0	buffet
+hx1_2_1	cloth
+hx1_2_2	edge
+hx1_2_3	valley
+hx1_2_4	vast
+hx1_2_5	melt
+hx1_2_6	glacier
+hx1_2_7	reindeer
+hx1_2_8	territory
+hx1_2_9	ban
+hx1_2_10	boundary
+hx1_2_11	cottage
+hx1_2_12	visible
+hx1_2_13	on the move
+hx1_2_14	accompany
+hx1_2_15	adopt
+hx1_2_16	sour
+hx1_2_17	set out
+hx1_2_18	bless
+hx1_2_19	live off
+hx1_2_20	prohibition
+hx1_2_21	prohibit
+hx1_2_22	journalist
+hx1_2_23	sneeze
+hx1_2_24	teapot
+hx1_2_25	label
+hx1_2_26	cream
+hx1_2_27	leopard
+hx1_2_28	stretch
+hx1_2_29	rewarding
+hx1_2_30	bush
+hx1_2_31	lung
+hx1_2_32	cycle
+hx1_2_33	corridor
+hx1_2_34	pedal
+hx1_2_35	fountain
+hx1_2_36	route
+hx1_2_37	ahead
+hx1_2_38	theme
+hx1_2_39	theme park
+hx1_2_40	roller coaster
+hx1_2_41	incredible
+hx1_2_42	appeal
+hx1_2_43	appeal to
+hx1_2_44	pirate
+hx1_2_45	adorable
+hx1_2_46	wander
+hx1_2_47	amusement
+hx1_2_48	amuse
+hx1_2_49	enormous
+hx1_2_50	swing
+hx1_2_51	iron
+hx1_2_52	fashion
+hx1_2_53	rare
+hx1_2_54	steam
+hx1_2_55	superb
+hx1_2_56	aquarium
+hx1_2_57	up to
+hx1_2_58	polar
+hx1_2_59	upside down
+hx1_2_60	splendid
+hx1_2_61	display
+hx1_2_62	appetite
+hx1_2_63	entertainment
+hx1_2_64	column
+hx1_3_0	interaction
+hx1_3_1	vary
+hx1_3_2	appropriate
+hx1_3_3	by contrast
+hx1_3_4	approve
+hx1_3_5	demonstrate
+hx1_3_6	gesture
+hx1_3_7	witness
+hx1_3_8	employ
+hx1_3_9	identical
+hx1_3_10	interpret
+hx1_3_11	differ
+hx1_3_12	by comparison
+hx1_3_13	cheek
+hx1_3_14	favour
+hx1_3_15	bow
+hx1_3_16	waist
+hx1_3_17	make inferences
+hx1_3_18	break down
+hx1_3_19	barrier
+hx1_3_20	fake
+hx1_3_21	anger
+hx1_3_22	reliable
+hx1_3_23	incident
+hx1_3_24	trial
+hx1_3_25	slight
+hx1_3_26	slightly
+hx1_3_27	twin
+hx1_3_28	nonverbal
+hx1_3_29	assessment
+hx1_3_30	assess
+hx1_3_31	internal
+hx1_3_32	straighten up
+hx1_3_33	slump
+hx1_3_34	pose
+hx1_3_35	bend
+hx1_3_36	reveal
+hx1_3_37	clarify
+hx1_3_38	in other words
+hx1_3_39	educator
+hx1_3_40	tick
+hx1_3_41	tendency
+hx1_3_42	lower
+hx1_3_43	imply
+hx1_3_44	barely
+hx1_3_45	chin
+hx1_3_46	occupy
+hx1_3_47	stare
+hx1_3_48	ceiling
+hx1_3_49	distract
+hx1_3_50	perceive
+hx1_3_51	distinguish
+hx1_3_52	anxiety
+hx1_3_53	chest
+hx1_3_54	embarrassed
+hx1_3_55	ashamed
+hx1_3_56	merely
+hx1_3_57	call on
+hx1_3_58	bother
+hx1_3_59	weep
+hx1_3_60	at work
+hx1_3_61	conflict
+hx1_3_62	inquire
+hx1_3_63	ultimately
+hx1_3_64	adjust
+hx1_3_65	intervene
+hx1_3_66	react
+hx1_3_67	component
+hx1_3_68	tone
+hx1_4_0	hybrid
+hx1_4_1	devote
+hx1_4_2	shortage
+hx1_4_3	tackle
+hx1_4_4	crisis
+hx1_4_5	boost
+hx1_4_6	yield
+hx1_4_7	convince
+hx1_4_8	characteristic
+hx1_4_9	attain
+hx1_4_10	conventional
+hx1_4_11	pollinate
+hx1_4_12	assumption
+hx1_4_13	intense
+hx1_4_14	overcome
+hx1_4_15	expand
+hx1_4_16	output
+hx1_4_17	estimate
+hx1_4_18	domestic
+hx1_4_19	consumption
+hx1_4_20	comprise
+hx1_4_21	be comprised of
+hx1_4_22	generate
+hx1_4_23	strain
+hx1_4_24	leisure
+hx1_4_25	deep down
+hx1_4_26	soil
+hx1_4_27	celebrity
+hx1_4_28	envision
+hx1_4_29	sorghum
+hx1_4_30	broom
+hx1_4_31	grain
+hx1_4_32	vision
+hx1_4_33	reality
+hx1_4_34	salty
+hx1_4_35	urban
+hx1_4_36	bomb
+hx1_4_37	tunnel
+hx1_4_38	extension
+hx1_4_39	chemical
+hx1_4_40	wheat
+hx1_4_41	flavour
+hx1_4_42	fertiliser
+hx1_4_43	nutritional
+hx1_4_44	nutritious
+hx1_4_45	nutrition
+hx1_4_46	alleviate
+hx1_4_47	poverty
+hx1_4_48	organic
+hx1_4_49	pesticide
+hx1_4_50	widespread
+hx1_4_51	bacterium
+hx1_4_52	in turn
+hx1_4_53	digest
+hx1_4_54	essential
+hx1_4_55	mineral
+hx1_4_56	alternative
+hx1_4_57	grocery
+hx1_4_58	instance
+hx1_4_59	for instance
+hx1_4_60	batch
+hx1_4_61	depth
+hx1_4_62	root
+hx1_4_63	entirely
+hx1_4_64	aspect
+hx2_0_0	cholera
+hx2_0_1	severe
+hx2_0_2	diarrhoea
+hx2_0_3	dehydration
+hx2_0_4	frustrated
+hx2_0_5	attend to
+hx2_0_6	once and for all
+hx2_0_7	contradictory
+hx2_0_8	infection
+hx2_0_9	infect
+hx2_0_10	germ
+hx2_0_11	subscribe
+hx2_0_12	subscribe to
+hx2_0_13	proof
+hx2_0_14	multiple
+hx2_0_15	pump
+hx2_0_16	water pump
+hx2_0_17	household
+hx2_0_18	suspect
+hx2_0_19	blame
+hx2_0_20	handle
+hx2_0_21	intervention
+hx2_0_22	link
+hx2_0_23	raw
+hx2_0_24	pure
+hx2_0_25	substantial
+hx2_0_26	decrease
+hx2_0_27	thanks to
+hx2_0_28	statistic
+hx2_0_29	transform
+hx2_0_30	epidemiology
+hx2_0_31	microscope
+hx2_0_32	thinking
+hx2_0_33	protein
+hx2_0_34	cell
+hx2_0_35	virus
+hx2_0_36	finding
+hx2_0_37	initial
+hx2_0_38	vaccine
+hx2_0_39	framework
+hx2_0_40	theoretical framework
+hx2_0_41	solid
+hx2_0_42	cast
+hx2_0_43	shadow
+hx2_0_44	rainbow
+hx2_0_45	pour
+hx2_0_46	concrete
+hx2_0_47	plasma
+hx2_0_48	aerospace
+hx2_0_49	patriotic
+hx2_0_50	mechanical
+hx2_0_51	mechanic
+hx2_0_52	break out
+hx2_0_53	aggression
+hx2_0_54	aviation
+hx2_0_55	defend
+hx2_0_56	jet
+hx2_0_57	assistant
+hx2_0_58	in charge of
+hx2_0_59	missile
+hx2_0_60	leadership
+hx2_0_61	trace
+hx2_0_62	outstanding
+hx2_0_63	gifted
+hx2_0_64	come down with
+hx2_0_65	abstract
+hx2_0_66	steady
+hx2_0_67	concept
+hx2_0_68	astronomer
+hx2_0_69	astronomy
+hx2_0_70	besides
+hx2_0_71	furthermore
+hx2_0_72	above all
+hx2_0_73	fault
+hx2_0_74	shift
+hx2_0_75	vivid
+hx2_1_0	complex
+hx2_1_1	recall
+hx2_1_2	qualification
+hx2_1_3	qualify
+hx2_1_4	ambition
+hx2_1_5	ambitious
+hx2_1_6	adaptation
+hx2_1_7	comfort
+hx2_1_8	tutor
+hx2_1_9	cite
+hx2_1_10	participation
+hx2_1_11	participate
+hx2_1_12	participate in
+hx2_1_13	presentation
+hx2_1_14	speak up
+hx2_1_15	feel at home
+hx2_1_16	engage
+hx2_1_17	engage in
+hx2_1_18	involve
+hx2_1_19	get involved in
+hx2_1_20	messenger
+hx2_1_21	edition
+hx2_1_22	culture shock
+hx2_1_23	zone
+hx2_1_24	comfort zone
+hx2_1_25	overwhelming
+hx2_1_26	homesickness
+hx2_1_27	motivated
+hx2_1_28	motivation
+hx2_1_29	motivate
+hx2_1_30	advisor
+hx2_1_31	reasonable
+hx2_1_32	expectation
+hx2_1_33	applicant
+hx2_1_34	firm
+hx2_1_35	exposure
+hx2_1_36	expose
+hx2_1_37	insight
+hx2_1_38	departure
+hx2_1_39	setting
+hx2_1_40	grasp
+hx2_1_41	dramatic
+hx2_1_42	expense
+hx2_1_43	cost an arm and a leg
+hx2_1_44	tremendous
+hx2_1_45	behave
+hx2_1_46	surroundings
+hx2_1_47	surrounding
+hx2_1_48	mature
+hx2_1_49	depressed
+hx2_1_50	depress
+hx2_1_51	boom
+hx2_1_52	strengthen
+hx2_1_53	deny
+hx2_1_54	optimistic
+hx2_1_55	gain
+hx2_1_56	perspective
+hx2_1_57	competence
+hx2_1_58	competent
+hx2_1_59	envoy
+hx2_1_60	cooperate
+hx2_1_61	angle
+hx2_1_62	outlook
+hx2_1_63	belt
+hx2_1_64	initiative
+hx2_1_65	sincerely
+hx2_1_66	budget
+hx2_1_67	side with
+hx2_1_68	logical
+hx2_1_69	as far as I know
+hx2_1_70	as far as I am concerned
+hx2_1_71	in summary
+hx2_1_72	generally speaking
+hx2_1_73	outcome
+hx2_2_0	cuisine
+hx2_2_1	prior
+hx2_2_2	prior to
+hx2_2_3	consist
+hx2_2_4	consist of
+hx2_2_5	pepper
+hx2_2_6	recipe
+hx2_2_7	bold
+hx2_2_8	chef
+hx2_2_9	peppercorn
+hx2_2_10	vinegar
+hx2_2_11	stuff
+hx2_2_12	slice
+hx2_2_13	onion
+hx2_2_14	lamb
+hx2_2_15	lamb kebab
+hx2_2_16	elegant
+hx2_2_17	dim sum
+hx2_2_18	exceptional
+hx2_2_19	minimum
+hx2_2_20	consume
+hx2_2_21	temper
+hx2_2_22	vegetarian
+hx2_2_23	junk
+hx2_2_24	junk food
+hx2_2_25	garlic
+hx2_2_26	bacon
+hx2_2_27	ham
+hx2_2_28	sausage
+hx2_2_29	cabbage
+hx2_2_30	bean curd
+hx2_2_31	brand
+hx2_2_32	olive
+hx2_2_33	fig
+hx2_2_34	ingredient
+hx2_2_35	dessert
+hx2_2_36	dough
+hx2_2_37	stable
+hx2_2_38	haggis
+hx2_2_39	canteen
+hx2_2_40	cafeteria
+hx2_2_41	bun
+hx2_2_42	chilli
+hx2_2_43	pork
+hx2_2_44	red braised pork
+hx2_2_45	pearl
+hx2_2_46	somewhat
+hx2_2_47	madam
+hx2_2_48	calorie
+hx2_2_49	association
+hx2_2_50	regardless
+hx2_2_51	regardless of
+hx2_2_52	category
+hx2_2_53	vitamin
+hx2_2_54	fibre
+hx2_2_55	quantity
+hx2_2_56	dairy
+hx2_2_57	moderation
+hx2_2_58	ideal
+hx2_2_59	fundamental
+hx2_2_60	chew
+hx2_2_61	consistent
+hx2_2_62	modest
+hx2_2_63	trick
+hx2_2_64	overall
+hx2_3_0	airline
+hx2_3_1	bay
+hx2_3_2	craft
+hx2_3_3	antique
+hx2_3_4	pleasant
+hx2_3_5	arise
+hx2_3_6	massive
+hx2_3_7	literally
+hx2_3_8	breath
+hx2_3_9	bound
+hx2_3_10	scenery
+hx2_3_11	awesome
+hx2_3_12	spectacular
+hx2_3_13	peak
+hx2_3_14	highlight
+hx2_3_15	goat
+hx2_3_16	grizzly bear
+hx2_3_17	drill
+hx2_3_18	freezing
+hx2_3_19	freezing cold
+hx2_3_20	freeze
+hx2_3_21	mall
+hx2_3_22	prairie
+hx2_3_23	anticipate
+hx2_3_24	bunch
+hx2_3_25	a bunch of
+hx2_3_26	thunder
+hx2_3_27	frost
+hx2_3_28	curtain
+hx2_3_29	border
+hx2_3_30	duration
+hx2_3_31	harbour
+hx2_3_32	enrol
+hx2_3_33	quarry
+hx2_3_34	idiom
+hx2_3_35	contrary
+hx2_3_36	contrary to
+hx2_3_37	anyhow
+hx2_3_38	alongside
+hx2_3_39	proceed
+hx2_3_40	shore
+hx2_3_41	astonish
+hx2_3_42	misty
+hx2_3_43	mist
+hx2_3_44	steel
+hx2_3_45	dusk
+hx2_3_46	advertisement
+hx2_3_47	accent
+hx2_3_48	photographer
+hx2_3_49	owe
+hx2_3_50	toast
+hx2_3_51	cobblestone
+hx2_3_52	coherent
+hx2_4_0	technique
+hx2_4_1	leaflet
+hx2_4_2	organ
+hx2_4_3	toxin
+hx2_4_4	ray
+hx2_4_5	sense of touch
+hx2_4_6	radiation
+hx2_4_7	acid
+hx2_4_8	millimetre
+hx2_4_9	minor
+hx2_4_10	layer
+hx2_4_11	electric
+hx2_4_12	electric shock
+hx2_4_13	victim
+hx2_4_14	swollen
+hx2_4_15	swell
+hx2_4_16	blister
+hx2_4_17	underneath
+hx2_4_18	nerve
+hx2_4_19	fabric
+hx2_4_20	loose
+hx2_4_21	urgent
+hx2_4_22	ease
+hx2_4_23	paramedic
+hx2_4_24	swallow
+hx2_4_25	wrap
+hx2_4_26	bathtub
+hx2_4_27	bath
+hx2_4_28	slip
+hx2_4_29	mosquito
+hx2_4_30	elderly
+hx2_4_31	carpet
+hx2_4_32	operator
+hx2_4_33	ambulance
+hx2_4_34	delay
+hx2_4_35	needle
+hx2_4_36	IV needle
+hx2_4_37	vital sign
+hx2_4_38	ward
+hx2_4_39	drown
+hx2_4_40	sprain
+hx2_4_41	ankle
+hx2_4_42	bleeding
+hx2_4_43	bleed
+hx2_4_44	panic
+hx2_4_45	interrupt
+hx2_4_46	scream
+hx2_4_47	fellow
+hx2_4_48	diner
+hx2_4_49	choke
+hx2_4_50	steak
+hx2_4_51	throat
+hx2_4_52	desperate
+hx2_4_53	slap
+hx2_4_54	practical
+hx2_4_55	obstruction
+hx2_4_56	fist
+hx2_4_57	grab
+hx2_4_58	tightly
+hx2_4_59	tight
+hx2_4_60	motion
+hx2_4_61	face up
+hx2_4_62	justify
+hx2_4_63	welfare
+hx2_4_64	collapse
+hx2_4_65	manual
+hx2_4_66	sleep in
+hx2_4_67	out of shape
+hx2_4_68	foggy
+hx2_4_69	suburb
+hx2_4_70	membership
+hx3_0_0	precise
+hx3_0_1	precisely
+hx3_0_2	Christianity
+hx3_0_3	realistic
+hx3_0_4	realism
+hx3_0_5	realist
+hx3_0_6	primitive
+hx3_0_7	two-dimensional
+hx3_0_8	dimension
+hx3_0_9	in particular
+hx3_0_10	set apart from
+hx3_0_11	humanistic
+hx3_0_12	humanity
+hx3_0_13	breakthrough
+hx3_0_14	influential
+hx3_0_15	reputation
+hx3_0_16	noble
+hx3_0_17	rank
+hx3_0_18	purchase
+hx3_0_19	mythology
+hx3_0_20	client
+hx3_0_21	photography
+hx3_0_22	Impressionism
+hx3_0_23	emerge
+hx3_0_24	sunrise
+hx3_0_25	convey
+hx3_0_26	subjective
+hx3_0_27	outer
+hx3_0_28	subsequent
+hx3_0_29	Cubism
+hx3_0_30	fond
+hx3_0_31	be fond of
+hx3_0_32	fine art
+hx3_0_33	sculpture
+hx3_0_34	sculptor
+hx3_0_35	visual
+hx3_0_36	water lily
+hx3_0_37	pond
+hx3_0_38	arched
+hx3_0_39	arch
+hx3_0_40	investment
+hx3_0_41	bride
+hx3_0_42	permanent
+hx3_0_43	memorial
+hx3_0_44	humble
+hx3_0_45	criticise
+hx3_0_46	criticism
+hx3_0_47	representative
+hx3_0_48	ink
+hx3_0_49	animation
+hx3_0_50	frame
+hx3_0_51	symphony
+hx3_0_52	decline
+hx3_0_53	exhibition
+hx3_0_54	bronze
+hx3_0_55	ceramic
+hx3_0_56	vase
+hx3_0_57	artistic
+hx3_0_58	entry
+hx3_0_59	civil
+hx3_0_60	recognition
+hx3_0_61	Buddhist
+hx3_0_62	Buddhism
+hx3_0_63	expansion
+hx3_0_64	guarantee
+hx3_0_65	contemporary
+hx3_0_66	worthy
+hx3_0_67	be worthy of
+hx3_1_0	tobacco
+hx3_1_1	alcohol
+hx3_1_2	abuse
+hx3_1_3	physical
+hx3_1_4	dominate
+hx3_1_5	repeatedly
+hx3_1_6	psychology
+hx3_1_7	cue
+hx3_1_8	in response to
+hx3_1_9	reward
+hx3_1_10	rely
+hx3_1_11	rely on
+hx3_1_12	facilitate
+hx3_1_13	examine
+hx3_1_14	negative
+hx3_1_15	escalator
+hx3_1_16	straight away
+hx3_1_17	pessimistic
+hx3_1_18	discipline
+hx3_1_19	pill
+hx3_1_20	delete
+hx3_1_21	decide on
+hx3_1_22	compose
+hx3_1_23	be composed of
+hx3_1_24	surgeon
+hx3_1_25	surgery
+hx3_1_26	liberation
+hx3_1_27	shave
+hx3_1_28	shave off
+hx3_1_29	beard
+hx3_1_30	disturb
+hx3_1_31	cigarette
+hx3_1_32	specialist
+hx3_1_33	consultant
+hx3_1_34	drug
+hx3_1_35	skip
+hx3_1_36	dizzy
+hx3_1_37	flu
+hx3_1_38	stimulate
+hx3_1_39	dentist
+hx3_1_40	sugary
+hx3_1_41	nut
+hx3_1_42	skateboard
+hx3_1_43	dynamic
+hx3_1_44	stressed out
+hx3_1_45	worn out
+hx3_1_46	bowling
+hx3_1_47	comedy
+hx3_1_48	monthly
+hx3_1_49	enhance
+hx3_1_50	refresh
+hx3_1_51	absorb
+hx3_2_0	graph
+hx3_2_1	emission
+hx3_2_2	starve
+hx3_2_3	seal
+hx3_2_4	ecology
+hx3_2_5	release
+hx3_2_6	methane
+hx3_2_7	carbon
+hx3_2_8	dioxide
+hx3_2_9	carbon dioxide
+hx3_2_10	habitable
+hx3_2_11	sustain
+hx3_2_12	sustainable
+hx3_2_13	fossil
+hx3_2_14	fuel
+hx3_2_15	fossil fuel
+hx3_2_16	comprehensive
+hx3_2_17	worldwide
+hx3_2_18	trend
+hx3_2_19	frequently
+hx3_2_20	broadcast
+hx3_2_21	policy
+hx3_2_22	footprint
+hx3_2_23	restrict
+hx3_2_24	restriction
+hx3_2_25	seize
+hx3_2_26	basin
+hx3_2_27	penguin
+hx3_2_28	reform
+hx3_2_29	undergo
+hx3_2_30	implement
+hx3_2_31	harmonious
+hx3_2_32	moderate
+hx3_2_33	submit
+hx3_2_34	annual
+hx3_2_35	tropical
+hx3_2_36	chaos
+hx3_2_37	on behalf of
+hx3_2_38	nuclear
+hx3_2_39	sensitive
+hx3_2_40	jungle
+hx3_2_41	smog
+hx3_2_42	originate
+hx3_2_43	volume
+hx3_2_44	garbage
+hx3_2_45	enterprise
+hx3_2_46	restore
+hx3_2_47	conservation
+hx3_2_48	dozen
+hx3_2_49	dozens of
+hx3_2_50	regulation
+hx3_2_51	disposal
+hx3_2_52	inspection
+hx3_2_53	fine
+hx3_2_54	campaign
+hx3_2_55	waterway
+hx3_2_56	tolerate
+hx3_2_57	agenda
+hx3_3_0	adversity
+hx3_3_1	wage
+hx3_3_2	bitter
+hx3_3_3	expedition
+hx3_3_4	endurance
+hx3_3_5	vigour
+hx3_3_6	qualified
+hx3_3_7	enthusiastic
+hx3_3_8	aboard
+hx3_3_9	cupboard
+hx3_3_10	assign
+hx3_3_11	steward
+hx3_3_12	envy
+hx3_3_13	crush
+hx3_3_14	sink
+hx3_3_15	abandon
+hx3_3_16	stove
+hx3_3_17	blanket
+hx3_3_18	belongings
+hx3_3_19	banjo
+hx3_3_20	miserable
+hx3_3_21	voyage
+hx3_3_22	navy
+hx3_3_23	decent
+hx3_3_24	cosy
+hx3_3_25	selfish
+hx3_3_26	good-tempered
+hx3_3_27	genuine
+hx3_3_28	perseverance
+hx3_3_29	persevere
+hx3_3_30	resolve
+hx3_3_31	resolution
+hx3_3_32	crew
+hx3_3_33	cruel
+hx3_3_34	thorough
+hx3_3_35	furniture
+hx3_3_36	unfortunately
+hx3_3_37	fortunately
+hx3_3_38	bark
+hx3_3_39	rugby
+hx3_3_40	bat
+hx3_3_41	damp
+hx3_3_42	recreation
+hx3_3_43	guidance
+hx3_3_44	nephew
+hx3_3_45	advertising
+hx3_3_46	advertise
+hx3_3_47	corporate
+hx3_3_48	rough
+hx3_3_49	navigator
+hx3_3_50	loyal
+hx3_3_51	motor
+hx3_3_52	candidate
+hx3_3_53	make fire
+hx3_3_54	give off
+hx3_3_55	episode
+hx3_3_56	commitment
+hx3_3_57	motive
+hx3_3_58	Confucianism
+hx3_4_0	drama
+hx3_4_1	sorrow
+hx3_4_2	imagery
+hx3_4_3	literary
+hx3_4_4	rhyme
+hx3_4_5	rhythm
+hx3_4_6	nursery
+hx3_4_7	nursery rhyme
+hx3_4_8	folk
+hx3_4_9	mockingbird
+hx3_4_10	diamond
+hx3_4_11	brass
+hx3_4_12	billy goat
+hx3_4_13	bull
+hx3_4_14	recite
+hx3_4_15	bee
+hx3_4_16	dewdrop
+hx3_4_17	dawn
+hx3_4_18	clover
+hx3_4_19	butterfly
+hx3_4_20	lawn
+hx3_4_21	amateur
+hx3_4_22	cinquain
+hx3_4_23	be made up of
+hx3_4_24	mood
+hx3_4_25	tease
+hx3_4_26	haiku
+hx3_4_27	syllable
+hx3_4_28	format
+hx3_4_29	respectively
+hx3_4_30	respective
+hx3_4_31	blossom
+hx3_4_32	delicate
+hx3_4_33	await
+hx3_4_34	revolve
+hx3_4_35	utter
+hx3_4_36	comprehension
+hx3_4_37	shelf
+hx3_4_38	core
+hx3_4_39	cherry
+hx3_4_40	cherry blossom
+hx3_4_41	blank
+hx3_4_42	verse
+hx3_4_43	civilian
+hx3_4_44	prose
+hx3_4_45	sympathetic
+hx3_4_46	sympathy
+hx3_4_47	version
+hx3_4_48	innocence
+hx3_4_49	innocent
+hx3_4_50	era
+hx3_4_51	correspondence
+hx3_4_52	correspond
+hx3_4_53	sow
+hx3_4_54	seed
+hx3_4_55	dominant
+hx3_4_56	sonnet
+hx3_4_57	deadline
+hx3_4_58	contest
+hx3_4_59	polish
+hx3_4_60	string
+hx3_4_61	wherever
+hx3_4_62	barren
+hx3_4_63	grief
+hx3_4_64	complicated
+hx3_4_65	variation
+hx3_4_66	racial
+hx3_4_67	prejudice
+hx4_0_0	fiction
+hx4_0_1	science fiction
+hx4_0_2	test out
+hx4_0_3	bonus
+hx4_0_4	more like
+hx4_0_5	ridiculous
+hx4_0_6	integrity
+hx4_0_7	dignity
+hx4_0_8	salary
+hx4_0_9	absurd
+hx4_0_10	appointment
+hx4_0_11	nail
+hx4_0_12	saleswoman
+hx4_0_13	guilty
+hx4_0_14	suspend
+hx4_0_15	ladder
+hx4_0_16	dismiss
+hx4_0_17	declare
+hx4_0_18	whereas
+hx4_0_19	rumour
+hx4_0_20	presume
+hx4_0_21	fare
+hx4_0_22	weekly
+hx4_0_23	calculate
+hx4_0_24	chairwoman
+hx4_0_25	gramme
+hx4_0_26	flour
+hx4_0_27	venue
+hx4_0_28	salesman
+hx4_0_29	alien
+hx4_0_30	pros and cons
+hx4_0_31	blurred
+hx4_0_32	superior
+hx4_0_33	superior to
+hx4_0_34	take over
+hx4_0_35	inaction
+hx4_0_36	conflict with
+hx4_0_37	labour
+hx4_0_38	leather
+hx4_0_39	lever
+hx4_0_40	panel
+hx4_0_41	inch
+hx4_0_42	backwards
+hx4_0_43	grip
+hx4_0_44	hazy
+hx4_0_45	niece
+hx4_0_46	fetch
+hx4_0_47	handkerchief
+hx4_0_48	lamp
+hx4_0_49	turn out
+hx4_0_50	pace
+hx4_0_51	fall away
+hx4_0_52	division
+hx4_0_53	puff
+hx4_0_54	urge
+hx4_0_55	have an urge to
+hx4_0_56	random
+hx4_0_57	maximum
+hx4_0_58	explode
+hx4_0_59	jolt
+hx4_0_60	flip
+hx4_0_61	stun
+hx4_0_62	mud
+hx4_0_63	overstatement
+hx4_1_0	iconic
+hx4_1_1	foundation
+hx4_1_2	political
+hx4_1_3	didgeridoo
+hx4_1_4	located
+hx4_1_5	equator
+hx4_1_6	barbecue
+hx4_1_7	bakery
+hx4_1_8	joint
+hx4_1_9	butcher
+hx4_1_10	premier
+hx4_1_11	herb
+hx4_1_12	dim sim
+hx4_1_13	hollow
+hx4_1_14	vibrate
+hx4_1_15	horn
+hx4_1_16	pitch
+hx4_1_17	straightforward
+hx4_1_18	slogan
+hx4_1_19	minister
+hx4_1_20	prime minister
+hx4_1_21	frog
+hx4_1_22	arrow
+hx4_1_23	entitle
+hx4_1_24	getaway
+hx4_1_25	dive
+hx4_1_26	kayaking
+hx4_1_27	peak season
+hx4_1_28	freedom
+hx4_1_29	domain
+hx4_1_30	sponsor
+hx4_1_31	liberty
+hx4_1_32	golf
+hx4_1_33	strait
+hx4_1_34	sample
+hx4_1_35	monument
+hx4_1_36	kiwi
+hx4_1_37	geyser
+hx4_1_38	sulphuric pool
+hx4_1_39	manuka honey
+hx4_1_40	bungee jumping
+hx4_1_41	a flock of
+hx4_1_42	geothermal park
+hx4_1_43	distribution
+hx4_1_44	pouch
+hx4_1_45	temporary
+hx4_1_46	phase
+hx4_1_47	trunk
+hx4_1_48	licensed
+hx4_1_49	license
+hx4_1_50	session
+hx4_1_51	frequency
+hx4_1_52	violent
+hx4_1_53	violence
+hx4_1_54	nest
+hx4_1_55	mammal
+hx4_1_56	biology
+hx4_1_57	hatch
+hx4_1_58	capacity
+hx4_1_59	a handful of
+hx4_1_60	fence
+hx4_1_61	prison
+hx4_1_62	grand
+hx4_2_0	tale
+hx4_2_1	merchant
+hx4_2_2	set sail
+hx4_2_3	extend
+hx4_2_4	negotiate
+hx4_2_5	fleet
+hx4_2_6	behold
+hx4_2_7	league
+hx4_2_8	royal
+hx4_2_9	spice
+hx4_2_10	withdraw
+hx4_2_11	withdraw from
+hx4_2_12	channel
+hx4_2_13	maritime
+hx4_2_14	bond
+hx4_2_15	in hand
+hx4_2_16	politics
+hx4_2_17	profession
+hx4_2_18	tournament
+hx4_2_19	mixture
+hx4_2_20	laptop
+hx4_2_21	coverage
+hx4_2_22	press conference
+hx4_2_23	applaud
+hx4_2_24	tax
+hx4_2_25	manned
+hx4_2_26	submersible
+hx4_2_27	underwater
+hx4_2_28	capsule
+hx4_2_29	coral
+hx4_2_30	migration
+hx4_2_31	directory
+hx4_2_32	meanwhile
+hx4_2_33	exploit
+hx4_2_34	gallon
+hx4_2_35	murder
+hx4_2_36	mercy
+hx4_2_37	possession
+hx4_2_38	opponent
+hx4_2_39	log
+hx4_2_40	marine
+hx4_2_41	arrest
+hx4_3_0	parcel
+hx4_3_1	jam
+hx4_3_2	mail
+hx4_3_3	secondary
+hx4_3_4	clay
+hx4_3_5	dust
+hx4_3_6	dusty
+hx4_3_7	weed
+hx4_3_8	chorus
+hx4_3_9	a chorus of
+hx4_3_10	cotton
+hx4_3_11	uniform
+hx4_3_12	not to mention
+hx4_3_13	tablet
+hx4_3_14	rubber
+hx4_3_15	washroom
+hx4_3_16	rigid
+hx4_3_17	bubble
+hx4_3_18	tube
+hx4_3_19	circus
+hx4_3_20	chemist
+hx4_3_21	shade
+hx4_3_22	jaw
+hx4_3_23	wrinkle
+hx4_3_24	forehead
+hx4_3_25	hut
+hx4_3_26	housing
+hx4_3_27	platform
+hx4_3_28	fireplace
+hx4_3_29	saucer
+hx4_3_30	kettle
+hx4_3_31	pan
+hx4_3_32	jar
+hx4_3_33	ripe
+hx4_3_34	grill
+hx4_3_35	doorway
+hx4_3_36	leftover
+hx4_3_37	handshake
+hx4_3_38	drag
+hx4_3_39	privilege
+hx4_3_40	plug
+hx4_3_41	disabled
+hx4_3_42	resign
+hx4_3_43	deserve
+hx4_3_44	lately
+hx4_3_45	input
+hx4_3_46	tune
+hx4_3_47	contract
+hx4_3_48	grant
+hx4_3_49	cardiac
+hx4_3_50	circuit
+hx4_3_51	disability
+hx4_3_52	consultation
+hx4_3_53	relay
+hx4_3_54	relay to
+hx4_3_55	criterion
+hx4_3_56	stability
+hx4_3_57	pray
+hx4_3_58	pray that
+hx4_3_59	hypothetical
+hx4_4_0	bounce
+hx4_4_1	bounce around
+hx4_4_2	aptitude
+hx4_4_3	head start
+hx4_4_4	scenario
+hx4_4_5	lawyer
+hx4_4_6	assemble
+hx4_4_7	drawer
+hx4_4_8	a chest of drawers
+hx4_4_9	breast
+hx4_4_10	hydrogen
+hx4_4_11	radium
+hx4_4_12	wrist
+hx4_4_13	bridegroom
+hx4_4_14	geometry
+hx4_4_15	debt
+hx4_4_16	categorise
+hx4_4_17	profile
+hx4_4_18	participant
+hx4_4_19	code
+hx4_4_20	orient
+hx4_4_21	detective
+hx4_4_22	graphic
+hx4_4_23	estate
+hx4_4_24	estate agent
+hx4_4_25	accountant
+hx4_4_26	spy
+hx4_4_27	justice
+hx4_4_28	accuse
+hx4_4_29	come to a conclusion
+hx4_4_30	greedy
+hx4_4_31	entrepreneur
+hx4_4_32	receptionist
+hx4_4_33	CV
+hx4_4_34	socialist
+hx4_4_35	communist
+hx4_4_36	dedicate
+hx4_4_37	fox
+hx4_4_38	council
+hx4_4_39	canal
+hx4_4_40	supervise
+hx4_4_41	handwriting
+hx4_4_42	disk
+hx4_4_43	parking
+hx4_4_44	camel
+hx4_4_45	fry
+hx4_4_46	purse
+hx4_4_47	sew
+hx4_4_48	knit
+hx4_4_49	wool
+hx4_4_50	intermediate
+hx4_4_51	priority
+hx4_4_52	proficiency
+hx4_4_53	cage
+hx4_4_54	collar
+hx4_4_55	flea collar
+hx4_4_56	finance
+hx4_4_57	receipt
+hx4_4_58	certificate
+hx4_4_59	employer
+hx4_4_60	desert
+hx4_4_61	acquire

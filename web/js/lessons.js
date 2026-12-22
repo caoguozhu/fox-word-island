@@ -2,8 +2,8 @@ const stageNames=['小学','初中','高中'],lessons=[],wordMap=new Map();
 const books=bookData.map((b,bi)=>{
  let total=0;
  const units=b.units.map(([num,title,entries],ui)=>{
-  const words=entries.map(([en,cn,sound],j)=>{
-    const id=b.code+'_'+ui+'_'+j;
+  const words=entries.map(([en,cn,sound,id])=>{
+    if(wordMap.has(id))throw Error('词库编号重复：'+id);
     const word={id,en,cn,sound,bi,ui};
     wordMap.set(id,word);return word;
   });
@@ -14,6 +14,7 @@ const books=bookData.map((b,bi)=>{
     const n=remaining>8&&remaining<12?Math.ceil(remaining/2):Math.min(8,remaining);
     const part=words.slice(start,start+n);
     const topic=lessons.length;
+    for(const w of part)w.topic=topic;
     const group=groups.length+1;
     const name=b.name+' · '+num+' · 第'+group+'组';
     lessons.push({name,topic,bi,ui,group,words:part});

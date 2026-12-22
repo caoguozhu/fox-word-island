@@ -1,6 +1,8 @@
 package cn.foxtrail.words;
 
 import android.app.Activity;
+import android.content.ActivityNotFoundException;
+import android.content.Intent;
 import android.content.res.AssetFileDescriptor;
 import android.media.AudioAttributes;
 import android.media.AudioManager;
@@ -17,14 +19,28 @@ import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.Toast;
 
+import org.json.JSONObject;
+
 import java.io.ByteArrayInputStream;
+import java.io.ByteArrayOutputStream;
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.FileOutputStream;
 import java.io.IOException;
+import java.io.InputStream;
+import java.io.OutputStream;
+import java.nio.charset.StandardCharsets;
 
 /** 安卓外壳：用 WebView 打开包里的网页，并替网页放录音、打印、处理返回键。 */
 public final class MainActivity extends Activity {
     /** 虚拟网址，不会真的联网；学习记录按这个网址存，改了就读不到旧记录。 */
     private static final String HOME = "https://island.invalid/index.html";
+    private static final int SAVE_FILE = 1;
+    private static final int OPEN_FILE = 2;
+    private static final int MAX_FILE = 20 * 1024 * 1024;
     private WebView browser;
+    private boolean pageReady;
+    private String importText;
     private MediaPlayer player;
 
     @Override
@@ -48,6 +64,12 @@ public final class MainActivity extends Activity {
         settings.setMediaPlaybackRequiresUserGesture(false);
         settings.setTextZoom(100);
         browser.setWebViewClient(new WebViewClient() {
+            @Override
+            public void onPageFinished(WebView view, String url) {
+                pageReady = true;
+                deliverImport();
+            }
+
             @Override
             public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
                 return true; // 不允许跳到别的网页
@@ -144,6 +166,88 @@ public final class MainActivity extends Activity {
         }
     }
 
+    /** 要导出的内容先放这里：选保存位置时系统可能关掉本页，放内存里会丢。 */
+    private File outbox() {
+        return new File(getCacheDir(), "export.json");
+    }
+
+    private void tell(String message) {
+        Toast.makeText(this, message, Toast.LENGTH_LONG).show();
+    }
+
+    private void askWhereToSave(String name, String text) {
+        try (OutputStream out = new FileOutputStream(outbox())) {
+            out.write(text.getBytes(StandardCharsets.UTF_8));
+        } catch (IOException e) {
+            tell("手机空间不够，没有导出");
+            return;
+        }
+        launch(new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE)
+                .setType("application/json").putExtra(Intent.EXTRA_TITLE, name), SAVE_FILE);
+    }
+
+    private void launch(Intent intent, int code) {
+        try {
+            startActivityForResult(intent, code);
+        } catch (ActivityNotFoundException e) {
+            tell("手机上没有可用的文件管理程序");
+        }
+    }
+
+    @Override
+    protected void onActivityResult(int code, int result, Intent data) {
+        super.onActivityResult(code, result, data);
+        Uri uri = result == RESULT_OK && data != null ? data.getData() : null;
+        if (code == SAVE_FILE) {
+            if (uri != null) tell(writeTo(uri) ? "备份已保存" : "没有保存成功，请换个位置再导出一次");
+            outbox().delete();
+        } else if (code == OPEN_FILE && uri != null) {
+            importText = readFrom(uri);
+            if (importText == null) tell("读不了这个文件");
+            else deliverImport();
+        }
+    }
+
+    private boolean writeTo(Uri uri) {
+        try (InputStream in = new FileInputStream(outbox());
+             OutputStream out = getContentResolver().openOutputStream(uri, "wt")) {
+            if (out == null) return false;
+            copy(in, out);
+            return true;
+        } catch (IOException | RuntimeException e) {
+            return false;
+        }
+    }
+
+    private String readFrom(Uri uri) {
+        try (InputStream in = getContentResolver().openInputStream(uri)) {
+            if (in == null) return null;
+            ByteArrayOutputStream out = new ByteArrayOutputStream();
+            copy(in, out);
+            return new String(out.toByteArray(), StandardCharsets.UTF_8);
+        } catch (IOException | RuntimeException e) {
+            return null;
+        }
+    }
+
+    private static void copy(InputStream in, OutputStream out) throws IOException {
+        byte[] buffer = new byte[8192];
+        int total = 0;
+        for (int n; (n = in.read(buffer)) > 0; ) {
+            total += n;
+            if (total > MAX_FILE) throw new IOException("文件太大");
+            out.write(buffer, 0, n);
+        }
+    }
+
+    /** 把选中的备份交给网页核对；网页还没打开好就先等着。 */
+    private void deliverImport() {
+        if (!pageReady || importText == null) return;
+        String text = importText;
+        importText = null;
+        browser.evaluateJavascript("window.foxImport && window.foxImport(" + JSONObject.quote(text) + ")", null);
+    }
+
     /** 网页里的 window.Fox。 */
     public final class Printer {
         @JavascriptInterface
@@ -154,6 +258,18 @@ public final class MainActivity extends Activity {
         @JavascriptInterface
         public void stopVoice() {
             runOnUiThread(MainActivity.this::releasePlayer);
+        }
+
+        @JavascriptInterface
+        public void saveFile(String name, String text) {
+            runOnUiThread(() -> askWhereToSave(name, text));
+        }
+
+        @JavascriptInterface
+        public void openFile() {
+            // 各家文件管理器对 json 的类型标法不一，所以不限类型，由网页核对内容
+            runOnUiThread(() -> launch(new Intent(Intent.ACTION_OPEN_DOCUMENT)
+                    .addCategory(Intent.CATEGORY_OPENABLE).setType("*/*"), OPEN_FILE));
         }
 
         @JavascriptInterface
