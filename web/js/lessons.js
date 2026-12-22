@@ -25,7 +25,6 @@ const books=bookData.map((b,bi)=>{
  return {...b,bi,units,total}
 });
 const textOf=id=>wordMap.get(id).en;
-const spelling=id=>textOf(id).replace(/[^a-zA-Z]/g,'').toLowerCase();
 const levelBooks=level=>books.filter(b=>b.level===level);
-const counts=items=>items.filter(w=>db.cards[w.id]&&!db.cards[w.id].wrong).length;
-const overall=wordMap.size;
+// 学会那天之后，在第 1、2、3、4、5、6、7、9、11、13、15、18、21、24、27 天复习。这里记的是两次之间隔几天。
+const REVIEWS=[1,1,1,1,1,1,1,2,2,2,2,3,3,3,3],GROUP=5,FOREVER='9999-12-31';

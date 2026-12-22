@@ -82,7 +82,7 @@ async function testWX(el){
  el.disabled=true;bindingError('正在发送测试消息…');
  const code=String(100000+crypto.getRandomValues(new Uint32Array(1))[0]%900000);
  try{
-  const error=await submitPush(secret,'小狐单词岛 · 家长绑定','本机配对码：'+code+'。10 分钟内仅在学习设备输入。非本人操作请忽略。');
+  const error=await submitPush(secret,'单词书包 · 家长绑定','本机配对码：'+code+'。10 分钟内仅在学习设备输入。非本人操作请忽略。');
   if(!el.isConnected)return;
   if(error)return bindingError(error);
   pairing={code,secret,until:Date.now()+600000,tries:0};
@@ -126,7 +126,7 @@ async function runQueue(){
     if(profile()?.id!==p.id||profile()?.paused||!localStorage.getItem(j.key))break;
     j.state='sending';localStorage.setItem(j.key,JSON.stringify(j));updateStatus();
     delete j.reason;
-    const error=p.qr?await qrSend(p,j):await submitPush(secret,'小狐单词岛 · 学习简报',j.report);
+    const error=p.qr?await qrSend(p,j):await submitPush(secret,'单词书包 · 学习简报',j.report);
     const cur=profile();if(cur?.id!==p.id)break;
     if(error){if(p.qr)j.reason=error;j.state='rejected';localStorage.setItem(j.key,JSON.stringify(j));break}
     cur.last=new Date().toLocaleString('zh-CN',{hour12:false});
@@ -161,7 +161,6 @@ function guardianAction(a,el){
  if(a==='bind')return bindPanel();
  if(a==='testwx')return testWX(el);
  if(a==='confirmwx')return confirmWX(el);
- if(a==='target')return targetPanel();
  if(a==='retrywx')return reviewQueue();
  if(a==='unbind')return modal('解除微信绑定？','<p>停用本机绑定并清除待发简报，已提交的消息无法撤回。学习记录不受影响。</p><div class="actions">'+btn('parents','取消','soft')+btn('removeff','确认解除','primary')+'</div>');
  const p=profile();if(!p)return parentPanel();

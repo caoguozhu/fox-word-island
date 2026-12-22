@@ -48,7 +48,7 @@ public final class MainActivity extends Activity {
         super.onCreate(state);
         setVolumeControlStream(AudioManager.STREAM_MUSIC);
         browser = new WebView(this);
-        browser.setBackgroundColor(0xFFFCFAF0);
+        browser.setBackgroundColor(0xFF467EEF);
         setContentView(browser);
         // 给状态栏、导航栏留出位置
         browser.setOnApplyWindowInsetsListener((view, insets) -> {
@@ -277,7 +277,7 @@ public final class MainActivity extends Activity {
             runOnUiThread(() -> {
                 try {
                     PrintManager manager = (PrintManager) getSystemService(PRINT_SERVICE);
-                    manager.print("小狐单词岛练习单", browser.createPrintDocumentAdapter("小狐单词岛练习单"),
+                    manager.print("单词书包练习单", browser.createPrintDocumentAdapter("单词书包练习单"),
                             new PrintAttributes.Builder()
                                     .setMediaSize(PrintAttributes.MediaSize.ISO_A4).build());
                 } catch (RuntimeException e) {

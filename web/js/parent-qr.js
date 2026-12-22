@@ -36,7 +36,7 @@ function qrIntro(){
  modal('家长微信扫码绑定','<div class="familyView"><div class="recap"><b>这台设备尚未接通微信服务</b><p>请先由管理员配置一次。接通后，家长只需微信扫码，按提示关注并确认，不用填写令牌。</p></div><p>学习和本机简报可以照常使用。</p><div class="actions">'+primary('qrAdmin','管理员设置')+btn('parents','返回简报','soft')+'</div></div>')
 }
 function qrAdmin(){
- modal('管理员设置','<div class="familyView"><p>仅在可信设备上操作。'+'云端模式：使用「小狐云通知」生成的接入串。家庭模式将发给预设的家长微信，电脑不必常开。'+'</p><label>粘贴通知服务显示的一次性接入串<input type="password" id="relaySetup" autocomplete="off" placeholder="服务地址 # 一次性授权" spellcheck="false" maxlength="320"></label><p>只使用自家或学校提供的可信服务，它会处理测验简报。请勿粘贴微信密码或平台令牌。</p><div id="bindingError" role="status"></div>'+primary('qrConnect','接通并生成二维码')+'</div>')
+ modal('管理员设置','<div class="familyView"><p>仅在可信设备上操作。'+'云端模式：使用「云通知」生成的接入串。家庭模式将发给预设的家长微信，电脑不必常开。'+'</p><label>粘贴通知服务显示的一次性接入串<input type="password" id="relaySetup" autocomplete="off" placeholder="服务地址 # 一次性授权" spellcheck="false" maxlength="320"></label><p>只使用自家或学校提供的可信服务，它会处理测验简报。请勿粘贴微信密码或平台令牌。</p><div id="bindingError" role="status"></div>'+primary('qrConnect','接通并生成二维码')+'</div>')
 }
 async function qrConnect(el){
  const raw=$('relaySetup').value.trim(),[origin,ticket,...extra]=raw.split('#');
